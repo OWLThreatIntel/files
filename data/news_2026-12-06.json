@@ -1,33 +1,52 @@
 {
   "meta": {
     "date": "2026-12-06",
-    "generated_at": "2026-12-06T09:07:24+08:00",
+    "generated_at": "2026-12-06T15:06:35+08:00",
     "edition": "Daily News Briefing",
     "sources": [
       "CNA (Singapore, World and Asia RSS via curl; article pages read; wire-sourced items are labelled as wire)",
-      "The Straits Times (Singapore, World and Asia RSS via curl; article pages read; many World and Asia items are wire copy and are attributed to the outlet as published)",
-      "BBC World, Middle East, Europe, Asia and US & Canada RSS (curl; article pages read; the Fort Hood execution, Hezbollah, Mangione and Greek tax-portal cards are anchored to BBC this edition)",
-      "Al Jazeera RSS (article pages read; the Strait of Hormuz tanker report and the Israeli coalition deadline are anchored to Al Jazeera; video, sport, opinion and feature items not cited)",
-      "Ukrinform RSS (5 Dec Zaporizhzhia and Rivne casualty reports and the Energoatom statement on the Zaporizhzhia nuclear plant, each attributed; no Ukrainian Air Force tally for the night of 5-6 Dec had been published at build time)",
-      "Mothership (the RSS URL now returns a sitemap, which was read for timestamps; homepage scraped, 19 unseen links read: the President's Oman state visit and the Manchester United match delay carded; the rest were clocked before the 24-hour cutoff, duplicated existing cards, concerned non-Singapore human-interest items, or repeated a police appeal first carded on 5 Dec)",
+      "The Straits Times (Singapore, World and Asia RSS via curl; article pages read; many World and Asia items are wire copy and are attributed to the outlet as published; its AI-generated summary boxes were not used as a source)",
+      "BBC World, Middle East, Europe, Asia and US & Canada RSS (curl; the shark-attack card is anchored to BBC this edition and BBC cards from the morning edition remain)",
+      "Al Jazeera RSS (article pages read; the Israeli claim to have killed Nafez Sabih, the Uvira fighting, the Ecuador floods and the Albanian investigation are anchored to Al Jazeera; video, sport, opinion and feature items not cited)",
+      "Ukrinform RSS (Ukrainian Air Force tally for the night of 5-6 Dec and the Zaporizhzhia casualty update, each attributed as Ukrainian official counts)",
+      "Mothership (the RSS URL returns a sitemap; homepage scraped, six unseen links read: the half-marathon disqualification and the South Korean nominee apology are co-credited on cards; not carded: a follow-up on the 5 Dec PIE accident already carded on Saturday, a report of an elderly woman found dead at home, a fundraiser for the family of the New York subway victim, and a Thai abuse investigation with no Singapore link)",
       "NEA 24-hour forecast (data.gov.sg API, fetched fresh)",
       "LTA COE results (data.gov.sg dataset re-checked; no new exercise since Nov 2026 2nd bidding; next results due 9 Dec)",
-      "WHO Disease Outbreak News (OData API re-checked; latest is still DON632 on Ebola in DR Congo, published 4 Dec, and its figures of 12,550 confirmed cases and 6,209 deaths were re-read from the DON text); ECDC feed (no new item since the week 48 respiratory update of 4 Dec)",
-      "US CDC measles page (not re-read this edition; the tile carries the 3 Dec figures last checked on the evening of 5 Dec, and the page normally updates midweek)",
-      "BleepingComputer (feed and /news/security/ listing via WebFetch; three new items carded: Mixpanel breach, the Anthropic and OpenAI cryptography statement, and GL.iNet reverse shells; a sponsored CTM360 post was skipped)",
-      "The Hacker News RSS (two new in-window items: the cryptography statement, co-credited, and an FBI warning on autonomous AI attacks, cited by headline only because the article page could not be opened; a sponsored report was skipped)",
+      "WHO Disease Outbreak News (OData API re-checked; latest is still DON632 on Ebola in DR Congo, published 4 Dec, and its figures of 12,550 confirmed cases and 6,209 deaths as of 2 Dec were re-read from the DON text); ECDC feed (no new item since the week 48 respiratory update of 4 Dec)",
+      "US CDC measles page (re-read this edition via WebFetch: 6,943 confirmed cases as of 3 Dec and 12 deaths, unchanged; page last updated 4 Dec)",
+      "BleepingComputer (feed and /news/security/ listing via WebFetch; no item newer than the three carded in the morning edition; a sponsored CTM360 post was skipped)",
+      "The Hacker News RSS (no item newer than 6 Dec 02:12 SGT; nothing new to card)",
       "CISA KEV catalogue (JSON, version 2026.12.04; no additions since the three of 4 Dec)",
       "Kyiv Independent feed returned a 404 page this edition; not used",
-      "Updated in place this edition: the Fort Hood card (execution carried out), the Houthi card (threat against Riyadh sites and reported strikes on Sanaa), the New York subway death card (Brooklyn Bridge march), the MI6 chief card (remarks on Russian misinformation) and the Standard Chartered outage card (still down on Sunday morning)",
-      "Not carded: Straits Times items on the EBRD chief interview, Elon Musk's father and a Johor car fire; an Al Jazeera item on a Serbian student movement whose context could not be read in full; a CNA lifestyle profile of an architect; and a Mothership item on a Malaysian exam-leak meme",
-      "Dropped as out of window this edition: 28 Top Stories, 2 Singapore, 1 Outbreaks, 7 Cybersecurity"
+      "Updated in place this edition: the Eisenkot card (deadline night; reports now put his bloc at 47 seats, where an earlier report said 48), the shark-attack card (death confirmed), the MH370 card, the Waltz card, the Bondi card (arrest before the anniversary concert), the SPM exam-leak card (three teachers to be charged), the Standard Chartered card (MAS statement and multi-country scope) and the South Korean nominee card (apology)",
+      "Not carded: Straits Times features on children with a parent in jail and on hiring bias against parents (both rest on material released weeks ago), an explainer on Sheikh Hasina, items on East Coast Rail Link ticketing, Johor eateries and a Kuala Lumpur walkway, parenting columns, and an eyewitness account of the Fort Hood execution already carded",
+      "The 14 December 2025 Bondi Beach death toll is given as 15 in one wire report and 16 in another carried the same day, so the card gives no figure",
+      "Dropped as out of window this edition: 9 Top Stories, 11 Singapore, 2 Cybersecurity"
     ]
   },
   "sections": {
     "top_stories": {
       "label": "Top Stories",
-      "ai_summary": "Five oil tankers were hit by explosions and fires in the Strait of Hormuz on Saturday, according to Iran's Revolutionary Guards, who described them as ships breaking Iranian rules and did not say what caused the blasts. A British maritime agency separately logged four attacks on tankers anchored off the UAE in two days, and the Houthis threatened to hit a Riyadh skyscraper if Saudi Arabia bombed Sanaa. In the United States, the Army executed Fort Hood gunman Nidal Hasan by firing squad, the military's first execution since 1961, as the defence secretary pressed Congress for a US$1.5 trillion budget. Politics elsewhere is on a short fuse too, with Hezbollah opening a protest campaign against Lebanon's government and Israel's Gadi Eisenkot facing a midnight deadline to form one. The thing to watch is shipping: attacks on tankers at anchor outside the strait widen the stretch of water crews and owners must treat as dangerous.",
+      "ai_summary": "Israel said on Sunday that it had killed Nafez Sabih, whom it calls the head of Hamas's military wing, in a strike in Gaza; Hamas had not responded by mid-afternoon. The announcement came hours before Gadi Eisenkot's deadline to present a government that would end Benjamin Netanyahu's premiership, with ultra-Orthodox leaders still weighing his offer. From a defence forum in California, the CIA director set out Washington's reading of both big wars: Iran will run out of oil income this year, and Vladimir Putin will not consider talks before spring. Ukraine, for its part, reported stopping most of a 127-drone attack overnight. Closer to home, Malaysia's prime minister ordered a review of how US chip export limits will affect its chip industry, an issue he says he has raised with Singapore. Watch Jerusalem tonight, where Mr Eisenkot must either name a government or ask for two more weeks.",
       "stories": [
+        {
+          "id": "q06_sabih",
+          "headline": "Israel says it has killed Nafez Sabih, whom it describes as the head of Hamas's military wing, in Gaza",
+          "category": "Israel / Gaza",
+          "summary": "Prime Minister Benjamin Netanyahu and Defence Minister Israel Katz said in a joint statement on Sunday that Israeli forces had killed Nafez Sabih, whom they described as the head of Hamas's military wing, Al Jazeera reported. The statement called him the fifth holder of that post to be killed since October 2023 and said 'no Hamas leader will be immune'. Hamas had not commented when the report was published. Al Jazeera's correspondent earlier reported an Israeli air strike on a residential apartment in Gaza City, where a source at al-Shifa Hospital said at least four people were killed; the report did not explicitly say this was the strike that killed Mr Sabih. The claim rests on the Israeli statement and has not been independently confirmed.",
+          "source": "Al Jazeera",
+          "published_at": "2026-12-06T14:17+08:00",
+          "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack"
+        },
+        {
+          "id": "n06_eisenkot",
+          "headline": "Israel: Eisenkot must present a government or seek a two-week extension by Sunday night; ultra-Orthodox leaders weigh his offer",
+          "category": "Israel",
+          "summary": "Gadi Eisenkot, the former military chief seeking to replace Benjamin Netanyahu, has until Sunday night to announce that he has formed a government or to ask President Isaac Herzog for a 14-day extension, a wire report carried by The Straits Times said. His Yashar party and its allies in the so-called Change Bloc hold 47 of the Knesset's 120 seats, according to both that report and Al Jazeera, short of the 61 needed for a majority. He has said that if he cannot assemble a broad coalition he will swear in an emergency minority government, which needs only more votes in favour than against. Leaders of the ultra-Orthodox United Torah Judaism party, which has seven seats, met on Saturday to consider his latest proposal on exemptions from military service, Al Jazeera reported. Naftali Bennett has ruled out backing a minority government that relies on Arab-led parties, and six members of his parliamentary group left on Thursday to negotiate with Mr Eisenkot separately, the report said.",
+          "source": "The Straits Times (wire) / Al Jazeera",
+          "published_at": "2026-12-06T13:07+08:00",
+          "url": "https://www.straitstimes.com/world/middle-east/israels-eisenkot-faces-deadline-in-bid-to-end-netanyahu-era"
+        },
         {
           "id": "n06_tankers",
           "headline": "Iran's Revolutionary Guards say five oil tankers were hit by explosions and fires in the Strait of Hormuz; UK agency logs four tanker incidents off the UAE",
@@ -47,6 +66,15 @@
           "url": "https://www.straitstimes.com/world/middle-east/houthis-threatens-to-target-skyscraper-aramco-hq-in-saudi-capital"
         },
         {
+          "id": "q06_ciairan",
+          "headline": "CIA director says Iran will have no oil income by the end of 2026 and will 'run out of rope'",
+          "category": "Iran / United States",
+          "summary": "Iran will have no income from oil by the end of 2026 for the first time in 47 years, CIA director John Ratcliffe told the Reagan National Defense Forum in California on Saturday, according to a wire report carried by The Straits Times. He pointed to the US naval blockade and to inflation that he said was nearing 100 per cent, and said President Donald Trump was 'exercising strategic patience'. Mr Trump said this week that the United States was no longer looking for an agreement with Iran. The report noted that Qatar and Pakistan are still trying to broker one. The forecast is a US intelligence chief's assessment; Iran's response was not included in the report.",
+          "source": "The Straits Times (wire)",
+          "published_at": "2026-12-06T09:15+08:00",
+          "url": "https://www.straitstimes.com/world/middle-east/iran-to-lose-all-oil-revenue-by-end-of-year-cia-chief-says"
+        },
+        {
           "id": "n06_iransaudi",
           "headline": "Iranian and Saudi foreign ministers meet in Doha and call for preventing further escalation",
           "category": "Middle East / Diplomacy",
@@ -56,22 +84,49 @@
           "url": "https://www.straitstimes.com/world/middle-east/iran-saudi-top-diplomats-meet-in-doha"
         },
         {
-          "id": "n05_f16",
-          "headline": "Iran's military claims the US F-16 lost near the Strait of Hormuz was shot down in error by another US jet; Washington says the cause is under investigation",
-          "category": "Middle East / US / Iran",
-          "summary": "Iran's Khatam al-Anbiya Central Headquarters said on Saturday that the American F-16 that went down near the Strait of Hormuz on Friday was mistakenly shot down by another US F-16, citing data from Iranian air defence systems and blaming 'an operational error and misidentification' by US Central Command. The claim has not been confirmed by the United States. Iran's semi-official Mehr news agency withdrew its earlier report that Iranian air defences had downed the jet, saying the information was inaccurate. US Central Command has said only that the pilot was rescued after 'an emergency ejection near the coast of Oman', is in good condition, and that the cause is under investigation. President Donald Trump said earlier the jet 'could have been hit, or it could have been some kind of a problem with the plane itself', and a US official told CBS News, the BBC's US partner, that it is believed to have been hit by a surface-to-air missile.",
-          "source": "The Straits Times (wire) / BBC / Al Jazeera",
-          "published_at": "2026-12-05T17:13+08:00",
-          "url": "https://www.straitstimes.com/world/middle-east/irans-military-blames-friendly-fire-for-us-f-16-crash-mehr-retracts-claim-iran-downed-jet"
+          "id": "q06_drones",
+          "headline": "Ukraine says it stopped 117 of 127 Russian drones overnight; 23 injured in strikes on Zaporizhzhia",
+          "category": "Ukraine / Russia",
+          "summary": "Ukraine's Air Force said Russia launched 127 attack and decoy drones from Saturday evening, 54 of them jet-powered, and that 117 had been shot down or suppressed by 7.30am on Sunday, Ukrinform reported. It recorded hits at six locations and falling debris at five, and said the attack was still under way. Separately, a regional official said the number of people injured in Russian strikes on the city of Zaporizhzhia on Saturday evening had risen to 23, including four children. These are Ukrainian official counts that have not been independently verified, and Russia had not commented in the reports read for this edition.",
+          "source": "Ukrinform (citing the Ukrainian Air Force)",
+          "published_at": "2026-12-06T14:39+08:00",
+          "url": "https://www.ukrinform.net/rubric-ato/4192153-air-defense-intercepts-117-of-127-drones-launched-by-russia-against-ukraine.html"
         },
         {
-          "id": "p05_trumpiran",
-          "headline": "Trump calls his party's midterm losses 'a small price to pay' for the Iran war and suggests large-scale strikes could resume",
-          "category": "US / Iran",
-          "summary": "President Donald Trump told the Reagan National Defense Forum in California on Friday that Republican losses in the midterm elections were 'a small price to pay' for taking on Iran, and suggested the United States could soon restart large-scale strikes, The Straits Times reported. 'We had to make that excursion,' he said, adding that there were 'other reasons' for the defeat. The speech was one of his most extensive defences of the war he launched with Israel on 28 Feb; Vice-President J.D. Vance wrote after the vote that 'the reason we lost is the war'. Mr Trump did not say when or whether strikes would resume.",
-          "source": "The Straits Times",
-          "published_at": "2026-12-05T16:23+08:00",
-          "url": "https://www.straitstimes.com/world/united-states/trump-calls-iran-wars-political-toll-a-small-price-to-pay-and-hints-at-full-scale-war"
+          "id": "q06_ciaru",
+          "headline": "CIA director says Putin is unlikely to consider a deal on Ukraine before spring",
+          "category": "Russia / Ukraine",
+          "summary": "CIA director John Ratcliffe said on Saturday that Russian President Vladimir Putin is unlikely to consider a diplomatic end to the war in Ukraine until at least next spring. Speaking at the Reagan National Defense Forum in California, he said the Kremlin is poised to fight through the winter, described the front as 'virtually a strategic stalemate' and said US intelligence indicates Ukrainian forces will be able to hold their positions in the coming months. He said he had travelled to Russia because Mr Putin 'was getting rosier assessments' than US intelligence reflected. The Russian embassy in Washington did not immediately respond to a request for comment, the wire report said.",
+          "source": "CNA (wire) / The Straits Times (wire)",
+          "published_at": "2026-12-06T10:27+08:00",
+          "url": "https://www.channelnewsasia.com/world/russia-unlikely-weigh-deal-end-ukraine-war-until-spring-cia-chief-says-6607396"
+        },
+        {
+          "id": "n06_znpp",
+          "headline": "Zaporizhzhia nuclear plant reconnected to Ukraine's grid, operator Energoatom says",
+          "category": "Ukraine war / Nuclear safety",
+          "summary": "Ukraine's state nuclear company Energoatom said the Ferrosplavna-1 power line to the Russian-occupied Zaporizhzhia nuclear power plant was reconnected at 5.46pm on Saturday and that the plant was switching its own power needs back to electricity from Ukraine's grid, Ukrinform reported. The International Atomic Energy Agency had said the plant was without off-site power since 25 November and that a local ceasefire was in place to allow repairs. Energoatom said safe operation of the plant is possible only once it is returned to Ukrainian control. Elsewhere on Saturday, Ukrainian officials said Russian strikes killed three people in a residential district of Zaporizhzhia and two in the Rivne region.",
+          "source": "Ukrinform (citing Energoatom)",
+          "published_at": "2026-12-06T02:34+08:00",
+          "url": "https://www.ukrinform.net/rubric-economy/4192104-znpp-restores-power-supply-from-ukraines-unified-energy-system.html"
+        },
+        {
+          "id": "n06_kremlin",
+          "headline": "Kremlin says Europeans must clarify their position before any change to the format of Ukraine talks, Russian state media report",
+          "category": "Ukraine war / Diplomacy",
+          "summary": "Kremlin spokesman Dmitry Peskov said on Saturday that Russia wanted European countries to clarify their position on Ukraine war talks before the negotiating format could change, Russian state media reported. A joint statement on Friday from the European Union, France, Germany, Britain, Italy, Poland, NATO and Ukraine had called for talks involving envoys from Ukraine, Russia, Europe and the United States to begin as soon as possible. Mr Peskov cited a purported transcript, published online this week, of a call between the British and French leaders; London and Paris have dismissed it as a crude forgery, and the wire report said even some pro-Kremlin outlets acknowledged questions about its authenticity.",
+          "source": "The Straits Times (wire) (citing Russian state media)",
+          "published_at": "2026-12-05T21:09+08:00",
+          "url": "https://www.straitstimes.com/world/europe/kremlin-says-it-wants-europeans-to-clarify-their-position-on-ukraine-talks-state-media-report"
+        },
+        {
+          "id": "q06_hegjp",
+          "headline": "Hegseth tells Japan to 'pull its weight' and spend more on defence",
+          "category": "United States / Japan",
+          "summary": "US Defense Secretary Pete Hegseth on Saturday urged Japan to raise its defence spending and take on a greater share of the burden of protecting the region. 'We expect Tokyo to pull its weight commensurate with the level of interest that it has at stake,' he told the Reagan National Defense Forum in California. Japan plans to revise its national security documents by the end of the year. The wire report cited Japanese media as saying Tokyo is discussing defence spending of 50 trillion to 60 trillion yen over five years from fiscal 2027, against 43 trillion yen under the current plan.",
+          "source": "The Straits Times (wire)",
+          "published_at": "2026-12-06T13:59+08:00",
+          "url": "https://www.straitstimes.com/world/united-states/us-defence-chief-hegseth-urges-japan-to-ramp-up-defence-spending"
         },
         {
           "id": "n06_pentagon",
@@ -92,6 +147,51 @@
           "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo"
         },
         {
+          "id": "o05_waltz",
+          "headline": "Waltz says he will be a 'blocker' and a 'fighter' for Trump as White House press secretary",
+          "category": "US politics",
+          "summary": "Mike Waltz, the US ambassador to the United Nations, said on Saturday that he would be a 'blocker' and a 'fighter' for President Donald Trump as the next White House press secretary, in his first public appearance since being chosen. Speaking at the Reagan National Defense Forum in California, he said his time in Congress and at the UN had prepared him for the role, and that Mr Trump offered it to him aboard Air Force One on 4 Dec. Mr Trump has said he will start on 1 Jan. The wire report said the White House has been mostly without a press secretary since Karoline Leavitt left in late August, and that the president faces scrutiny from a new Congress controlled by Democrats.",
+          "source": "The Straits Times (wire) / BBC",
+          "published_at": "2026-12-06T12:05+08:00",
+          "url": "https://www.straitstimes.com/world/united-states/mike-waltz-vows-to-be-a-fighter-for-trump-as-the-next-press-secretary"
+        },
+        {
+          "id": "q06_ciahuang",
+          "headline": "CIA director says he is glad the Alice Huang case is 'getting attention', in first public remarks on the Nvidia affair",
+          "category": "United States / China",
+          "summary": "CIA director John Ratcliffe said on Saturday that he was glad the case of Alice Huang, the Chinese businessperson suspected of stealing secrets from Nvidia, was 'getting attention' now rather than a year from now, in remarks The Straits Times described as broadly confirming her ties to Chinese intelligence. Interviewed at the Reagan National Defense Forum, he described an effort by several intelligence agencies to track her and China's attempts to obtain chips, the report said. Asked directly about her work with China's Ministry of State Security, he answered in general terms, saying any Chinese national is subject to Chinese law. He also criticised Nvidia's Jensen Huang for not reporting his relationship with her despite holding a security clearance. The report said it was the first time Mr Ratcliffe had spoken publicly about the matter.",
+          "source": "The Straits Times",
+          "published_at": "2026-12-06T11:20+08:00",
+          "url": "https://www.straitstimes.com/world/united-states/cia-chief-broadly-confirms-alice-huangs-ties-to-chinese-intelligence"
+        },
+        {
+          "id": "n06_nvidia",
+          "headline": "Investor lawyers say Jensen Huang's Senate testimony strengthens their lawsuits against Nvidia",
+          "category": "US / Technology",
+          "summary": "Lawyers suing Nvidia on behalf of shareholders say chief executive Jensen Huang's testimony to US senators on Wednesday, in which he acknowledged that the company's AI chips had been smuggled into China, will help their cases, The Straits Times reported. At least four investor lawsuits accuse Nvidia and Mr Huang of misleading statements about export controls and related matters, and more are expected. Nvidia plans to delay its quarterly filing and has begun an independent investigation, the report said. Plaintiffs would still need to prove intent and that the statements caused the fall in the share price.",
+          "source": "The Straits Times",
+          "published_at": "2026-12-06T07:30+08:00",
+          "url": "https://www.straitstimes.com/world/united-states/lawyers-suing-nvidia-seize-gold-mine-in-jensen-huangs-senate-testimony"
+        },
+        {
+          "id": "n06_tsmc",
+          "headline": "Trump says TSMC's US investment has reached US$365 billion at Arizona plant ceremony; the company says its figure has not increased",
+          "category": "US / Technology",
+          "summary": "President Donald Trump said at a groundbreaking ceremony for a new TSMC campus in Phoenix on Friday that the Taiwanese chipmaker's investment in Arizona had reached US$365 billion. TSMC had previously committed US$265 billion, and a company spokesperson said that figure had not increased, The Straits Times reported. Apple's Tim Cook and AMD's Lisa Su attended, and Mr Trump used the event to praise tariffs and domestic chip production.",
+          "source": "The Straits Times",
+          "published_at": "2026-12-06T08:01+08:00",
+          "url": "https://www.straitstimes.com/world/united-states/trump-touts-tsmc-investment-in-us-chip-plant-to-support-ai-boom"
+        },
+        {
+          "id": "q06_chips",
+          "headline": "Anwar tells two ministers to assess the impact of US chip export restrictions on Malaysia; says he raised the issue with Singapore",
+          "category": "Malaysia / Technology",
+          "summary": "Malaysian Prime Minister Anwar Ibrahim said on Sunday that he had instructed Investment, Trade and Industry Minister Johari Abdul Ghani and the second finance minister to engage chip manufacturers directly on the impact of US export restrictions, saying tens of thousands of workers could be affected. Speaking at an event at Dataran Merdeka in Kuala Lumpur, he said the situation was under control for now and that negotiations were continuing. The Straits Times reported that he also said the matter was raised when he met Singapore Prime Minister Lawrence Wong, as Singapore faces similar challenges, and that the two countries had begun discussing how to address it together.",
+          "source": "CNA / The Straits Times",
+          "published_at": "2026-12-06T14:13+08:00",
+          "url": "https://www.channelnewsasia.com/asia/malaysia-pm-anwar-chooses-ministers-assess-impact-us-chip-restrictions-6607561"
+        },
+        {
           "id": "n06_hezb",
           "headline": "Hezbollah leader announces an open-ended political campaign against Lebanon's government; prime minister says at least 80 security personnel hurt in protests",
           "category": "Lebanon",
@@ -101,13 +201,22 @@
           "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o"
         },
         {
-          "id": "n06_eisenkot",
-          "headline": "Israel: Eisenkot's mandate to form a government expires at midnight on Sunday, with his bloc still short of a majority",
-          "category": "Israel",
-          "summary": "Gadi Eisenkot's mandate from President Isaac Herzog to form a government runs out at midnight on Sunday, though he could ask for a two-week extension, Al Jazeera reported. Israeli media reported on Saturday that he plans to tell the president he has formed a government without seeking more time, and he said on Friday he would put one to a Knesset vote next week even without a majority. The 27 October election gave Benjamin Netanyahu's bloc 53 of the 120 seats, Mr Eisenkot's bloc 48 and Arab-led parties 19, leaving Mr Eisenkot 13 short of the 61 needed. Mr Netanyahu, who remains caretaker prime minister, offered him the first turn in a rotating premiership and a state inquiry into the 7 October 2023 attack; Mr Eisenkot rejected both, the report said.",
-          "source": "Al Jazeera",
-          "published_at": "2026-12-06T03:42+08:00",
-          "url": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand"
+          "id": "n05_f16",
+          "headline": "Iran's military claims the US F-16 lost near the Strait of Hormuz was shot down in error by another US jet; Washington says the cause is under investigation",
+          "category": "Middle East / US / Iran",
+          "summary": "Iran's Khatam al-Anbiya Central Headquarters said on Saturday that the American F-16 that went down near the Strait of Hormuz on Friday was mistakenly shot down by another US F-16, citing data from Iranian air defence systems and blaming 'an operational error and misidentification' by US Central Command. The claim has not been confirmed by the United States. Iran's semi-official Mehr news agency withdrew its earlier report that Iranian air defences had downed the jet, saying the information was inaccurate. US Central Command has said only that the pilot was rescued after 'an emergency ejection near the coast of Oman', is in good condition, and that the cause is under investigation. President Donald Trump said earlier the jet 'could have been hit, or it could have been some kind of a problem with the plane itself', and a US official told CBS News, the BBC's US partner, that it is believed to have been hit by a surface-to-air missile.",
+          "source": "The Straits Times (wire) / BBC / Al Jazeera",
+          "published_at": "2026-12-05T17:13+08:00",
+          "url": "https://www.straitstimes.com/world/middle-east/irans-military-blames-friendly-fire-for-us-f-16-crash-mehr-retracts-claim-iran-downed-jet"
+        },
+        {
+          "id": "p05_trumpiran",
+          "headline": "Trump calls his party's midterm losses 'a small price to pay' for the Iran war and suggests large-scale strikes could resume",
+          "category": "US / Iran",
+          "summary": "President Donald Trump told the Reagan National Defense Forum in California on Friday that Republican losses in the midterm elections were 'a small price to pay' for taking on Iran, and suggested the United States could soon restart large-scale strikes, The Straits Times reported. 'We had to make that excursion,' he said, adding that there were 'other reasons' for the defeat. The speech was one of his most extensive defences of the war he launched with Israel on 28 Feb; Vice-President J.D. Vance wrote after the vote that 'the reason we lost is the war'. Mr Trump did not say when or whether strikes would resume.",
+          "source": "The Straits Times",
+          "published_at": "2026-12-05T16:23+08:00",
+          "url": "https://www.straitstimes.com/world/united-states/trump-calls-iran-wars-political-toll-a-small-price-to-pay-and-hints-at-full-scale-war"
         },
         {
           "id": "n05_kyiv",
@@ -117,24 +226,6 @@
           "source": "The Straits Times (wire) / Ukrinform",
           "published_at": "2026-12-05T18:04+08:00",
           "url": "https://www.straitstimes.com/world/europe/four-killed-by-russian-attacks-on-ukraine-zelenskiy-says"
-        },
-        {
-          "id": "n06_znpp",
-          "headline": "Zaporizhzhia nuclear plant reconnected to Ukraine's grid, operator Energoatom says",
-          "category": "Ukraine war / Nuclear safety",
-          "summary": "Ukraine's state nuclear company Energoatom said the Ferrosplavna-1 power line to the Russian-occupied Zaporizhzhia nuclear power plant was reconnected at 5.46pm on Saturday and that the plant was switching its own power needs back to electricity from Ukraine's grid, Ukrinform reported. The International Atomic Energy Agency had said the plant was without off-site power since 25 November and that a local ceasefire was in place to allow repairs. Energoatom said safe operation of the plant is possible only once it is returned to Ukrainian control. Elsewhere on Saturday, Ukrainian officials said Russian strikes killed three people in a residential district of Zaporizhzhia and two in the Rivne region.",
-          "source": "Ukrinform (citing Energoatom)",
-          "published_at": "2026-12-06T02:34+08:00",
-          "url": "https://www.ukrinform.net/rubric-economy/4192104-znpp-restores-power-supply-from-ukraines-unified-energy-system.html"
-        },
-        {
-          "id": "n06_kremlin",
-          "headline": "Kremlin says Europeans must clarify their position before any change to the format of Ukraine talks, Russian state media report",
-          "category": "Ukraine war / Diplomacy",
-          "summary": "Kremlin spokesman Dmitry Peskov said on Saturday that Russia wanted European countries to clarify their position on Ukraine war talks before the negotiating format could change, Russian state media reported. A joint statement on Friday from the European Union, France, Germany, Britain, Italy, Poland, NATO and Ukraine had called for talks involving envoys from Ukraine, Russia, Europe and the United States to begin as soon as possible. Mr Peskov cited a purported transcript, published online this week, of a call between the British and French leaders; London and Paris have dismissed it as a crude forgery, and the wire report said even some pro-Kremlin outlets acknowledged questions about its authenticity.",
-          "source": "The Straits Times (wire) (citing Russian state media)",
-          "published_at": "2026-12-05T21:09+08:00",
-          "url": "https://www.straitstimes.com/world/europe/kremlin-says-it-wants-europeans-to-clarify-their-position-on-ukraine-talks-state-media-report"
         },
         {
           "id": "p05_mi6",
@@ -200,42 +291,6 @@
           "url": "https://www.aljazeera.com/news/2026/12/5/qatar-pm-calls-for-dialogue-to-save-lives-in-middle-east-and-beyond"
         },
         {
-          "id": "o05_recall",
-          "headline": "Jensen Huang said 'I do not recall' 138 times in closed-door testimony, House committees say as they release the transcript",
-          "category": "US / Technology",
-          "summary": "Two US House committees on Friday released a transcript of more than 250 pages from their closed-door interview with Nvidia chief executive Jensen Huang on Tuesday, with a tally saying he answered 'I do not recall' 138 times and 'I don't know' 122 times. The Republican chairmen of the Foreign Affairs Committee and the Select Committee on China, Brian Mast and John Moolenaar, said in a joint statement that Mr Huang 'had a willful blindness to his role in our national security'. Al Jazeera reported that the questioning lasted nearly 12 hours. Lawmakers have been asking Mr Huang about his relationship with a suspected Chinese spy and the possible smuggling of Nvidia chips, the BBC said. His response to the committees' statement was not in the parts of the reports read for this edition.",
-          "source": "BBC / The Straits Times / Al Jazeera",
-          "published_at": "2026-12-05T11:44+08:00",
-          "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno"
-        },
-        {
-          "id": "n06_nvidia",
-          "headline": "Investor lawyers say Jensen Huang's Senate testimony strengthens their lawsuits against Nvidia",
-          "category": "US / Technology",
-          "summary": "Lawyers suing Nvidia on behalf of shareholders say chief executive Jensen Huang's testimony to US senators on Wednesday, in which he acknowledged that the company's AI chips had been smuggled into China, will help their cases, The Straits Times reported. At least four investor lawsuits accuse Nvidia and Mr Huang of misleading statements about export controls and related matters, and more are expected. Nvidia plans to delay its quarterly filing and has begun an independent investigation, the report said. Plaintiffs would still need to prove intent and that the statements caused the fall in the share price.",
-          "source": "The Straits Times",
-          "published_at": "2026-12-06T07:30+08:00",
-          "url": "https://www.straitstimes.com/world/united-states/lawyers-suing-nvidia-seize-gold-mine-in-jensen-huangs-senate-testimony"
-        },
-        {
-          "id": "n06_tsmc",
-          "headline": "Trump says TSMC's US investment has reached US$365 billion at Arizona plant ceremony; the company says its figure has not increased",
-          "category": "US / Technology",
-          "summary": "President Donald Trump said at a groundbreaking ceremony for a new TSMC campus in Phoenix on Friday that the Taiwanese chipmaker's investment in Arizona had reached US$365 billion. TSMC had previously committed US$265 billion, and a company spokesperson said that figure had not increased, The Straits Times reported. Apple's Tim Cook and AMD's Lisa Su attended, and Mr Trump used the event to praise tariffs and domestic chip production.",
-          "source": "The Straits Times",
-          "published_at": "2026-12-06T08:01+08:00",
-          "url": "https://www.straitstimes.com/world/united-states/trump-touts-tsmc-investment-in-us-chip-plant-to-support-ai-boom"
-        },
-        {
-          "id": "o05_waltz",
-          "headline": "Trump names UN ambassador Mike Waltz as White House press secretary",
-          "category": "US politics",
-          "summary": "President Donald Trump said on Friday night on his Truth Social platform that Mike Waltz, the US ambassador to the United Nations, will become White House press secretary from 1 Jan. Mr Waltz was Mr Trump's national security adviser until 2025 and left that post after he mistakenly added a journalist to a Signal group chat in which senior officials discussed military strikes in Yemen. The BBC said the announcement came seven weeks after Katie Zacharia resigned from the role after five days, and that it was unclear who would fill it until January.",
-          "source": "BBC / The Straits Times / CNA (wire)",
-          "published_at": "2026-12-05T13:25+08:00",
-          "url": "https://www.bbc.co.uk/news/articles/c6894k714nelo"
-        },
-        {
           "id": "n06_mangione",
           "headline": "Luigi Mangione asks for a sentence of no more than 25 years for killing UnitedHealthcare chief Brian Thompson",
           "category": "United States",
@@ -261,15 +316,6 @@
           "source": "The Straits Times (wire)",
           "published_at": "2026-12-05T20:02+08:00",
           "url": "https://www.straitstimes.com/world/at-least-30-killed-in-attacks-in-nigerias-plateau-state-youth-group-says"
-        },
-        {
-          "id": "o05_tunnel",
-          "headline": "Lorry fire in a highway tunnel in China's Fujian province kills 26, state media report",
-          "category": "China",
-          "summary": "Twenty-six people died after a semi-trailer truck caught fire late on Friday in the Jikeng tunnel on the Shenyang-Haikou Expressway in Fujian province, state broadcaster CCTV reported. Officials said 22 people died at the scene and four more died later in hospital, according to the BBC. CCTV said a tyre fire spread to woven bags and plastic goods in the cargo, and that the driver detached the cab and drove away, leaving the burning trailer blocking a bus behind it; most of the victims were on the bus. The driver has been detained and local authorities near Fuding are investigating. The account rests on Chinese state media and local officials.",
-          "source": "BBC / The Straits Times (wire) / Al Jazeera",
-          "published_at": "2026-12-05T14:05+08:00",
-          "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o"
         },
         {
           "id": "n06_machado",
@@ -317,15 +363,6 @@
           "url": "https://www.straitstimes.com/asia/world-bank-aims-to-match-record-100-billion-funding-round-for-poorest-nations"
         },
         {
-          "id": "o05_exam",
-          "headline": "Malaysia may delay the 2027 Form One intake as students re-sit leaked exam papers; three suspects' remand extended",
-          "category": "Malaysia",
-          "summary": "Malaysia's Form One intake for 2027 may be postponed because candidates for the 2026 SPM school-leaving examination must sit eight papers again after a leak, five retaken and three rescheduled, The Straits Times reported; the Education Ministry is also considering a temporary return to home-based learning. The report said the leak affected 420,828 candidates, and that the Education Minister apologised and said no one would be shielded. Separately, Ipoh police said on Saturday that the three men arrested on 2 Dec, a teacher and two examination-area supervisors, will be remanded for three more days until 8 Dec, and that the investigation paper has been referred to the Attorney-General's Chambers.",
-          "source": "The Straits Times",
-          "published_at": "2026-12-05T10:55+08:00",
-          "url": "https://www.straitstimes.com/asia/se-asia/malaysias-form-one-intake-faces-delays-over-spm-re-sits"
-        },
-        {
           "id": "p05_anwar",
           "headline": "Anwar voices disappointment over Malaysia's exam leak and the alleged use of military assets to smuggle drugs",
           "category": "Malaysia",
@@ -345,66 +382,12 @@
         },
         {
           "id": "p05_mh370",
-          "headline": "MH370 families say they have been told the search will resume on 6 Dec",
+          "headline": "MH370 search was resuming on Sunday, families' group says; airline and search firm yet to comment",
           "category": "Malaysia / Aviation",
-          "summary": "Relatives of those aboard Malaysia Airlines flight MH370 said they hope a resumed search will finally locate the wreckage, The Straits Times reported. The wife of a flight attendant said she received an e-mail from the airline's family support centre saying the exploration company Ocean Infinity was scheduled to resume its search in the Indian Ocean on 6 Dec. The aircraft disappeared on 8 March 2014 on its way from Kuala Lumpur to Beijing with 227 passengers and 12 crew.",
-          "source": "The Straits Times",
-          "published_at": "2026-12-05T20:13+08:00",
-          "url": "https://www.straitstimes.com/asia/se-asia/mh370-families-hope-resumed-search-will-finally-bring-answers-after-12-years"
-        },
-        {
-          "id": "o05_bush",
-          "headline": "High bushfire danger across south-east Australia on second day of heatwave",
-          "category": "Australia / Climate",
-          "summary": "Australian authorities warned of high fire danger on Saturday as the country's south-east went through the second day of a heatwave. The weather bureau forecast temperatures in the high 30s Celsius in western New South Wales, and the state's rural fire authority rated the bushfire risk as 'high' in many areas including Sydney, two levels below the top 'catastrophic' rating. The wire report said hotter and drier conditions across southern Australia are being driven by a strong El Nino pattern in the Pacific.",
-          "source": "CNA (wire) / The Straits Times (wire)",
-          "published_at": "2026-12-05T14:25+08:00",
-          "url": "https://www.channelnewsasia.com/world/australia-heatwave-sydney-bushfire-risk-6606596"
-        },
-        {
-          "id": "o05_ice",
-          "headline": "ICE agent shoots and wounds a man in San Antonio, Texas",
-          "category": "US",
-          "summary": "An agent from US Immigration and Customs Enforcement shot a man in the back in San Antonio, Texas, on Friday afternoon while two agents were pursuing him, the city's police chief Jesus Salame said. He said the man was in critical condition; ICE said his condition was stable. ICE said its agents had stopped the vehicle of a man who was in the country illegally, that he fled on foot and got into a physical altercation with one agent, and that the second agent then fired. Homeland Security Investigations, which is part of ICE, is leading the federal investigation. Representative Joaquin Castro, a Democrat, identified the man as Jose Marcos Izaguirre.",
-          "source": "The Straits Times / Al Jazeera",
-          "published_at": "2026-12-05T13:05+08:00",
-          "url": "https://www.straitstimes.com/world/united-states/ice-agent-shoots-man-in-texas-leaving-him-hospitalised"
-        },
-        {
-          "id": "o05_ai",
-          "headline": "Anthropic investor Jaan Tallinn tells the BBC that governments are unprepared for AI and warns of 'extinction' without controls",
-          "category": "Technology / AI",
-          "summary": "Jaan Tallinn, the billionaire co-founder of Skype and an investor in the AI company Anthropic, told the BBC he does not believe any government 'has realised what is actually going to happen in the next few years' unless it acts to regulate AI development. He said that without action to stop artificial intelligence from exceeding human control he expected 'extinction in the next few years', and called for a moratorium on further training of AI models. These are Mr Tallinn's own predictions; the BBC described him as one of a growing number of technology figures calling for stronger safeguards. Disclosure: this briefing is compiled with an AI model made by Anthropic.",
-          "source": "BBC",
-          "published_at": "2026-12-05T14:57+08:00",
-          "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o"
-        },
-        {
-          "id": "o05_gambia",
-          "headline": "The Gambia votes for president, with incumbent Adama Barrow seeking a third term",
-          "category": "Africa",
-          "summary": "Gambians vote on Saturday in a presidential election in which incumbent Adama Barrow, 61, is favoured to win a third term, a wire report said. His leading challenger is his former vice-president Ousainou Darboe. Critics accuse Mr Barrow of going back on a promise to introduce term limits, and voters have raised concerns about rising prices and a lack of jobs, which the report linked to continued irregular migration to Europe.",
+          "summary": "The search for Malaysia Airlines flight MH370 was resuming on Sunday, a families' group said in a Facebook post late on Saturday, adding that relatives would be told of any significant findings. Kelvin Shim, whose wife was on the flight, told the wire agency he had received an e-mail from the airline on 4 Dec confirming the resumption. Malaysia Airlines and the exploration firm Ocean Infinity did not immediately respond to requests for comment, and a transport ministry official said the ministry had issued no statement. Malaysia in June extended by a year its deal with Ocean Infinity, which covers a search area of 15,000 sq km and pays US$70 million only if the wreckage is found. The Boeing 777 vanished in 2014 on its way from Kuala Lumpur to Beijing with 227 passengers and 12 crew.",
           "source": "The Straits Times (wire)",
-          "published_at": "2026-12-05T13:08+08:00",
-          "url": "https://www.straitstimes.com/world/incumbent-barrow-seeks-third-term-as-gambia-votes-for-president"
-        },
-        {
-          "id": "o05_pattani",
-          "headline": "Explosion sets a 7-Eleven store on fire in southern Thailand's Pattani province",
-          "category": "Thailand",
-          "summary": "An explosion at a 7-Eleven store in Khok Pho district in Thailand's southern Pattani province at about 1am local time on Saturday started a fire that spread through the premises, the provincial public relations office said. The authorities had not confirmed whether anyone was hurt. Thai broadcaster Channel 8 reported that attackers first robbed the store and ordered people to leave, threatening to detonate an explosive, The Straits Times said. Investigators are examining the site and CCTV footage; no group was named as responsible in the report.",
-          "source": "The Straits Times",
-          "published_at": "2026-12-05T11:45+08:00",
-          "url": "https://www.straitstimes.com/asia/se-asia/bomb-attack-in-thailand-sets-7-eleven-ablaze-in-pattani-province"
-        },
-        {
-          "id": "o05_wayne",
-          "headline": "Trump renames a California national forest after John Wayne, days after a county dropped the actor's name from its airport",
-          "category": "US",
-          "summary": "President Donald Trump signed an executive order on Friday renaming San Bernardino National Forest, east of Los Angeles, the John Wayne National Forest. California's Orange County voted on 1 Dec to remove the late actor's name from its airport over racist remarks he made in the past; Mr Trump had called that decision 'terrible'.",
-          "source": "The Straits Times / Al Jazeera / BBC",
-          "published_at": "2026-12-05T11:15+08:00",
-          "url": "https://www.straitstimes.com/world/united-states/trump-renames-california-forest-after-john-wayne-days-after-removal-of-actors-name-from-airport"
+          "published_at": "2026-12-06T14:28+08:00",
+          "url": "https://www.straitstimes.com/asia/search-for-missing-mh370-plane-resumes-families-say"
         },
         {
           "id": "p05_brolly",
@@ -426,30 +409,30 @@
         },
         {
           "id": "n06_bondi",
-          "headline": "Albanese says more must be done against anti-Semitism as Australia nears the first anniversary of the Bondi Beach attack",
+          "headline": "Man arrested at Bondi Beach hours before concert marking a year since the Hanukkah shooting",
           "category": "Australia",
-          "summary": "Prime Minister Anthony Albanese told the national broadcaster ABC that 'you can never do enough' to tackle anti-Semitism and that there had been an increase in vilification of and attacks on Jewish Australians. He was speaking ahead of the first anniversary on 14 December of the shooting at Bondi Beach on the first night of Hanukkah, which The Straits Times described as Australia's deadliest mass shooting in decades.",
-          "source": "The Straits Times",
-          "published_at": "2026-12-06T07:53+08:00",
-          "url": "https://www.straitstimes.com/asia/australianz/australia-pm-says-more-needed-to-fight-anti-semitism-a-year-after-bondi-attack"
+          "summary": "Australian police arrested a 32-year-old man at Sydney's Bondi Beach on Sunday and set up an exclusion zone, a police spokesman told a wire agency, a few hours before a remembrance concert there. The report gave no reason for the arrest, and police said more information would follow. About 15,000 people, including Prime Minister Anthony Albanese, were expected at the 'We Are One' event, which marks a year since the shooting at a Hanukkah celebration on 14 December 2025. In remarks broadcast on Sunday, Mr Albanese said the weekend would be 'very difficult' for those grieving and for Jewish Australians.",
+          "source": "The Straits Times (wire)",
+          "published_at": "2026-12-06T13:53+08:00",
+          "url": "https://www.straitstimes.com/asia/australianz/man-arrested-at-bondi-beach-ahead-of-event-marking-shooting-anniversary-police"
         },
         {
           "id": "n06_shark",
-          "headline": "Human remains found after shark attacks surfer off New South Wales beach",
+          "headline": "Surfer in his twenties dies in shark attack off a New South Wales beach",
           "category": "Australia",
-          "summary": "A man in his twenties went missing after a shark attack early on Sunday off Handkerchief Beach in Narooma, about 400km south of Sydney. New South Wales police said human remains and part of a surfboard believed to belong to the missing surfer were found during the search.",
-          "source": "The Straits Times",
-          "published_at": "2026-12-06T08:13+08:00",
-          "url": "https://www.straitstimes.com/asia/australianz/shark-attack-in-eastern-australia-leaves-person-missing"
+          "summary": "A surfer in his twenties has died after being attacked by a shark off Handkerchief Beach in Narooma, in the Australian state of New South Wales, the BBC reported. Emergency services were called at about 7.40am on Sunday after reports that he had been bitten and had not resurfaced; police said human remains and part of his surfboard were found in the search. The beach has been closed. Both reports noted a run of attacks in Australia this year, including four within 48 hours in January.",
+          "source": "BBC / The Straits Times (wire)",
+          "published_at": "2026-12-06T11:04+08:00",
+          "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo"
         },
         {
           "id": "n06_spm",
-          "headline": "Malaysia sets 11 to 18 January for re-sits of leaked SPM exam papers",
+          "headline": "Three teachers to be charged on Monday over Malaysia's SPM exam leak; re-sits set for 11 to 18 January",
           "category": "Malaysia",
-          "summary": "Malaysia's Examination Syndicate has scheduled the re-sits of the leaked Sijil Pelajaran Malaysia 2026 papers for 11 to 18 January 2027. The revised timetable covers Mathematics, Science, Physics, History, Business and Biology, and the syndicate said the dates allow time to print and distribute papers securely and for candidates to prepare. Three teachers have been arrested over the leaks, according to earlier reports.",
+          "summary": "Three teachers implicated in the leak of this year's Sijil Pelajaran Malaysia (SPM) examination papers are expected to be charged at the Ipoh Sessions Court on 7 Dec under the Official Secrets Act, Attorney-General Mohd Dusuki Mokhtar said, according to The Straits Times. He said the prosecution had studied the evidence and found grounds to charge them, and called the move 'a firm stand against attempts to undermine the integrity and fairness of the national education system'. The Examinations Syndicate has scheduled re-sits of the leaked papers for 11 to 18 January 2027.",
           "source": "The Straits Times",
-          "published_at": "2026-12-06T08:30+08:00",
-          "url": "https://www.straitstimes.com/asia/se-asia/malaysia-exam-leaks-dates-for-spm-paper-re-sits-set-for-jan-11-to-18-2027"
+          "published_at": "2026-12-06T10:42+08:00",
+          "url": "https://www.straitstimes.com/asia/se-asia/three-teachers-to-be-charged-in-ipoh-on-dec-7-over-2026-spm-paper-leak"
         },
         {
           "id": "n06_tiger",
@@ -486,19 +469,100 @@
           "source": "Mothership (wire) / Al Jazeera",
           "published_at": "2026-12-05T23:45+08:00",
           "url": "https://mothership.sg/2026/12/man-utd-fans-protest/"
+        },
+        {
+          "id": "q06_qatar",
+          "headline": "Malaysia and Qatar look to expand defence cooperation, Zahid says",
+          "category": "Malaysia / Qatar",
+          "summary": "Malaysia and Qatar are seeking to widen defence cooperation in areas including technology, training and manufacturing, Deputy Prime Minister Ahmad Zahid Hamidi said after meeting Qatar's deputy prime minister and defence minister, Sheikh Saoud bin Abdulrahman Al Thani, on the sidelines of the Doha Forum on Saturday. He said the proposals include holding the first meeting of a Joint Defence Cooperation Committee in Kuala Lumpur next year, and that Malaysia had invited Qatar to the LIMA 2027 maritime and aerospace exhibition in April.",
+          "source": "CNA",
+          "published_at": "2026-12-06T11:50+08:00",
+          "url": "https://www.channelnewsasia.com/asia/malaysia-qatar-seeking-expand-defence-cooperation-6607461"
+        },
+        {
+          "id": "q06_meta",
+          "headline": "Meta says it has removed more than 1.5 million under-16 accounts in Australia since the social media ban began",
+          "category": "Australia / Technology",
+          "summary": "Meta said on Sunday that it had barred access to more than 1.5 million Facebook and Instagram accounts belonging to Australians under 16 since the country's ban on social media for that age group took effect in December 2025. In a compliance report, the company said it had stepped up 'proactive AI enforcement', made reporting easier for parents and strengthened efforts to stop teenagers registering again. Australia's internet regulator has previously found that most teenagers were still using the platforms, and the government has criticised technology companies for not doing enough to comply, the wire report said.",
+          "source": "The Straits Times (wire)",
+          "published_at": "2026-12-06T14:12+08:00",
+          "url": "https://www.straitstimes.com/asia/australianz/meta-says-australia-social-media-ban-hit-1-5-million-teen-accounts-in-first-year"
+        },
+        {
+          "id": "q06_java",
+          "headline": "Market building partly collapses in Indonesia's East Java, killing at least three",
+          "category": "Indonesia",
+          "summary": "A section of the two-storey Singosari Market in Malang regency, East Java, collapsed before dawn on Sunday, killing at least three people and injuring one, officials said. Sadono Irawan of the Malang disaster management agency said the western side of the building came down between 3.30am and 4am, and that the number of victims could rise because traders were already at work. Rescuers used excavators to move concrete as they searched for people feared trapped. The cause was not yet known, The Straits Times reported.",
+          "source": "The Straits Times",
+          "published_at": "2026-12-06T12:59+08:00",
+          "url": "https://www.straitstimes.com/asia/se-asia/market-building-collapses-in-indonesias-east-java-leaving-3-dead"
+        },
+        {
+          "id": "q06_srilanka",
+          "headline": "Sri Lanka arrests 120 foreign nationals in raid on suspected scam centre in Colombo",
+          "category": "Sri Lanka / Crime",
+          "summary": "Sri Lankan police said on Sunday that they had arrested 120 foreign nationals in a raid on a suspected cyber-scam centre in Colombo on 4 Dec, acting on information from a Chinese team assisting local investigators. Those detained were 39 Chinese, 79 Vietnamese and two Cambodian nationals, and all were remanded until 16 Dec, police said. The authorities say international scam networks have increasingly moved operations to Sri Lanka, the wire report carried by The Straits Times said.",
+          "source": "The Straits Times (wire)",
+          "published_at": "2026-12-06T13:13+08:00",
+          "url": "https://www.straitstimes.com/asia/south-asia/sri-lanka-arrests-120-in-chinese-backed-scam-crackdown"
+        },
+        {
+          "id": "q06_nz",
+          "headline": "New Zealand: Labour wins a second recount, leaving Luxon's outgoing coalition one seat short; Luxon to act as finance minister",
+          "category": "New Zealand",
+          "summary": "New Zealand's Labour Party won a recount in the Hamilton East electorate, where its candidate Georgie Dansey polled 16,223 votes to 16,034 for National's Ryan Hamilton, according to a district court ruling reported by a wire agency. Labour had already won a recount in Wairarapa. The results leave National, ACT and New Zealand First, the parties of the outgoing government, one seat short of a majority after the 7 Nov election, so caretaker Prime Minister Christopher Luxon also needs the new Opportunity party. Mr Luxon said on Sunday that he would be acting finance minister from 9 Dec while the talks continue, with the portfolios of ministers who lost their seats shared among colleagues.",
+          "source": "The Straits Times (wire)",
+          "published_at": "2026-12-06T11:45+08:00",
+          "url": "https://www.straitstimes.com/asia/australianz/new-zealand-acting-prime-minister-luxon-to-be-acting-finance-minister"
+        },
+        {
+          "id": "q06_jokowi",
+          "headline": "Indonesia's former president Jokowi denies any link to alleged wiretapping and treason plots against Prabowo",
+          "category": "Indonesia",
+          "summary": "Former Indonesian president Joko Widodo has denied any connection to alleged wiretapping and treason plots targeting President Prabowo Subianto, The Straits Times reported. In a four-minute video posted on his social media accounts on the evening of 4 Dec, he said he had learnt of the alleged plots only through media reports, and urged the public not to draw conclusions before the cases have been examined in court.",
+          "source": "The Straits Times",
+          "published_at": "2026-12-06T11:25+08:00",
+          "url": "https://www.straitstimes.com/asia/se-asia/indonesia-ex-president-jokowi-denies-involvement-in-wiretapping-treason-scandal"
+        },
+        {
+          "id": "q06_uvira",
+          "headline": "Fighting in eastern DR Congo moves towards Uvira as residents flee, Al Jazeera reports",
+          "category": "DR Congo",
+          "summary": "Clashes between the Congolese army and fighters of the Front for the Refoundation of the Nation (FRN), a movement led by former president Joseph Kabila, have spread across the Ruzizi Plain in South Kivu, Al Jazeera reported from the area. Residents are fleeing towards the lakeside town of Uvira and into neighbouring Burundi. The report said the escalation followed the reported capture of Luvungi, about 65km north of Uvira, which news agencies attributed to local and rebel sources. Uvira briefly fell to rebels last year. The Congolese government describes the FRN as a continuation of the AFC-M23 coalition.",
+          "source": "Al Jazeera",
+          "published_at": "2026-12-06T10:02+08:00",
+          "url": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira"
+        },
+        {
+          "id": "q06_ecuador",
+          "headline": "Floods and landslides in Ecuador leave at least one dead and three missing",
+          "category": "Ecuador / Weather",
+          "summary": "Heavy rain that began on Friday night has caused floods and landslides in Ecuador, where at least one person died and three were missing on the coast, the national emergency services said on Saturday. The armed forces said they carried out evacuations by boat, and more than 100 homes were reported affected. Al Jazeera, citing a wire agency, linked the rain to a strong El Nino expected to peak in December and January. The International Organization for Migration said more than 144,000 people have been affected by heavy rain and related disasters since Ecuador declared a red alert in August.",
+          "source": "Al Jazeera (with wire)",
+          "published_at": "2026-12-06T13:45+08:00",
+          "url": "https://www.aljazeera.com/news/2026/12/6/heavy-rains-trigger-floods-and-landslides-in-ecuador-as-el-nino-intensifies"
+        },
+        {
+          "id": "q06_albania",
+          "headline": "Albanian prosecutors open corruption investigation into a former defence minister",
+          "category": "Albania",
+          "summary": "Albania's special prosecution office against corruption and organised crime said on Saturday that it had opened an investigation into former defence minister Olta Xhacka and her husband on suspicion of corruption and money laundering, Al Jazeera reported, citing a wire agency. The office's statement identified the two by their initials only. Ms Xhacka, now a member of parliament for the ruling Socialist Party, was defence minister from 2017 to 2020 and foreign minister from 2021 to 2023; her response was not included in the report. Albania has seen months of protests accusing Prime Minister Edi Rama's government of corruption.",
+          "source": "Al Jazeera (with wire)",
+          "published_at": "2026-12-06T12:11+08:00",
+          "url": "https://www.aljazeera.com/news/2026/12/6/albanian-prosecutors-probe-former-defence-minister-for-corruption"
         }
       ]
     },
     "singapore": {
       "label": "Singapore",
-      "ai_summary": "Standard Chartered's online and mobile banking in Singapore was still down on Sunday morning, a day after it failed, and Instarem had announced no restart for its suspended platform and frozen Amaze cards in the reports read for this edition. Banks are also drawing a line on AI assistants: OCBC says it blocks third-party agents such as Muse from acting inside customers' accounts, though in a Straits Times test the agent eventually reached the login page. Saturday's Leaders' Retreat agreements with Malaysia remain the main policy news, and President Tharman starts a state visit to Oman today. The lighter talk is about food and property, from roast goose to a Bishan maisonette sold for nearly S$1.7 million. Standard Chartered says its branches, call centres and automated services still work but has given no time for a fix, so its customers and anyone travelling on an Amaze card should plan on another way to pay today.",
+      "ai_summary": "Standard Chartered's online and mobile banking outage is a suspension by the bank itself: the Monetary Authority of Singapore says it followed a group decision to add cybersecurity controls in several markets, and that it is following up closely on the disruption and its root causes. The outage has run past a day here with no restoration time given, and Instarem's separate suspension continues without an update in today's reports. Elsewhere the day is light, with police investigating a man over a power bank jammed into a drink-container return machine. The talk is of a disqualified half-marathon runner and a South Korean nominee's apology for old remarks about Singaporeans. Standard Chartered customers should plan on branches, automated services and the phone line for now.",
       "weather": {
         "forecast": "Thundery Showers",
-        "temp_low": 24,
+        "temp_low": 25,
         "temp_high": 34,
         "humidity_low": 60,
         "humidity_high": 95,
-        "as_of": "2026-12-06T06:00+08:00",
+        "as_of": "2026-12-06T12:00+08:00",
         "source": "NEA",
         "url": "https://www.weather.gov.sg/weather-forecast-24hrforecast/"
       },
@@ -526,12 +590,12 @@
       "stories": [
         {
           "id": "p05_scb",
-          "headline": "Standard Chartered's online and mobile banking in Singapore still unavailable on Sunday morning, a day after the disruption began",
+          "headline": "MAS says Standard Chartered suspended online and mobile banking as the group added cybersecurity controls; outage spans Asia and Africa",
           "category": "Finance / Technology",
-          "summary": "Standard Chartered Singapore's online and mobile banking services remained unavailable on Sunday morning after a disruption that began on Saturday, CNA reported. A bank spokesperson confirmed on Saturday evening that the services were temporarily unavailable, apologised and said the bank was working to restore them as soon as possible. Customers can call the contact centres, use automated banking services or visit branches in the meantime. A notice on the bank's website at about 8am on Sunday said it was performing maintenance on its digital banking services and that other channels were operating normally. Reports on the outage tracker Downdetector began on Saturday morning and peaked at nearly 60 at about 5.30pm, CNA said. The bank has not given a cause beyond maintenance or a time for restoration.",
-          "source": "CNA / The Straits Times",
-          "published_at": "2026-12-06T08:23+08:00",
-          "url": "https://www.channelnewsasia.com/singapore/standard-chartered-bank-singapore-digital-services-down-6607326"
+          "summary": "Standard Chartered's digital banking outage has affected customers across Asia and Africa over the weekend, a wire report carried by The Straits Times said. The Monetary Authority of Singapore told the agency that the bank informed it on 5 Dec of a temporary suspension of internet and mobile banking services, and that the suspension followed 'a decision taken by the Standard Chartered Group to implement additional cybersecurity controls across a number of markets'. MAS said it is following up closely on the disruption and its root causes. The bank's websites in markets including Singapore, Hong Kong, India, Pakistan, Kenya and Botswana posted maintenance notices without giving a cause or an expected duration, and the bank did not immediately respond to a request for comment, the report said. CNA reported that the Singapore services were still unavailable on Sunday morning and that customers can use branches, contact centres and automated banking services in the meantime. Neither report gave a time for restoration.",
+          "source": "The Straits Times (wire) / CNA",
+          "published_at": "2026-12-06T11:02+08:00",
+          "url": "https://www.straitstimes.com/world/europe/standard-chartered-suffers-widespread-digital-banking-outage"
         },
         {
           "id": "p05_instarem",
@@ -552,67 +616,49 @@
           "url": "https://www.straitstimes.com/tech/ocbc-blocks-ai-agents-like-muse-from-transacting-on-users-behalf-other-banks-discourage-use"
         },
         {
-          "id": "o05_retreat",
-          "headline": "PM Wong and Anwar end Leaders' Retreat in Ipoh with agreements on boundary coordinates, nuclear safety and youth exchanges",
-          "category": "Foreign relations / Malaysia",
-          "summary": "Prime Minister Lawrence Wong and Malaysian Prime Minister Anwar Ibrahim ended the 13th Malaysia-Singapore Leaders' Retreat in Ipoh on Saturday with a joint press conference, after witnessing the exchange of agreements on the Johor Strait boundary coordinates, nuclear safety and security, and youth and sports exchanges. Mr Wong said the two countries should 'work towards mutually acceptable solutions, without allowing these issues to overshadow our broader relationship'. The leaders also discussed outstanding bilateral issues, some of which have remained 'unresolved for decades', The Straits Times reported. Mr Wong said more talent flows between the two countries would support manpower needs in the Johor-Singapore Special Economic Zone, and named economic partnership, connectivity and energy resilience as areas of progress over the past year.",
-          "source": "The Straits Times / CNA / Mothership",
-          "published_at": "2026-12-05T12:30+08:00",
-          "url": "https://www.straitstimes.com/singapore/top-leaders-agree-that-spore-malaysia-should-approach-complex-outstanding-issues-constructively"
+          "id": "q06_bcrs",
+          "headline": "Man under police investigation after a power bank was inserted into a drink-container return machine in Bukit Batok",
+          "category": "Crime / Environment",
+          "summary": "A man is being investigated after he allegedly put a power bank into a Return Right beverage container return machine at the void deck of Block 228 Bukit Batok Central on 1 Dec, the National Environment Agency and scheme operator BCRS Ltd said in a joint statement on Sunday. CCTV footage showed him inserting it after returning an eligible container; it jammed and damaged the machine's compactor. Network operator SGRecycle made a police report on 2 Dec, and police have identified the man. The agencies said such acts could pose public safety risks, and reminded the public that power banks and other e-waste belong at designated e-waste collection points. Mischief carries up to two years' jail, a fine or both.",
+          "source": "CNA",
+          "published_at": "2026-12-06T14:46+08:00",
+          "url": "https://www.channelnewsasia.com/singapore/bcrs-nea-beverage-container-return-machine-mischief-power-bank-6607591"
         },
         {
-          "id": "o05_maritime",
-          "headline": "Singapore and Malaysia update Johor Strait boundary coordinates to a modern mapping system; the boundary itself is unchanged, MFA says",
-          "category": "Foreign relations / Malaysia",
-          "summary": "Singapore and Malaysia exchanged a supplementary agreement in Ipoh on Saturday that updates the geographical coordinates of their boundary in the Johor Strait to the World Geodetic System 1984 datum, a global reference system. The Ministry of Foreign Affairs said this lets both countries locate the existing boundary using a modern reference system and that it 'does not alter the boundary agreed upon in the 1995 Agreement', which defined the line with 72 coordinates in a mapping system from the late 1960s. Mr Wong called the agreement 'the culmination of five years of hard work', The Straits Times reported.",
-          "source": "CNA / The Straits Times / Mothership",
-          "published_at": "2026-12-05T10:19+08:00",
-          "url": "https://www.channelnewsasia.com/singapore/singapore-malaysia-maritime-boundary-dispute-leaders-retreat-6604236"
-        },
-        {
-          "id": "o05_sia",
-          "headline": "SIA and Malaysia Airlines passengers on the Singapore-KL route can switch to an earlier flight on either airline from early 2027",
-          "category": "Transport / Aviation",
-          "summary": "Eligible travellers flying between Singapore and Kuala Lumpur on Singapore Airlines or Malaysia Airlines will be able to switch to an earlier flight on either carrier from early 2027 if their plans change, Prime Minister Lawrence Wong said at the Leaders' Retreat in Ipoh. He called it an 'enhanced fare arrangement' and gave no further details. An SIA spokesperson told CNA it is part of the two airlines' joint business partnership, which was launched in June 2026.",
-          "source": "The Straits Times / CNA",
-          "published_at": "2026-12-05T14:48+08:00",
-          "url": "https://www.straitstimes.com/singapore/politics/more-convenience-for-flights-between-spore-and-kl-from-early-2027"
-        },
-        {
-          "id": "o05_nuclear",
-          "headline": "NEA and Malaysia's atomic energy department to share nuclear safety know-how under a new agreement",
-          "category": "Foreign relations / Energy",
-          "summary": "An agreement between Singapore's National Environment Agency and Malaysia's Department of Atomic Energy, signed in November and exchanged at the Leaders' Retreat on Saturday, covers radiation protection and monitoring, nuclear security and safeguards, and emergency preparedness. Both sides also pledged to share scientific and technical information, pursue joint studies and coordinate more closely in regional forums. NEA chief executive Geraldine Low said the agency is strengthening its capabilities 'as countries in the region explore the potential deployment of nuclear energy'.",
+          "id": "q06_fert",
+          "headline": "Fertility support has to go beyond subsidies, Minister of State Rahayu Mahzam says",
+          "category": "Health / Family",
+          "summary": "Subsidising fertility treatment is only one part of what couples need, and a wider ecosystem of support is required, Minister of State for Health Rahayu Mahzam said at a dialogue organised by the non-profit Fertility Support SG, The Straits Times reported. She noted that the Government co-funds assisted reproduction procedures at public hospitals. Ms Rahayu is a member of the Marriage and Parenthood Reset Workgroup, an inter-agency effort examining financial costs, work-life support and housing, which is expected to publish its recommendations by early 2027.",
           "source": "The Straits Times",
-          "published_at": "2026-12-05T13:05+08:00",
-          "url": "https://www.straitstimes.com/singapore/politics/singapore-malaysia-to-share-nuclear-knowledge-safety-protocols-under-new-agreement"
+          "published_at": "2026-12-06T11:35+08:00",
+          "url": "https://www.straitstimes.com/singapore/health/ecosystem-of-support-needed-for-those-seeking-fertility-treatments-rahayu"
         },
         {
-          "id": "o05_sez",
-          "headline": "PM Wong: changes in global trade make the case for the Johor-Singapore SEZ 'even more compelling'",
-          "category": "Economy / Malaysia",
-          "summary": "Asked how the two countries can respond to higher US tariffs and tighter curbs on exports of advanced AI chips, Mr Wong said changes in the global environment 'make the rationale for the SEZ even more compelling'. He said the Johor-Singapore Special Economic Zone is not a reaction to US tariffs or chip restrictions but a 'strategic imperative' to bring the two sides closer together. He was speaking at the joint press conference with Mr Anwar in Ipoh.",
-          "source": "CNA / The Straits Times",
-          "published_at": "2026-12-05T13:33+08:00",
-          "url": "https://www.channelnewsasia.com/singapore/malaysia-singapore-sez-tariffs-ai-chips-lawrence-wong-anwar-6604511"
+          "id": "q06_joochiat",
+          "headline": "Driver arrested for suspected drug offences after car hits a road divider on Still Road",
+          "category": "Crime / Transport",
+          "summary": "A 41-year-old man was arrested for suspected drug-related offences and driving under the influence of drugs after his car is believed to have skidded and hit a road divider along Still Road, in the Joo Chiat area, at about 4.40am on 4 Dec, police said in response to queries from The Straits Times. A vaporiser pod and drug paraphernalia were found in the car, and the vaporiser-related offence has been referred to the Health Sciences Authority. Investigations are continuing.",
+          "source": "The Straits Times",
+          "published_at": "2026-12-06T14:59+08:00",
+          "url": "https://www.straitstimes.com/singapore/man-arrested-for-drug-related-offences-after-car-smashes-into-road-divider-in-joo-chiat"
         },
         {
-          "id": "n06_tharman",
-          "headline": "President Tharman begins a state visit to Oman on Sunday",
-          "category": "Foreign relations",
-          "summary": "President Tharman Shanmugaratnam is due to make a state visit to Oman from 6 to 8 December at the invitation of Sultan Haitham bin Tarik, with a ceremonial welcome and state banquet at Al Alam Palace in Muscat. It is Singapore's second state visit to Oman, after President S R Nathan's in 2009, and follows the Sultan's state visit to Singapore in December 2023. A business mission led by the Singapore Business Federation will accompany the visit, and the President will also meet Omani youth organisations and Singaporeans living there. The visit was announced earlier in the week; this card is based on Mothership's report of the programme.",
-          "source": "Mothership",
-          "published_at": "2026-12-05T11:36+08:00",
-          "url": "https://mothership.sg/2026/12/president-tharman-state-visit-oman/"
+          "id": "p05_korea",
+          "headline": "South Korean interior minister nominee apologises for 2011 remarks disparaging Singaporeans",
+          "category": "Foreign relations / Trending",
+          "summary": "Han Jun-ho, President Lee Jae Myung's nominee for South Korea's interior minister, apologised on Sunday for remarks he made about Singapore in a 2011 interview. In a brief statement to a wire agency he said: 'I apologise for having used ill-considered language during the interview.' Korean media reported on 4 Dec that Mr Han, then a television presenter who had written a travel book on Singapore, described its ethnic communities in derogatory terms while remarking on the country's cleanliness. Opposition lawmakers have urged President Lee to withdraw the nomination, and Mr Han still faces a parliamentary confirmation hearing.",
+          "source": "The Straits Times (wire) / Mothership",
+          "published_at": "2026-12-06T10:35+08:00",
+          "url": "https://www.straitstimes.com/asia/east-asia/south-korean-minister-nominee-apologises-for-singapore-remarks"
         },
         {
-          "id": "o05_vape",
-          "headline": "Two men charged after more than 2,900 vaporisers and 700 etomidate pods seized at Woodlands Checkpoint",
-          "category": "Crime / Courts",
-          "summary": "Two Malaysian men, aged 24 and 25, have been charged over separate seizures at Woodlands Checkpoint on 25 Nov, the Immigration and Checkpoints Authority and the Health Sciences Authority said in a joint statement on Saturday. In one case officers found 700 vaporiser pods, later confirmed by laboratory tests to contain etomidate, in 14 bundles hidden in the side walls of a car boot. In the other, the driver is accused of trying to bring in vaporisers and related components; more than 2,900 were seized in all.",
-          "source": "CNA / The Straits Times",
-          "published_at": "2026-12-05T11:55+08:00",
-          "url": "https://www.channelnewsasia.com/singapore/vapes-etomidate-pods-woodlands-checkpoint-two-men-charged-6606436"
+          "id": "q06_runner",
+          "headline": "Singapore Athletics defends disqualification of half-marathon runner over a drink taken at a bottle station",
+          "category": "Sport / Trending",
+          "summary": "Runner Cloey Wong, who crossed the line third in the women's half marathon at the national championships on Saturday, was disqualified for allegedly taking another runner's drink, CNA reported. National distance runner Soh Rui Yong was among those who questioned the decision, pointing to World Athletics technical rules that provide for a warning for a first offence of this kind. Singapore Athletics said, without naming the athlete, that technical officials reviewed video footage and found an infringement of the rule on designated athlete bottle stations, that the rule had been specifically highlighted at a pre-race briefing, and that an appeal was rejected. The race was part of the Singapore International Marathon.",
+          "source": "CNA / Mothership",
+          "published_at": "2026-12-06T09:56+08:00",
+          "url": "https://www.channelnewsasia.com/singapore/singapore-athletics-disqualification-athlete-half-run-marathon-6606881"
         },
         {
           "id": "n06_hougang",
@@ -622,24 +668,6 @@
           "source": "The Straits Times",
           "published_at": "2026-12-05T21:57+08:00",
           "url": "https://www.straitstimes.com/singapore/courts-crime/man-arrested-for-shoving-police-officer-after-chase-on-foot-in-hougang"
-        },
-        {
-          "id": "o05_pie",
-          "headline": "Motorcyclist dies in PIE accident; 68-year-old car driver arrested",
-          "category": "Transport / Police",
-          "summary": "A motorcyclist died after an accident on the Pan-Island Expressway towards Changi Airport at about 4.40am on Saturday, police said; the rider was pronounced dead at the scene by an SCDF paramedic. A 68-year-old car driver was arrested for driving without due care and attention causing death, and investigations are continuing. The Straits Times noted other recent fatal motorcycle accidents, including one on the AYE on 2 Dec.",
-          "source": "The Straits Times",
-          "published_at": "2026-12-05T12:15+08:00",
-          "url": "https://www.straitstimes.com/singapore/motorcyclist-dies-car-driver-arrested-after-accident-on-pie"
-        },
-        {
-          "id": "o05_yishun",
-          "headline": "Driver jailed for just over 12 months after drink-driving accident left a three-year-old boy with permanent disabilities",
-          "category": "Courts",
-          "summary": "A 44-year-old woman was sentenced to 12 months and two weeks in jail after pleading guilty on 4 Dec to driving without due care and attention, Mothership reported, citing Shin Min Daily News and court documents; she was also banned from driving for seven years after her release. She had been drinking before she knocked down the boy at a pedestrian crossing in a Yishun HDB estate on 20 Jan 2024. The boy will need a full-time caregiver, the report said.",
-          "source": "Mothership (citing Shin Min Daily News and court documents)",
-          "published_at": "2026-12-05T11:16+08:00",
-          "url": "https://mothership.sg/2026/12/boy-knocked-down-yishun-permanent-disabilities-driver-12-months-jail/"
         },
         {
           "id": "p05_imh",
@@ -678,24 +706,6 @@
           "url": "https://www.straitstimes.com/singapore/young-adults-know-that-help-is-available-but-why-is-asking-for-help-sometimes-difficult"
         },
         {
-          "id": "o05_clementi",
-          "headline": "Clementi Nature Trail opens, linking Clementi Road and the Ulu Pandan Park Connector",
-          "category": "Environment / Recreation",
-          "summary": "The Clementi Nature Trail officially opened on Saturday, giving walkers a continuous 2km route between Clementi Road and the Ulu Pandan Park Connector. Newly completed sections along Clementi Stream and the Bukit Timah First Diversion Canal now join an existing 500m route from Ulu Pandan Road. The National Parks Board carried out environmental impact assessments before work began in 2025, and the trail brings the green network within the Clementi Nature Corridor to about 14km.",
-          "source": "The Straits Times / CNA",
-          "published_at": "2026-12-05T11:28+08:00",
-          "url": "https://www.straitstimes.com/singapore/newly-completed-clementi-nature-trail-links-clementi-road-and-ulu-pandan-park-connector"
-        },
-        {
-          "id": "o05_lift",
-          "headline": "False ceiling at a Jurong West HDB lift lobby collapsed after a screw corroded, town council says",
-          "category": "Neighbourhood",
-          "summary": "Part of the false ceiling at the ground-floor lift lobby of Block 528 Jurong West Street 52 fell on 18 Nov at about 7.30am, exposing metal bars and wiring, Shin Min Daily News reported. West Coast-Jurong West Town Council said a fixing screw had corroded. It said it has removed the whole false ceiling and its supporting structure, taken down similar installations at other blocks, and apologised to residents.",
-          "source": "Mothership (citing Shin Min Daily News)",
-          "published_at": "2026-12-05T12:47+08:00",
-          "url": "https://mothership.sg/2026/12/hdb-lift-lobby-jurong-west-collapse/"
-        },
-        {
           "id": "p05_hdb",
           "headline": "Bishan executive maisonette sells for S$1,698,888, which Mothership says is a record for an HDB executive resale flat",
           "category": "Housing",
@@ -703,15 +713,6 @@
           "source": "Mothership (citing HDB resale records)",
           "published_at": "2026-12-05T18:08+08:00",
           "url": "https://mothership.sg/2026/12/executive-hdb-resale-sin-ming-avenue-million/"
-        },
-        {
-          "id": "p05_korea",
-          "headline": "South Korean interior minister nominee faces calls to withdraw over 2011 remarks disparaging Singaporeans, Korean media report",
-          "category": "Foreign relations / Trending",
-          "summary": "Han Jun-ho, the nominee for South Korea's interior and safety minister, is facing criticism after remarks he made in 2011 resurfaced, Mothership reported, citing the JoongAng Daily. In an interview about a travel book on Singapore that he wrote while working as a broadcaster, he described the country's ethnic communities in derogatory terms while praising its cleanliness, and said it had 'so few talented people', according to the report. Reform Party lawmaker Lee Jun-seok wrote on Facebook that there was 'no place for a racist' in the cabinet, and the conservative People Power Party called on him to resign or withdraw, the Chosun Daily reported. The account rests on Korean media reports relayed by Mothership; this brief has not seen the original interview.",
-          "source": "Mothership (citing JoongAng Daily and Chosun Daily)",
-          "published_at": "2026-12-05T15:59+08:00",
-          "url": "https://mothership.sg/2026/12/korea-minister-nominee-singaporeans-filthiest-people-comment/"
         },
         {
           "id": "p05_hillview",
@@ -744,11 +745,11 @@
     },
     "wars": {
       "label": "Wars & Conflicts",
-      "ai_summary": "The Gulf war's shipping front widened on Saturday, when Iran's Revolutionary Guards reported five tankers ablaze in the eastern Strait of Hormuz and a British agency recorded attacks on tankers anchored off the UAE; neither account says who was responsible. The Saudi-Houthi exchange has moved on to named targets: the coalition told civilians to leave a Sanaa fuel depot and explosions were later heard there, after the Houthis threatened a Riyadh tower and Aramco's headquarters. In Ukraine, officials said daytime Russian strikes killed three people in Zaporizhzhia and two in the Rivne region, though the Zaporizhzhia nuclear plant got its outside power line back after ten days. Lebanon's confrontation is political for now, with Hezbollah's leader promising open-ended protests but no fight with the army. Watch whether the Houthis act on the Riyadh threat, and for Ukraine's overnight air-raid tally, which had not been published when this edition closed.",
+      "ai_summary": "Gaza became the most active front again on Sunday, when Israel announced it had killed the man it calls the fifth Hamas military chief to die in this war; Hamas has not confirmed it. The claim lands on the day Israel's own leadership may change, with Gadi Eisenkot due to present a government or ask for more time by tonight. In Ukraine the overnight tally arrived: Kyiv says it stopped 117 of 127 Russian drones, but evening strikes on Zaporizhzhia injured 23 people. The Gulf was quieter in today's reports after Saturday's tanker fires, and the CIA director's public forecasts point to a long haul on both fronts, with Iran squeezed by blockade and Russia expected to fight through winter. Watch for Hamas's response, and for whether the Houthis act on their threat against Riyadh.",
       "theatres": [
         {
           "name": "Russia-Ukraine War",
-          "status": "No overnight air-raid tally for 6 Dec had been published when this edition closed. On 5 Dec, Ukrainian officials said Russian strikes killed three people in Zaporizhzhia and two in the Rivne region, a day after a large missile and drone attack that targeted the Kaniv dam. Energoatom said the Zaporizhzhia nuclear plant was reconnected to Ukraine's grid on 5 Dec. The Kremlin said Europeans must clarify their position before the format of talks can change.",
+          "status": "Ukraine's Air Force said it shot down or suppressed 117 of 127 drones Russia launched overnight into 6 Dec, with hits at six locations. Officials said evening strikes on Zaporizhzhia on 5 Dec injured 23 people, after daytime strikes that day killed three there and two in the Rivne region. CIA director John Ratcliffe said Vladimir Putin is unlikely to consider a negotiated end before spring. The Zaporizhzhia nuclear plant was reconnected to Ukraine's grid on 5 Dec.",
           "timeline": [
             {
               "date": "2022-02-24",
@@ -9707,12 +9708,30 @@
               "event": "Kremlin spokesman Dmitry Peskov said Russia wanted European countries to clarify their position before any change to the format of Ukraine talks, Russian state media reported, a day after the EU, five European powers, NATO and Ukraine called for four-way envoy talks to begin as soon as possible. He cited a purported transcript of a British-French leaders' call that London and Paris have dismissed as a forgery.",
               "source": "The Straits Times (wire, citing Russian state media)",
               "url": "https://www.straitstimes.com/world/europe/kremlin-says-it-wants-europeans-to-clarify-their-position-on-ukraine-talks-state-media-report"
+            },
+            {
+              "date": "2026-12-05",
+              "event": "A regional official said the number of people injured in Russian strikes on Zaporizhzhia on the evening of 5 Dec had risen to 23, including four children; residential buildings and infrastructure were damaged.",
+              "source": "Ukrinform",
+              "url": "https://www.ukrinform.net/rubric-ato/4192145-russian-strike-on-zaporizhzhia-injures-23-including-four-children.html"
+            },
+            {
+              "date": "2026-12-05",
+              "event": "CIA director John Ratcliffe told the Reagan National Defense Forum that Vladimir Putin is unlikely to consider a diplomatic end to the war until at least spring, called the front 'virtually a strategic stalemate' and said US intelligence expects Ukrainian forces to hold their positions through the coming months. The Russian embassy in Washington did not immediately comment.",
+              "source": "CNA (wire)",
+              "url": "https://www.channelnewsasia.com/world/russia-unlikely-weigh-deal-end-ukraine-war-until-spring-cia-chief-says-6607396"
+            },
+            {
+              "date": "2026-12-06",
+              "event": "Ukraine's Air Force said Russia launched 127 attack and decoy drones from the evening of 5 Dec, 54 of them jet-powered, and that 117 had been shot down or suppressed by 07:30 on 6 Dec, with hits at six locations. The figures are Ukrainian official counts; Russia did not comment in the reports read for this edition.",
+              "source": "Ukrinform (citing the Ukrainian Air Force)",
+              "url": "https://www.ukrinform.net/rubric-ato/4192153-air-defense-intercepts-117-of-127-drones-launched-by-russia-against-ukraine.html"
             }
           ]
         },
         {
           "name": "US/Israel-Iran (Strait of Hormuz)",
-          "status": "Iran's Revolutionary Guards said on 5 Dec that five tankers were hit by explosions and fires in the eastern Strait of Hormuz, without assigning a cause, and a UK maritime agency reported four tanker incidents off the UAE in two days. The Houthis threatened named sites in Riyadh and explosions were later reported in Sanaa. Iran's and Saudi Arabia's foreign ministers met in Doha. The cause of the 4 Dec US F-16 loss remains disputed.",
+          "status": "No new attack on shipping was reported in the feeds read on 6 Dec. Iran's Revolutionary Guards said on 5 Dec that five tankers were hit by explosions and fires in the eastern Strait of Hormuz, without assigning a cause, and a UK maritime agency reported four tanker incidents off the UAE in two days. The Houthis threatened named sites in Riyadh and explosions were later reported in Sanaa. CIA director John Ratcliffe said Iran would have no oil income by the end of 2026 under the US blockade; Iran's and Saudi Arabia's foreign ministers met in Doha.",
           "timeline": [
             {
               "date": "2026-08-16",
@@ -14795,12 +14814,18 @@
               "event": "US Defense Secretary Pete Hegseth urged Congress to approve a US$1.5 trillion military budget, and Pentagon comptroller Jules Hurst said US$45 billion was needed to replenish critical munitions; wire reports said the Iran war has depleted some US stocks and that lawmakers are weighing spending-bill language restricting the war.",
               "source": "The Straits Times (wire)",
               "url": "https://www.straitstimes.com/world/united-states/pentagon-official-puts-58-3-billion-price-tag-on-munitions-gap"
+            },
+            {
+              "date": "2026-12-05",
+              "event": "CIA director John Ratcliffe told the Reagan National Defense Forum that Iran would have no oil income by the end of 2026, citing the US naval blockade and inflation he put at nearly 100 per cent, and said President Trump was 'exercising strategic patience'. The wire report said Qatar and Pakistan were still trying to broker an agreement.",
+              "source": "The Straits Times (wire)",
+              "url": "https://www.straitstimes.com/world/middle-east/iran-to-lose-all-oil-revenue-by-end-of-year-cia-chief-says"
             }
           ]
         },
         {
           "name": "Israel-Gaza & Lebanon",
-          "status": "No new Israeli military action in Gaza or Lebanon was reported in the feeds read for this edition. In Lebanon, Hezbollah's leader announced an open-ended political campaign against the government on 5 Dec while saying the group would not confront the army; the prime minister said at least 80 security personnel had been hurt in protests since 1 Dec. In Israel, Gadi Eisenkot's mandate to form a government expires at midnight on 6 Dec.",
+          "status": "Israel said on 6 Dec that it had killed Nafez Sabih, whom it describes as the head of Hamas's military wing; Hamas had not commented, and a hospital source told Al Jazeera at least four people were killed in a strike on a Gaza City apartment. In Israel, Gadi Eisenkot must announce a government or seek a two-week extension by the night of 6 Dec. In Lebanon, Hezbollah's protest campaign against the government continues.",
           "timeline": [
             {
               "date": "2026-08-16",
@@ -17585,6 +17610,18 @@
               "event": "Israeli media reported that Gadi Eisenkot plans to tell President Herzog he has formed a government before his mandate expires at midnight on 6 Dec, though his bloc holds 48 of the 61 seats needed; caretaker Prime Minister Netanyahu's offers of a rotation deal and a state inquiry into the 7 Oct 2023 attack were rejected, Al Jazeera reported.",
               "source": "Al Jazeera",
               "url": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand"
+            },
+            {
+              "date": "2026-12-06",
+              "event": "Israel's prime minister and defence minister said Israeli forces had killed Nafez Sabih, whom they described as the head of Hamas's military wing and the fifth holder of the post to be killed since October 2023. Hamas had not commented when Al Jazeera published its report; a source at al-Shifa Hospital told the channel at least four people were killed in an Israeli air strike on an apartment in Gaza City earlier in the day.",
+              "source": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack"
+            },
+            {
+              "date": "2026-12-06",
+              "event": "Gadi Eisenkot faced a deadline on the night of 6 Dec to announce a government or ask President Herzog for a 14-day extension. Wire and Al Jazeera reports put his bloc at 47 of the Knesset's 120 seats; leaders of the ultra-Orthodox United Torah Judaism party met on 5 Dec to consider his proposal on military-service exemptions, and he has said he will otherwise swear in a minority government.",
+              "source": "The Straits Times (wire) / Al Jazeera",
+              "url": "https://www.straitstimes.com/world/middle-east/israels-eisenkot-faces-deadline-in-bid-to-end-netanyahu-era"
             }
           ]
         }
@@ -17592,7 +17629,7 @@
     },
     "outbreaks": {
       "label": "Outbreaks",
-      "ai_summary": "No health agency has published new figures since Friday night, so this is a holding day: WHO's 4 December Ebola report for DR Congo was re-read this morning and is still the latest official count. That report remains the one that matters, because the epidemic was still growing and had reached a new health zone in Nord Kivu, where new cases now outnumber Ituri's. The seasonal picture is what readers are more likely to feel: Thailand's flu season is running above its five-year average and Europe's winter wave is building, according to ECDC. Nothing here changes travel advice today, but anyone flying over the year-end should check flu and measles vaccinations now. Fresh CDC and ECDC figures are due in the coming week.",
+      "ai_summary": "No agency has issued new figures since Friday, and this afternoon's re-checks of WHO's Ebola report and the CDC's measles page returned the same numbers as before. Ebola in DR Congo remains the outbreak on the steepest curve: WHO's last report showed it still growing and reaching a new health zone in Nord Kivu, which is now adding cases faster than Ituri. The jump in the US measles count partly reflects a nine-day gap in reporting, and deaths did not rise. For most readers the nearer risk is seasonal, with flu running above average in Thailand and respiratory illness climbing across Europe. With year-end travel close, check flu and measles vaccinations now; the CDC's next weekly count is due later this week.",
       "outbreaks": [
         {
           "name": "DR Congo - Ebola (Bundibugyo virus)",
@@ -17906,7 +17943,7 @@
     },
     "cybersecurity": {
       "label": "CyberSecurity",
-      "ai_summary": "Anthropic and OpenAI confirmed on Saturday that their researchers, using unreleased AI models, each found weaknesses in the cryptography that secures the internet, the discoveries behind the NSA's warning earlier in the week. The companies say there is no immediate threat and have not named the affected algorithms, but both are pulling their own move to post-quantum encryption forward to the first half of 2027. On the incident side, Mixpanel disclosed a new breach affecting some customers and GL.iNet admitted opening reverse shells on customers' routers while cleaning up its own. A report that China-linked hackers used an AI tool to get into US agency networks rounds out a week in which AI turned up on both sides. The patch list itself is unchanged since Friday, so the exploited server products and CISA's latest additions still come first; Mixpanel customers should also expect to re-authorise connected apps.",
+      "ai_summary": "Nothing new has been published since this morning, so the weekend's lead stands: Anthropic and OpenAI say their researchers, using unreleased AI models, each found weaknesses in cryptography that secures the internet. Both say there is no immediate threat and have not named the algorithms, which leaves defenders with nothing to patch yet but a reason to bring post-quantum plans forward. The practical work is still last week's list of exploited server software, led by Veeam's service-provider console and JetBrains TeamCity. CISA's newest must-patch entries cover Ping Identity's PingIDM and Microsoft's Azure API Management. Mixpanel customers should also expect to re-authorise connected apps after its newly disclosed breach. If you patch one thing before Monday, make it whichever of those exploited products you run.",
       "stories": [
         {
           "id": "n06_crypto",
@@ -18303,30 +18340,6 @@
           "cve": null,
           "cvss": null,
           "severity": "INFORMATIONAL"
-        },
-        {
-          "id": "m03_nsa",
-          "headline": "NSA tells national-security system owners to move to post-quantum cryptography now, citing undisclosed AI discoveries",
-          "category": "Advisory / Cryptography",
-          "summary": "The US National Security Agency told owners, operators and vendors of National Security Systems to accelerate their move to post-quantum cryptography immediately, saying frontier AI companies had privately disclosed discoveries that pose 'a significant threat to cryptographic systems protecting sensitive information'. In a separate statement, the NSA, the Office of the National Cyber Director and CISA said the advances do not present an immediate and widespread threat. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle backed the guidance and urged adoption of NIST's post-quantum standards. The statements do not say what was found or which algorithms are affected.",
-          "source": "The Hacker News / BBC / The Straits Times",
-          "published_at": "2026-12-03T15:03+08:00",
-          "url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
-          "cve": null,
-          "cvss": null,
-          "severity": "HIGH"
-        },
-        {
-          "id": "k03_iran",
-          "headline": "Iran-linked hackers step up attacks on internet-exposed control systems at US and UK water and energy utilities",
-          "category": "Threat Actor / ICS",
-          "summary": "A pro-Iranian group is running a 'sustained campaign' against internet-exposed industrial control systems at water, wastewater and energy organisations in the US and UK, The Hacker News reported, citing Palo Alto Networks Unit 42. Unit 42 tracks the cluster as TGR-STA-1128; it is also known as Cyber Av3ngers, Bauxite and the Shahid Kaveh Group, and DomainTools describes it as a unit operating under Iran's Islamic Revolutionary Guard Corps. The researchers said the activity is an escalation from the opportunistic defacements of late 2023 to a methodical campaign against devices from several major manufacturers. The Hacker News is the only outlet read for this item. Utilities should check whether any controllers are reachable from the public internet.",
-          "source": "The Hacker News",
-          "published_at": "2026-12-03T13:44+08:00",
-          "url": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
-          "cve": null,
-          "cvss": null,
-          "severity": "HIGH"
         }
       ]
     }
