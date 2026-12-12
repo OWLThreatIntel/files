@@ -1,35 +1,116 @@
 {
   "meta": {
-    "date": "2026-12-11",
-    "generated_at": "2026-12-11T21:06:40+08:00",
+    "date": "2026-12-12",
+    "generated_at": "2026-12-12T09:07:06+08:00",
     "edition": "Daily News Briefing",
     "sources": [
       "CNA (Singapore, World, Asia and Business RSS via curl; article pages read; wire-sourced items are labelled as wire)",
       "The Straits Times (Singapore, World, Asia and Business RSS via curl; article pages read; many World items are wire copy and are labelled as such; its AI-generated summary boxes were not used as a source)",
-      "BBC World, Middle East, Europe, Asia and US & Canada RSS (curl; article pages read; anchors the Kyiv car-bomb and Punch cards added this edition; BBC times are converted from GMT and the page publication time is used)",
-      "Al Jazeera RSS (Netanyahu protest call and Ukraine overnight-strike articles read; its headline toll of 'at least 16' killed across Ukraine was not used because the figure could not be traced in the article text; video, opinion and sport items skipped)",
-      "Ukrinform RSS (Kyiv car bomb terrorism case, Zelensky's overnight strike figures, the Air Force interception tally, the Zaporizhzhia minibus strike and the General Staff's Bolkhov plant claim; military figures from either side are attributed as claims)",
-      "Mothership (/feed/ still returns a sitemap with no items; homepage scraped and article timestamps read; four items carded on its reporting: the self-checkout jail case, the Toa Payoh declutter, the Aljunied mobility-aid injury and the Singapore-registered office of a man charged in Australia; a sponsored post, non-Singapore items, links passed over in earlier editions and items duplicating CNA/ST cards were not carded)",
+      "BBC World, Middle East, Europe, Asia and US & Canada RSS (curl; article pages read; anchors the Milwaukee shooting, Ukraine holiday-ceasefire, passport-leak and Senate funding cards added this edition; BBC times are converted from GMT once and the page publication time is used)",
+      "Al Jazeera RSS (Somalia aircraft crash article read; Iran-war live blog used only for its attributed summary of Houthi missiles downed near Riyadh; video, opinion and sport items skipped)",
+      "Ukrinform RSS (Zaporizhzhia bus strike, Trump's ceasefire and prisoner-swap statement, the General Staff's Ust-Luga strike claim and NABU's staff data leak; military figures from either side are attributed as claims)",
+      "Mothership (/feed/ still returns a sitemap with no items; homepage scraped; the only page not seen in earlier editions was a parenting feature with an advertorial format, so no new Mothership items were carded; earlier Mothership cards within 24 hours are retained)",
       "NEA 24-hour forecast (data.gov.sg API, fetched fresh)",
-      "LTA COE results (data.gov.sg API re-checked at 21:00 on 11 Dec: the December 2026 first bidding of 9 Dec is still the latest; changes are computed against the November second bidding; next results due 23 Dec)",
-      "WHO Disease Outbreak News API (re-checked at 21:00; latest still DON632 on Ebola, published 4 Dec; the newer DR Congo figure of 13,037 cases is government data reported in a wire story and is labelled as not yet WHO-ratified)",
-      "ECDC CDTR/news feed (no outbreak item newer than 8 Dec)",
+      "LTA COE results (data.gov.sg API re-checked at 09:00 on 12 Dec: the December 2026 first bidding of 9 Dec is still the latest; changes are computed against the November second bidding; next results due 23 Dec)",
+      "WHO Disease Outbreak News API (re-checked at 09:00 on 12 Dec; latest still DON632 on Ebola, published 4 Dec; the newer DR Congo figure of 13,037 cases is government data reported in a wire story and is labelled as not yet WHO-ratified)",
+      "ECDC CDTR/news feed (weekly respiratory virus update for week 49, published 11 Dec, carded from the feed summary)",
       "US CDC measles page (not re-read this edition; the tile carries the 3 Dec count)",
-      "BleepingComputer (RSS feed and security listing returned HTTP 403 to WebFetch at 21:01 on 11 Dec, as they did at 15:01, so no BleepingComputer items could be read this edition; cards added earlier from BleepingComputer are retained and The Hacker News, CNA and The Straits Times cover the new cyber items)",
-      "The Hacker News (feedburner RSS, newest item 17:19 on 11 Dec; its article pages return 403, so the SharePoint zero-day, Citrix NetScaler, GitLab and WalletLink cards are written from the feed summaries and are single-source; CVE IDs were not given in those summaries, so no CVSS is shown)",
-      "CISA KEV catalogue (JSON release of 10 Dec, 1,825 entries, unchanged since the 09:00 edition; Fortinet CVE-2026-147577, PAN-OS CVE-2026-0342 and Microsoft IIS CVE-2026-105519 were added on 10 Dec; JetBrains TeamCity CVE-2026-136858 was also added but had no news write-up in the feeds read, so it is not carded) and NVD API (scores shown are from the NVD records)",
-      "Replaced this edition with newer reports on the same stories: the Maldives cyclone card (the storm has now left), the Kyiv overnight-strike card (now with fuller figures) and the Indonesia vice-president card (the assembly has now voted)",
-      "The Kyiv car bomb, the overnight strikes, Netanyahu's protest call and Iran's holiday extension appear as Top Stories cards and in the Wars timelines; the UK immigration-system flaws and David Jones breach are carded in CyberSecurity, and Josephine Teo's cyber remarks in Singapore",
-      "Anthropic, the maker of the AI model used to compile this briefing, is the subject of the risk-assessment and Time Person of the Year cards; it is reported on the same terms as any other company. OpenAI, a competitor, is the subject of two cards (China subsidiary, Singapore trade-mark case) and is likewise reported neutrally",
-      "Not carded: commentary, analysis, explainer, video and feature pieces (including Al Jazeera's explainer on Iran's Hormuz shipping ban and Straits Times analyses of Netanyahu's prospects); items carried by a single wire report with no second source in the feeds read (Japan's five-year defence budget, the US Senate funding vote, which had not yet happened, the Asian stock sell-off, a Bloomberg report that Mapletree has filed for a Singapore IPO, and the acquittal of an Italian bishop); and lower-impact business items",
-      "Dropped at the 24-hour, 3-day and 14-day cutoffs this edition: 20 Top Stories, 15 Singapore, 1 Outbreaks, 4 Cybersecurity"
+      "BleepingComputer (RSS feed and security listing returned HTTP 403 to WebFetch at 09:01 on 12 Dec, as they did throughout 11 Dec, so no BleepingComputer items could be read this edition; cards added earlier from BleepingComputer are retained and The Hacker News, CNA and Ukrinform cover the new cyber items)",
+      "The Hacker News (feedburner RSS, newest item 00:41 on 12 Dec; article pages read for the Vite and IIS2Bleed/NemesIIS cards)",
+      "CISA KEV catalogue (JSON release of 11 Dec, 1,826 entries; Vite CVE-2026-140097 was added on 11 Dec and is carded) and NVD API (scores shown are from the NVD records: Vite 9.1 CVSS v4 from GitHub, IIS2Bleed 7.5 from Microsoft)",
+      "Replaced this edition with a newer report on the same story: the UK immigration-system flaws cyber card (the researcher has now published apparent passport images)",
+      "The Zaporizhzhia bus strikes, the holiday-ceasefire announcement, the Houthi threats to Saudi Arabia and the Gaza strikes appear as Top Stories cards and/or in the Wars timelines; the passport leak appears in both Top Stories and CyberSecurity; the Changi Airport Group breach is carded in Singapore and CyberSecurity",
+      "Anthropic, the maker of the AI model used to compile this briefing, is mentioned in the OpenAI GPT-6.3 Astra card as a competitor and is the subject of an earlier risk-assessment card; it is reported on the same terms as any other company. OpenAI is the subject of three cards (new model, China subsidiary, Singapore trade-mark case) and is likewise reported neutrally",
+      "Not carded: commentary, analysis, explainer, video and feature pieces (including a CNA explainer on airline downgrades, a feature on a teen-run Pokemon card show held on 26 Nov and CNA's follow-up on parents' reactions to the childcare-leave change, which is covered by the existing card); Japan's five-year defence budget of 66.3 trillion yen, carried by a single wire report that a web search could not corroborate; the Brazil fishing-boat sinking, the Ningbo fire and lower-impact European politics and business items",
+      "Dropped at the 24-hour, 3-day and 14-day cutoffs this edition: 11 Top Stories, 2 Singapore, 1 Outbreaks, 7 Cybersecurity"
     ]
   },
   "sections": {
     "top_stories": {
       "label": "Top Stories",
-      "ai_summary": "A car bomb in central Kyiv killed four people on Friday, among them a Ukrainian brigadier general according to military sources cited by the BBC, hours after Russia struck a Kyiv bridge and power sites across 12 regions. Israel's handover is turning into a street fight: Benjamin Netanyahu has called supporters to a Saturday protest against Gadi Eisenkot's new government, which says repairing Israel's global standing comes first. On trade, Beijing confirmed Xi Jinping will attend next week's G20 summit in Miami but would not say whether the US-China truce expiring on 10 January will be extended. Asia also had a change at the top in Indonesia, where the agriculture minister became vice-president, while the Maldives came through its first cyclone in about 150 years without immediate reports of deaths. Next week's G20 is the event to watch: a Xi-Trump meeting there would decide whether the tariff truce survives into 2027.",
+      "ai_summary": "Hours after Russian strikes on two buses in Zaporizhzhia killed at least 25 people, Donald Trump said Vladimir Putin had agreed to two short holiday ceasefires and a swap of 3,404 prisoners, though Kyiv has backed the idea without confirming a deal. In the US, a gunman wearing body armour marked with a swastika killed one person at a Milwaukee Islamic centre in what police called a targeted attack on Muslims. Security worries ran through the rest of the day, from Houthi threats against Riyadh and Jeddah to a researcher publishing what appear to be the passports of Prince Harry and two former British prime ministers. Washington also tightened export controls on quantum technology over encryption fears, as OpenAI launched a model it says can work on one problem for more than a day. The thing to watch is whether Kyiv formally signs up to the 31 December truce. Until it does, the ceasefire is Trump's announcement rather than an agreement.",
       "stories": [
+        {
+          "id": "n12_truce",
+          "headline": "Trump says Putin agreed to holiday ceasefires in Ukraine and a swap of 3,404 prisoners; Kyiv backs the plan but has not confirmed it",
+          "category": "Conflict",
+          "summary": "US President Donald Trump said after a call with Vladimir Putin on Friday that Russia had agreed to ceasefires from 31 December to 2 January and from 6 to 8 January, and that a prisoner exchange returning 1,702 people to each side had been agreed, according to the BBC and Ukrinform. The Kremlin said Putin had suggested the proposal. Volodymyr Zelensky said Ukraine supported the US proposal and called the swap the largest of the war, but stopped short of confirming the ceasefires were agreed; Trump said a further US-requested truce for 24-26 December was still being considered. US envoy Jared Kushner said 'considerable' work remained after two days of talks on post-war security arrangements, The Straits Times reported.",
+          "source": "BBC / Ukrinform / The Straits Times (wire)",
+          "published_at": "2026-12-12T05:30+08:00",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go"
+        },
+        {
+          "id": "n12_bus",
+          "headline": "Russian strikes on two buses in Zaporizhzhia kill at least 25, Ukrainian officials say",
+          "category": "Conflict",
+          "summary": "Russia struck a city bus and a minibus in Zaporizhzhia on Friday, killing at least 25 people, Ukrainian officials said, according to a wire report carried by CNA. The regional head said the city-bus strike alone killed 20 and injured 11, including a child, Ukrinform reported. Zelensky called the attack 'absolutely insane' and said it was deliberate. Local officials told the BBC that 29 people were killed in attacks across Ukraine on Friday, a figure that includes the bus strikes and the Kyiv car bomb that killed three senior military figures and another person. Russia did not comment on the bus strikes in the reports read.",
+          "source": "CNA (wire) / Ukrinform / BBC",
+          "published_at": "2026-12-12T01:39+08:00",
+          "url": "https://www.channelnewsasia.com/world/russia-hits-ukraine-buses-killing-25-car-bomb-in-kyiv-kills-army-figures-6711126"
+        },
+        {
+          "id": "n12_milw",
+          "headline": "Gunman kills one person at a Milwaukee Islamic centre in what police call a targeted attack on Muslims",
+          "category": "US",
+          "summary": "A 19-year-old gunman wearing body armour marked with a swastika opened fire outside the Islamic Dawah Center in Milwaukee, Wisconsin, on Friday afternoon local time, killing one person and wounding another before an armed individual shot him, police said, according to the BBC and a wire report carried by CNA. The gunman later died of his injuries. Milwaukee Police Chief Jeffrey Norman called it a 'targeted attack on the Muslim community'; the BBC reported that the attack was livestreamed by the gunman. The suspect has not been publicly identified.",
+          "source": "BBC / CNA (wire)",
+          "published_at": "2026-12-12T07:51+08:00",
+          "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro"
+        },
+        {
+          "id": "n12_houthi",
+          "headline": "Yemen's Houthis threaten Riyadh's financial district and Jeddah port as cross-border attacks on Saudi Arabia intensify",
+          "category": "Conflict",
+          "summary": "A Houthi military spokesman said Jeddah port had become a 'legitimate target' in response to Saudi strikes on Yemen's Hodeidah port, and the group also threatened Riyadh's financial district, according to a wire report carried by The Straits Times. The Saudi-led coalition said it intercepted a Houthi drone launched towards the kingdom's western region. Al Jazeera's live coverage reported Houthi ballistic missiles downed near Riyadh as fighting inside Yemen escalates. Saudi-owned Al Arabiya reported that Crown Prince Mohammed bin Salman cancelled plans to attend next week's G20 summit to oversee security; that report cites a single unnamed official.",
+          "source": "The Straits Times (wire) / Al Jazeera",
+          "published_at": "2026-12-11T22:36+08:00",
+          "url": "https://www.straitstimes.com/world/middle-east/yemens-houthis-threaten-saudi-capitals-towers-jeddah-port"
+        },
+        {
+          "id": "n12_pass",
+          "headline": "Researcher publishes what appear to be redacted passports of Prince Harry, Meghan and two former UK prime ministers",
+          "category": "Cybersecurity",
+          "summary": "US security researcher Eaton Zveare released images online that appear to be redacted passports belonging to the Duke and Duchess of Sussex and former prime ministers Tony Blair and Boris Johnson, as well as visa applications for French President Emmanuel Macron and OpenAI's Sam Altman, the BBC and AFP (via CNA) reported. Zveare says he exploited flaws, since fixed, in the immigration systems of Nigeria, Ethiopia, Ghana, Zambia, Fiji and Sri Lanka. Neither the BBC nor AFP has independently verified the documents. Prime Minister Andy Burnham said the hack had 'implications for British security' and the Home Office is reviewing it.",
+          "source": "BBC / CNA (AFP)",
+          "published_at": "2026-12-12T04:56+08:00",
+          "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo"
+        },
+        {
+          "id": "n12_euath",
+          "headline": "EU countries agree a 22nd sanctions package against Russia, including curbs on Russian athletes",
+          "category": "Geopolitics",
+          "summary": "EU member states agreed on Friday to a new round of sanctions on Russia over the war in Ukraine, which Ireland, holder of the rotating EU presidency, said would tighten energy, financial and travel measures and add restrictions on sports and cultural participation by Russia, according to AFP via CNA and a report in The Straits Times. The package, the bloc's 22nd since 2022, must still be formally signed off before taking effect.",
+          "source": "CNA (AFP) / The Straits Times",
+          "published_at": "2026-12-12T05:38+08:00",
+          "url": "https://www.channelnewsasia.com/world/eu-targets-russian-athletes-in-new-sanctions-6711406"
+        },
+        {
+          "id": "n12_shut",
+          "headline": "US Senate advances a stopgap spending bill 85-14, setting up a final vote to avert a holiday shutdown",
+          "category": "US",
+          "summary": "The US Senate voted 85-14 on Friday to advance a House-passed spending package that would fund most federal agencies until 19 March, setting up a final vote later that day to avoid a government shutdown at midnight, the BBC reported. Democrats made a last-minute push to limit funding for the Iran war, though Congress appeared poised to pass the bill without such constraints, Al Jazeera reported. The final vote had not taken place when these reports were published.",
+          "source": "BBC / Al Jazeera",
+          "published_at": "2026-12-12T03:48+08:00",
+          "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o"
+        },
+        {
+          "id": "n12_quantum",
+          "headline": "US to require export licences worldwide for some quantum and chip technology over encryption concerns",
+          "category": "US-China",
+          "summary": "The US Commerce Department's Bureau of Industry and Security is imposing a worldwide export licensing requirement on certain critical quantum and semiconductor items, including large helium refrigeration systems and cryogenic chip-design software, according to a Federal Register notice posted on Friday, a wire report carried by CNA said. The report described the move as a sign of growing US concern about technology that could break widely used encryption.",
+          "source": "CNA (wire)",
+          "published_at": "2026-12-12T03:14+08:00",
+          "url": "https://www.channelnewsasia.com/business/us-require-export-licenses-quantum-related-tech-amid-encryption-fears-6711296"
+        },
+        {
+          "id": "n12_somalia",
+          "headline": "Somali military aircraft crash kills 13 near Mogadishu amid fighting over Baidoa",
+          "category": "Africa",
+          "summary": "Thirteen people died when a Somali National Army vertical take-off and landing aircraft crashed while returning to Mogadishu, the defence ministry said, according to Al Jazeera and a wire report carried by The Straits Times. The ministry did not say whether the dead were soldiers or civilians or what caused the crash. The aircraft had earlier carried military supplies to Baidoa, where the army is fighting forces loyal to the former leader of South West state.",
+          "source": "Al Jazeera / The Straits Times (wire)",
+          "published_at": "2026-12-12T08:00+08:00",
+          "url": "https://www.aljazeera.com/news/2026/12/12/somali-military-helicopter-crash-kills-13"
+        },
         {
           "id": "m11_kyivgen",
           "headline": "Car bomb in central Kyiv kills four, including a Ukrainian general; prosecutors open a terrorism case",
@@ -85,15 +166,6 @@
           "url": "https://www.channelnewsasia.com/asia/cyclone-kaani-batter-maldives-aftermath-6710481"
         },
         {
-          "id": "k11_eis",
-          "headline": "Gadi Eisenkot ousts Benjamin Netanyahu as Israel's prime minister after winning a confidence vote",
-          "category": "Politics",
-          "summary": "Israel's former military chief Gadi Eisenkot became prime minister on Thursday after his minority government won a confidence vote in the 120-seat Knesset by 58 votes to 50, with 11 abstentions and one member absent, Al Jazeera reported; the BBC also put support at 58. The coalition spans right-wing, ultra-Orthodox, centrist and left parties and comes six weeks after an inconclusive general election. Eisenkot, 66, told parliament it was time to 'close the chapter of October 7' and heal divisions; he will also serve as interior minister, with Avigdor Lieberman at defence and Yair Lapid as foreign minister. Netanyahu, Israel's longest-serving prime minister, moves to the opposition; he accused the new government of being built on 'lies' and vowed to return to power. He still faces trial in three corruption cases and denies wrongdoing. US President Donald Trump congratulated Eisenkot, The Straits Times reported.",
-          "source": "BBC / Al Jazeera / CNA / The Straits Times",
-          "published_at": "2026-12-11T05:51+08:00",
-          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o"
-        },
-        {
           "id": "l11_aus",
           "headline": "Australia says AI is accelerating cyber threats as hacks hit a government register and Woolworths stays offline",
           "category": "Cyber",
@@ -112,15 +184,6 @@
           "url": "https://www.channelnewsasia.com/east-asia/japan-deploys-long-range-missiles-near-russia-6709856"
         },
         {
-          "id": "k11_house",
-          "headline": "US House narrowly backs a resolution to end the Iran war unless Congress authorises it",
-          "category": "Politics",
-          "summary": "The US House of Representatives voted 213 to 208 on Thursday for a war powers resolution that would halt US hostilities against Iran unless Congress authorises them, with four Republicans joining Democrats, according to a wire report carried by The Straits Times. The Trump administration had issued a statement objecting to the measure, introduced by Republican Thomas Massie. Congress has voted on similar resolutions nearly two dozen times since the US and Israeli attacks on Iran began on 28 Feb, and only a handful have passed or advanced. Democrats take control of both chambers when the new Congress is seated on 3 Jan and have vowed to end the war.",
-          "source": "The Straits Times (wire)",
-          "published_at": "2026-12-11T07:18+08:00",
-          "url": "https://www.straitstimes.com/world/united-states/us-house-backs-resolution-seeking-to-end-iran-war"
-        },
-        {
           "id": "l11_anth",
           "headline": "Anthropic raises its assessment of catastrophic risk from AI automating AI research to 'uncertain' from 'low'",
           "category": "Technology",
@@ -130,15 +193,6 @@
           "url": "https://www.straitstimes.com/world/united-states/anthropic-says-catastrophic-risk-from-automated-ai-research-now-uncertain"
         },
         {
-          "id": "k11_tag",
-          "headline": "Death toll from Ukraine's strike on Russia's Taganrog rises to 14, governor says",
-          "category": "Conflict",
-          "summary": "Fourteen people have died after Wednesday's Ukrainian strike on the southern Russian city of Taganrog, Rostov regional governor Yuri Slyusar said on Thursday, up from eight reported earlier; he said nine people were still unaccounted for and 69 were in hospital, the BBC reported. The BBC described it as one of the deadliest Ukrainian strikes on Russia of the war. Ukraine's military said its target was a drone-production plant and that the strike would disrupt Russian drone supply; Russian authorities said homes, commercial premises and a college building were damaged. Ukraine denies targeting civilians. Casualty figures come from Russian officials and have not been independently verified.",
-          "source": "BBC / The Straits Times",
-          "published_at": "2026-12-11T03:23+08:00",
-          "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o"
-        },
-        {
           "id": "l11_thai",
           "headline": "Thai PM Anutin and 17 ministers easily survive a no-confidence vote",
           "category": "Politics",
@@ -146,78 +200,6 @@
           "source": "CNA / The Straits Times / Al Jazeera",
           "published_at": "2026-12-11T11:33+08:00",
           "url": "https://www.channelnewsasia.com/asia/thailand-prime-minister-anutin-wins-parliamentary-no-confidence-vote-6709446"
-        },
-        {
-          "id": "k11_cpi",
-          "headline": "US inflation holds at 3.7% and stocks slump as investors bet on more Fed rate rises",
-          "category": "Economy",
-          "summary": "US consumer prices rose 3.7% in the year to November, unchanged on the previous reading, according to official figures reported by the BBC, with lower petrol prices helping to pull prices down over the month. The figure was in line with expectations but still close to double the Federal Reserve's 2% target, a day after the Fed raised rates by a quarter point and signalled more to come. CNA, carrying an AFP report, said Wall Street fell sharply on Thursday and the dollar rose as the data firmed expectations of further hikes, while a funding delay to a major US data-centre project added to worries about the AI boom.",
-          "source": "CNA (AFP) / BBC",
-          "published_at": "2026-12-11T05:45+08:00",
-          "url": "https://www.channelnewsasia.com/world/stocks-slump-dollar-jumps-inflation-boosts-us-rate-hike-bets-6708891"
-        },
-        {
-          "id": "k11_truce",
-          "headline": "Trump says the US-China trade truce, due to expire on 10 Jan, will be extended",
-          "category": "Trade",
-          "summary": "US President Donald Trump told reporters on Thursday that the trade truce with China, which expires on 10 Jan, will be extended, saying 'We'll extend it, yeah, we'll do better' and that China would buy more soybeans, CNA reported. Trump and Chinese President Xi Jinping are widely expected to meet at the G20 summit Trump hosts in Florida on 14 and 15 Dec, which would be their fourth meeting this year. No details of the length or terms of an extension were given.",
-          "source": "CNA",
-          "published_at": "2026-12-11T03:34+08:00",
-          "url": "https://www.channelnewsasia.com/world/trump-us-china-trade-truce-extend-jinping-g20-6708686"
-        },
-        {
-          "id": "k11_nvidia",
-          "headline": "Nvidia's Jensen Huang tells lawmakers the company will keep ownership of AI systems abroad to stop chip diversion",
-          "category": "Technology",
-          "summary": "Nvidia chief executive Jensen Huang told the US House Intelligence Committee on Thursday that the company will change how it supplies AI systems overseas, keeping ownership and monitoring where its chips are used, 'to stop diversion and better protect our national security', the BBC reported. He also apologised for an affair with a woman US officials suspect of spying for China, which China denies. After the closed-door hearing, the committee's top Democrat, Jim Himes, called the case a 'counterintelligence catastrophe' for US efforts to protect chip supply chains, CNA reported. The hearing follows US and Singapore investigations into former Nvidia customer Megaspeed over suspected smuggling of chips to China.",
-          "source": "BBC / CNA",
-          "published_at": "2026-12-11T04:34+08:00",
-          "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o"
-        },
-        {
-          "id": "k11_nkwarn",
-          "headline": "North Korea says its nuclear programme is 'irreversible' and warns the US and South Korea will 'pay dearly'",
-          "category": "Security",
-          "summary": "North Korea's foreign ministry called US and South Korean calls for denuclearisation 'the most serious provocation' and warned they would 'pay dearly', in a statement carried by the state news agency KCNA on Friday, CNA and The Straits Times reported. The statement, which referred to a scenario in which 'the use of nuclear weapons is put into practice', followed two straight days of North Korean ballistic missile launches and statements from Washington and Seoul recommitting to denuclearisation. Separately, Yonhap reported that the US and South Korea agreed to restart talks on nuclear fuel and submarines.",
-          "source": "CNA / The Straits Times",
-          "published_at": "2026-12-11T07:28+08:00",
-          "url": "https://www.channelnewsasia.com/east-asia/north-korea-nuclear-programme-warn-us-south-6709031"
-        },
-        {
-          "id": "k11_canada",
-          "headline": "Canada has been quietly building its first foreign spy service, Carney says",
-          "category": "Security",
-          "summary": "Prime Minister Mark Carney said Canada has been building and operating a dedicated foreign human intelligence service, describing it as a defensive step, and that a bill formally establishing it will be introduced in the new year, the BBC reported. Canada is the only G7 country without such an agency and has relied on allies including Britain's MI6 and the CIA. Carney said work began last year and some intelligence gathering has already started. The Straits Times, carrying a wire report, said the service would gather intelligence on areas including trade and diplomacy.",
-          "source": "BBC / The Straits Times",
-          "published_at": "2026-12-11T02:01+08:00",
-          "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o"
-        },
-        {
-          "id": "k11_mangione",
-          "headline": "Luigi Mangione must face a New York state murder trial, judge rules",
-          "category": "Justice",
-          "summary": "A New York judge rejected Luigi Mangione's argument that his guilty plea in the federal case over the killing of UnitedHealthcare chief executive Brian Thompson bars a separate state trial on double jeopardy grounds, the BBC and CNA reported. Judge Gregory Carro said he was 'not persuaded'. Mangione pleaded guilty earlier this year to federal charges of interstate stalking resulting in death and is due to be sentenced on 18 Dec; the state trial is set for 9 Feb, and his lawyers plan to appeal.",
-          "source": "BBC / CNA",
-          "published_at": "2026-12-11T00:40+08:00",
-          "url": "https://www.bbc.co.uk/news/articles/crz6q2v1vd34o"
-        },
-        {
-          "id": "k11_time",
-          "headline": "Time names Anthropic chief executive Dario Amodei its 2026 Person of the Year",
-          "category": "Technology",
-          "summary": "Time magazine named Dario Amodei, chief executive of AI company Anthropic, as its 2026 Person of the Year on Thursday, calling him the 'author of this dizzying moment' in AI, CNA reported, carrying a wire report. Editor-in-chief Sam Jacobs wrote that 'the biggest stories of the year led back to AI's exploding capabilities and, remarkably often, to Amodei himself'.",
-          "source": "CNA (wire)",
-          "published_at": "2026-12-11T01:40+08:00",
-          "url": "https://www.channelnewsasia.com/world/dario-amodei-time-magazine-anthropic-person-year-ai-6708571"
-        },
-        {
-          "id": "k11_mclean",
-          "headline": "Don McLean, singer of 'American Pie', dies at 81",
-          "category": "Culture",
-          "summary": "US singer-songwriter Don McLean, best known for his 1971 song 'American Pie', has died aged 81, according to a statement on his official website and Instagram account reported by the BBC and CNA. The statement said he died in hospital in California on Thursday of cardiac arrest brought on by complications of heart disease. McLean wrote 'American Pie' at 24; the eight-minute song became one of the best-known tracks of its era.",
-          "source": "BBC / CNA",
-          "published_at": "2026-12-11T05:38+08:00",
-          "url": "https://www.bbc.co.uk/news/articles/cmregl3w379wo"
         },
         {
           "id": "m11_modi",
@@ -254,19 +236,46 @@
           "source": "BBC / CNA / The Straits Times",
           "published_at": "2026-12-11T17:16+08:00",
           "url": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo"
+        },
+        {
+          "id": "n12_gpt",
+          "headline": "OpenAI launches GPT-6.3 Astra, a model it says can work on one problem for more than a day",
+          "category": "Technology",
+          "summary": "OpenAI on Friday released GPT-6.3 Astra, which has a 'persistent mode' that lets it work autonomously on a single problem for more than a day and can process sound and video directly, the company said in a blog post, according to wire reports carried by CNA and The Straits Times. The launch comes as OpenAI tries to keep pace with rival Anthropic, amid growing calls to slow the AI race and fears that the technology could crack encryption.",
+          "source": "CNA (wire) / The Straits Times (wire)",
+          "published_at": "2026-12-12T03:00+08:00",
+          "url": "https://www.channelnewsasia.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-anthropic-6711276"
+        },
+        {
+          "id": "n12_ukchina",
+          "headline": "China and Britain agree to expand military cooperation after defence talks in China",
+          "category": "Geopolitics",
+          "summary": "China and Britain agreed to strengthen military ties and expand cooperation during defence talks held in China on Friday, China's defence ministry said, according to a wire report carried by The Straits Times. Foreign Minister Wang Yi separately met Britain's National Security Adviser Jonathan Powell in Beijing. The defence ministry did not give details of the areas of cooperation.",
+          "source": "The Straits Times (wire)",
+          "published_at": "2026-12-11T22:09+08:00",
+          "url": "https://www.straitstimes.com/asia/east-asia/china-britain-agree-to-expand-military-cooperation"
+        },
+        {
+          "id": "n12_sarawak",
+          "headline": "Sarawak votes in a state election, with 53 of 82 seats contested in Malaysia's largest state",
+          "category": "Asia",
+          "summary": "Voters in Sarawak go to the polls on Saturday to decide 53 of the state assembly's 82 seats, CNA reported. The incumbent Gabungan Parti Sarawak coalition under premier Abang Johari Openg has campaigned on greater autonomy and control of natural resources, including a dispute with national oil company Petronas over the state's oil and gas reserves.",
+          "source": "CNA",
+          "published_at": "2026-12-12T06:00+08:00",
+          "url": "https://www.channelnewsasia.com/asia/malaysia-sarawak-election-polling-day-gps-dap-6673311"
         }
       ]
     },
     "singapore": {
       "label": "Singapore",
-      "ai_summary": "Working parents will get up to 12 days of paid childcare leave a year from January 2028, and the government will pay the full cost of all childcare leave from 2027. Scams are the other big theme: the CPF Board and police warned of tricks aimed at CPF savings after one victim lost S$410,000, and police say impersonation scammers are increasingly sending money mules to collect cash and gold in person. Drivers going north should also note that from 4 January cars with unpaid Malaysian traffic fines will not be allowed to leave Malaysia. The courts and workplace disputes filled out the day, including jail for a former NTU staff member and MOM's probe of two indoor playgrounds over unpaid wages. The local chatter is about everyday oddities, such as a self-checkout trick that ended in jail. The practical takeaway: no real official will ask you to hand over cash or move CPF money.",
+      "ai_summary": "Working parents will be entitled to up to 12 days of paid childcare leave a year from January 2028, the change in this edition that reaches the most households. Scams and data security are the other big theme: police and the CPF Board warned of schemes targeting CPF savings, and questions are piling up over the Changi Airport Group breach, where it is still unclear whether the 1.7 million affected passengers have been told. NEA has also widened its haze probe, sending notices to 10 Singapore-based companies over fires earlier this year, and the three local banks' shares slid again after the US rate rise. The lighter talk is about food and everyday oddities, led by CNA's lab tests of vending-machine juice. The practical step from the scam and breach stories is the same: treat any unsolicited call or message about your CPF, flights or passport as suspect until you have checked it yourself.",
       "weather": {
         "forecast": "Thundery Showers",
         "temp_low": 25,
         "temp_high": 35,
         "humidity_low": 60,
         "humidity_high": 95,
-        "as_of": "2026-12-11T18:00+08:00",
+        "as_of": "2026-12-12T06:00+08:00",
         "source": "NEA",
         "url": "https://www.weather.gov.sg/weather-forecast-24hrforecast/"
       },
@@ -311,6 +320,24 @@
           "url": "https://www.channelnewsasia.com/singapore/cpf-savings-scam-410000-tricked-pr-status-spf-6710171"
         },
         {
+          "id": "n12_cag",
+          "headline": "Changi Airport Group breach: unclear whether the 1.7 million affected passengers have been told; experts urge vigilance",
+          "category": "Cybersecurity",
+          "summary": "Changi Airport Group has said personal data tied to flight bookings, including passport information, was extracted from one of its cloud environments, with no card or banking details taken, The Straits Times reported. It is not known whether the affected passengers are Singaporeans or foreigners, or whether they have been notified. The PDPC is investigating, the Cyber Security Agency has offered help, and the Civil Aviation Authority of Singapore has told aviation firms to step up vigilance. Experts advise all passengers to be wary of unsolicited calls and messages claiming to come from airlines, airports or government agencies.",
+          "source": "The Straits Times",
+          "published_at": "2026-12-11T22:05+08:00",
+          "url": "https://www.straitstimes.com/singapore/changi-airport-group-data-breach-how-do-i-check-if-my-passport-details-are-exposed"
+        },
+        {
+          "id": "n12_haze",
+          "headline": "NEA issues a second round of haze-law notices to 10 Singapore-based companies",
+          "category": "Environment",
+          "summary": "The National Environment Agency told The Straits Times on 11 Dec that it issued a second round of notices to 10 Singapore-based companies in early December under the Transboundary Haze Pollution Act. Between 7 and 10 Dec, oil palm firms Bumitama Agri, Golden Agri International, and TSH Global Plantation and TSH Oversea (through parent TSH Resources) disclosed in Singapore Exchange filings that NEA is investigating them over possible haze-related offences linked to fires earlier this year.",
+          "source": "The Straits Times",
+          "published_at": "2026-12-11T21:25+08:00",
+          "url": "https://www.straitstimes.com/singapore/environment/nea-issues-fresh-notices-to-10-singapore-based-companies-under-haze-law"
+        },
+        {
           "id": "m11_mules",
           "headline": "Police say scammers increasingly use money mules to collect cash and gold from victims in person",
           "category": "Scams",
@@ -338,13 +365,40 @@
           "url": "https://www.straitstimes.com/tech/cyber-defenders-must-harness-ai-to-fight-increasingly-sophisticated-attacks-josephine-teo"
         },
         {
-          "id": "k11_viet",
-          "headline": "Vietnam bars 52 Singaporeans from leaving the country over outstanding tax obligations, local media report",
-          "category": "Foreign affairs",
-          "summary": "Vietnam's tax authorities have temporarily barred 52 Singaporeans from leaving the country over outstanding tax obligations, The Straits Times reported, citing Vietnamese outlets VietnamNet and Tuoi Tre News. The reports said the authorities informed the Singapore Consulate-General in Vietnam by letter on 8 Dec. According to the reports, 46 of the 52 are legal representatives, beneficial owners or business people linked to companies that are no longer at their registered addresses or have tax debts of 500 million dong (about S$25,000) or more. Singapore's foreign ministry had not commented in the reports.",
+          "id": "n12_banks",
+          "headline": "DBS, UOB and OCBC shares slide for a further day after the US rate rise",
+          "category": "Business",
+          "summary": "Singapore's three banks extended a sell-off on 11 Dec, with OCBC down 4.8 per cent to S$24.80, DBS down 4.19 per cent to S$62.12 and UOB down 3.98 per cent to S$33.80, The Straits Times reported; the three accounted for about half of the S$2.26 billion traded on SGX that day. The decline follows the US Federal Reserve's quarter-point rate rise on 9 Dec.",
           "source": "The Straits Times",
-          "published_at": "2026-12-11T08:50+08:00",
-          "url": "https://www.straitstimes.com/singapore/52-singaporeans-barred-from-leaving-vietnam-over-outstanding-tax-obligations-reports"
+          "published_at": "2026-12-11T21:20+08:00",
+          "url": "https://www.straitstimes.com/business/banks-under-pressure-why-are-dbs-uob-and-ocbc-shares-sliding"
+        },
+        {
+          "id": "n12_knife",
+          "headline": "Man, 52, to be charged after allegedly slashing an acquaintance with a penknife in Ang Mo Kio",
+          "category": "Crime",
+          "summary": "Police found a 63-year-old man with cuts to his abdomen and left forearm at Block 641 Ang Mo Kio Avenue 4 after a call at about 8.10am on Friday, the Singapore Police Force said, according to CNA and The Straits Times. Preliminary investigations found that a 52-year-old man had injured him with a penknife before fleeing; the two are believed to know each other. The victim was taken to hospital conscious.",
+          "source": "CNA / The Straits Times",
+          "published_at": "2026-12-11T23:27+08:00",
+          "url": "https://www.channelnewsasia.com/singapore/man-charged-attacking-penknife-ang-mo-kio-6710951"
+        },
+        {
+          "id": "n12_hdb",
+          "headline": "High Court orders a seller to complete the S$1.45m sale of his HDB flat after his wife refused to sign the consent form",
+          "category": "Courts",
+          "summary": "Justice Aidan Xu ordered seller Huang Weiming Denis to complete the resale of his HDB flat to a young couple under the option to purchase he granted them in January 2026, The Straits Times reported. Huang was the sole registered owner, but his wife refused to sign a spousal consent form HDB requires for resale, derailing the deal. The couple had planned to move in before their wedding on 7 Nov.",
+          "source": "The Straits Times",
+          "published_at": "2026-12-11T21:20+08:00",
+          "url": "https://www.straitstimes.com/singapore/young-couple-win-court-order-to-force-sale-of-1-45m-hdb-flat-after-sellers-wife-refuses-consent"
+        },
+        {
+          "id": "n12_maple",
+          "headline": "Temasek's Mapletree has filed confidentially for a Singapore IPO, Bloomberg reports",
+          "category": "Business",
+          "summary": "Mapletree has filed confidentially for an initial public offering and submitted a draft registration to the Monetary Authority of Singapore and the stock exchange, according to people familiar with the matter cited by Bloomberg in a report carried by The Straits Times. The listing could come as early as the first quarter, they said, though timing could change. Mapletree declined to comment and Temasek did not immediately reply.",
+          "source": "The Straits Times (Bloomberg)",
+          "published_at": "2026-12-11T20:14+08:00",
+          "url": "https://www.straitstimes.com/business/temaseks-mapletree-is-said-to-have-filed-for-singapore-ipo"
         },
         {
           "id": "l11_cyclist",
@@ -381,24 +435,6 @@
           "source": "CNA",
           "published_at": "2026-12-11T14:31+08:00",
           "url": "https://www.channelnewsasia.com/singapore/man-offer-bribe-msf-comcare-6709471"
-        },
-        {
-          "id": "k11_haze",
-          "headline": "Golden Agri unit and Bumitama Agri both say NEA is investigating them for three possible haze-law offences",
-          "category": "Environment",
-          "summary": "Singapore-registered palm oil firms Bumitama Agri and Golden Agri International (GAI), a subsidiary of Golden Agri-Resources, said in separate bourse filings this week that the National Environment Agency has notified them it is investigating three possible offences under Singapore's transboundary haze law, CNA reported. GAI said it received NEA's further notice on 5 Dec and has submitted the outstanding information by the agency's deadline; Bumitama said it received its notice on 8 Dec. Both said they would cooperate with NEA. The two were among 10 Singapore-based companies issued notices in October, the first time NEA has used the law's powers in this way.",
-          "source": "CNA / The Straits Times",
-          "published_at": "2026-12-10T22:10+08:00",
-          "url": "https://www.channelnewsasia.com/singapore/nea-haze-offence-bumitama-agri-golden-agri-6706001"
-        },
-        {
-          "id": "k11_loans",
-          "headline": "Singapore borrowers on floating rates could pay more after the US rate rise, while savers may gain",
-          "category": "Cost of living",
-          "summary": "Home owners with floating-rate mortgages and businesses on variable-rate loans in Singapore could see repayments rise as the US Federal Reserve's 25-basis-point increase to a 4%-4.25% range feeds through to local borrowing costs, The Straits Times reported, citing analysts. Savers may benefit from higher rates on savings and fixed deposits. The Fed signalled at least two more increases in 2027, and banks are already paying more to compete for deposits, which is squeezing their near-term margins.",
-          "source": "The Straits Times",
-          "published_at": "2026-12-10T22:10+08:00",
-          "url": "https://www.straitstimes.com/business/spore-borrowers-could-face-higher-loan-repayments-from-us-rate-hike-savers-stand-to-gain"
         },
         {
           "id": "l11_temasek",
@@ -516,16 +552,25 @@
           "source": "Mothership (citing Shin Min Daily News)",
           "published_at": "2026-12-11T18:23+08:00",
           "url": "https://mothership.sg/2026/12/woman-bruised-eye-fall-pma/"
+        },
+        {
+          "id": "n12_juice",
+          "headline": "CNA lab-tests 18 vending-machine juices after complaints of stale juice and insects",
+          "category": "Lifestyle",
+          "summary": "CNA's Talking Point lab-tested 18 juices from Singapore's more than 1,700 juicing vending machines after customer complaints of rotten fruit, stale juice and insects; apple juice from all three brands tested came closest to fresh hand-squeezed juice. Operators must be licensed by the Singapore Food Agency, which said it inspected a SuperCane machine where a customer found insects and found no food safety lapses; the company apologised and says it has tightened hygiene checks.",
+          "source": "CNA",
+          "published_at": "2026-12-12T06:00+08:00",
+          "url": "https://www.channelnewsasia.com/cna-insider/insider/fresh-vending-machine-juice-singapore-lab-tests-fruit-hygiene-6711016"
         }
       ]
     },
     "wars": {
       "label": "Wars & Conflicts",
-      "ai_summary": "Russia is pressing hardest on Ukraine's infrastructure, with an overnight barrage aimed at bridges and power stations, while Kyiv is investigating a car bombing that killed a senior officer as a terrorist attack. Ukraine is answering with long-range strikes on Russian industry, this time a plant it says feeds missile production, so the war of attrition far from the front lines continues. In Israel the fighting has given way to politics: there were no new major strikes in Gaza or Lebanon in the feeds read, and the contest is now between Eisenkot's government and Netanyahu's call for protests. The Iran theatre is an economic siege rather than open combat, as Tehran extends a shutdown to save fuel under US sanctions and a naval blockade. Watch whether Moscow's grid strikes intensify as winter sets in and whether Eisenkot's government changes Israel's approach in Gaza.",
+      "ai_summary": "Ukraine's war now has a proposed calendar for pausing: Trump says Putin agreed to ceasefires on 31 Dec-2 Jan and 6-8 Jan, which the Kremlin says Putin suggested and Kyiv supports without confirming. The fighting has not slowed in the meantime, with Russian strikes on two Zaporizhzhia buses killing at least 25 people and Ukraine saying it set a Russian gas-condensate plant at Ust-Luga on fire. The Iran theatre is escalating through its Yemeni ally rather than directly, as the Houthis threaten Jeddah port and Riyadh's financial district and Saudi Arabia intercepts their drones. Gadi Eisenkot's first day as Israel's leader brought a pledge to strengthen the military but no let-up in Gaza, where health officials said Israeli strikes killed at least 10 people. Watch whether both sides actually hold fire on 31 December, and whether the Houthi-Saudi exchange widens.",
       "theatres": [
         {
           "name": "Russia-Ukraine War",
-          "status": "A car bomb in central Kyiv killed four people on 11 Dec, including, according to military sources cited by the BBC, a brigadier general; prosecutors are treating it as terrorism. Overnight Russia fired 28 missiles and more than 150 drones at Kyiv and 12 regions, hitting a Kyiv bridge and energy sites, and a strike on a Zaporizhzhia minibus killed five. Ukraine says it hit a Russian missile-parts plant in Oryol. Putin said on 10 Dec that taking the rest of Donetsk is 'inevitable'.",
+          "status": "Russian strikes on two buses in Zaporizhzhia killed at least 25 people on 11 Dec, Ukrainian officials say, and a car bomb in Kyiv killed four including senior officers. The same day Trump said Putin had agreed to holiday ceasefires (31 Dec-2 Jan and 6-8 Jan) and a 3,404-prisoner swap; Kyiv supports the proposal but has not confirmed a deal, and US envoy Kushner says considerable work remains. Ukraine says it struck the Ust-Luga gas-condensate complex.",
           "timeline": [
             {
               "date": "2022-02-24",
@@ -9988,12 +10033,30 @@
               "event": "A Russian strike on a minibus in Zaporizhzhia killed five people and injured seven, a local official said, according to Ukrinform. Ukraine's General Staff said its forces hit the Bolkhov semiconductor plant in Russia's Oryol region, which it says supplies missile makers; Russia did not comment.",
               "source": "Ukrinform",
               "url": "https://www.ukrinform.net/rubric-ato/4194232-russian-forces-strike-minibus-in-zaporizhzhia-killing-five-injuring-seven.html"
+            },
+            {
+              "date": "2026-12-11",
+              "event": "Russian strikes on a city bus and a minibus in Zaporizhzhia killed at least 25 people, Ukrainian officials said; the regional head said the city-bus strike alone killed 20 and injured 11. Zelensky called the attack deliberate. Local officials told the BBC 29 people were killed across Ukraine that day, including in the Kyiv car bomb.",
+              "source": "CNA (wire) / Ukrinform / BBC",
+              "url": "https://www.channelnewsasia.com/world/russia-hits-ukraine-buses-killing-25-car-bomb-in-kyiv-kills-army-figures-6711126"
+            },
+            {
+              "date": "2026-12-11",
+              "event": "Ukraine's General Staff said its forces struck the Novatek gas-condensate processing complex at Ust-Luga port in Russia's Leningrad region, causing a fire; the SBU said it took part. Russia did not comment in the report read.",
+              "source": "Ukrinform",
+              "url": "https://www.ukrinform.net/rubric-ato/4194334-ukrainian-forces-strike-novatekustluga-refinery-in-russias-leningrad-region.html"
+            },
+            {
+              "date": "2026-12-11",
+              "event": "Trump said Putin agreed to holiday ceasefires on 31 Dec-2 Jan and 6-8 Jan and a swap of 1,702 prisoners each way; the Kremlin said Putin suggested it. Zelensky backed the US proposal but did not confirm the truce was agreed. US envoy Jared Kushner said 'considerable' work remained after two days of talks on post-war security, with no final commitments. EU countries agreed a 22nd sanctions package against Russia.",
+              "source": "BBC / Ukrinform / The Straits Times (wire)",
+              "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go"
             }
           ]
         },
         {
           "name": "US/Israel-Iran (Strait of Hormuz)",
-          "status": "No new US or Israeli strikes on Iran were reported in the feeds read. Iran extended a shutdown into Saturday to save fuel and slow a flu outbreak as US sanctions and a naval blockade continue; on 10 Dec the US House narrowly passed a war powers resolution to end the war unless Congress authorises it.",
+          "status": "No new US or Israeli strikes on Iran were reported in the feeds read. The Houthis are escalating against Saudi Arabia, threatening Jeddah port and Riyadh's financial district, while Iran shuts down again on Saturday to save fuel and slow a flu outbreak as US sanctions and a naval blockade continue. Congress appeared set to pass a stopgap spending bill without the Iran war limits Democrats sought.",
           "timeline": [
             {
               "date": "2026-08-16",
@@ -15244,12 +15307,18 @@
               "event": "Iran declared Saturday a public holiday, extending a shutdown to save fuel and curb a flu outbreak, as the US presses what it calls an 'economic asphyxiation' campaign of sanctions and a naval blockade.",
               "source": "CNA (wire) / The Straits Times (wire)",
               "url": "https://www.channelnewsasia.com/world/iran-war-public-holiday-save-energy-6710471"
+            },
+            {
+              "date": "2026-12-11",
+              "event": "Yemen's Houthis threatened Jeddah port and Riyadh's financial district in response to Saudi strikes on Hodeidah; the Saudi-led coalition said it intercepted a Houthi drone, and Al Jazeera's live coverage reported ballistic missiles downed near Riyadh. In Washington, Democrats made a last-minute push to limit Iran war funding, but Congress appeared poised to pass a stopgap spending bill without such constraints.",
+              "source": "The Straits Times (wire) / Al Jazeera",
+              "url": "https://www.straitstimes.com/world/middle-east/yemens-houthis-threaten-saudi-capitals-towers-jeddah-port"
             }
           ]
         },
         {
           "name": "Israel-Gaza & Lebanon",
-          "status": "Gadi Eisenkot became Israel's prime minister on 10 Dec after a 58-50 confidence vote and is moving to set up a state inquiry into the 7 Oct 2023 failures. Netanyahu, now in opposition, has called supporters to a Tel Aviv protest on Saturday night and vowed to bring the government down.",
+          "status": "Gadi Eisenkot was sworn in as prime minister on 11 Dec and has vowed to strengthen the military; Israel's ambassador to the US resigned. Israeli strikes killed at least 10 people in Gaza that day, Palestinian health officials said. Netanyahu, now in opposition, has called a Tel Aviv protest for Saturday night.",
           "timeline": [
             {
               "date": "2026-08-16",
@@ -18202,6 +18271,12 @@
               "event": "Netanyahu called on supporters to rally in Tel Aviv on Saturday night against the Eisenkot government, which he vowed to bring down; Eisenkot called for easing divisions and repairing Israel's international standing.",
               "source": "Al Jazeera / CNA (wire)",
               "url": "https://www.aljazeera.com/news/2026/12/11/ousted-israeli-pm-netanyahu-calls-for-protests-against-eisenkot"
+            },
+            {
+              "date": "2026-12-11",
+              "event": "Israeli strikes killed at least 10 people across Gaza, including national basketball player Musa Khaled Musa, Palestinian health officials said, on the day Eisenkot was sworn in. Israel's ambassador to the US, Yechiel Leiter, resigned after Netanyahu lost power, a wire report said.",
+              "source": "The Straits Times (wire)",
+              "url": "https://www.straitstimes.com/world/middle-east/palestinian-basketball-player-among-10-killed-in-israeli-strikes-in-gaza"
             }
           ]
         }
@@ -18209,7 +18284,7 @@
     },
     "outbreaks": {
       "label": "Outbreaks",
-      "ai_summary": "DR Congo's Ebola outbreak remains the most serious, with government data showing more than 13,000 confirmed cases, ahead of the WHO's last formal count, as fighting in Ituri and North Kivu holds back the response. India's first known Nipah outbreak in Telangana is the fastest-moving new threat, though containment so far rests on quarantining hundreds of contacts. Elsewhere the picture is mostly seasonal, with respiratory viruses rising across Europe and long-running measles and cholera outbreaks in the US and Somalia. No new WHO outbreak notice has appeared since 4 Dec, and nothing new was reported this evening. The direct risk for readers in Singapore is low, but travellers to southern India or eastern DR Congo should check health advisories before going.",
+      "ai_summary": "DR Congo's Ebola outbreak remains the most serious, with government data showing more than 13,000 confirmed cases, ahead of the WHO's last formal count, as fighting holds back the response. India's first known Nipah outbreak in Telangana is the fastest-moving new threat, though containment so far rests on quarantining hundreds of contacts. The overnight news is about winter flu: Iran is shutting schools and offices again on Saturday partly to slow its outbreak, and ECDC says flu is still rising in most EU countries with COVID-19 elevated. Long-running measles and cholera outbreaks in the US and Somalia are the background, and no new WHO outbreak notice has appeared since 4 Dec. The direct risk for readers in Singapore is low, but anyone travelling to Europe or the Middle East over the holidays should expect a busy flu season there and consider a flu jab.",
       "outbreaks": [
         {
           "name": "India (Telangana) - Nipah virus",
@@ -18258,6 +18333,24 @@
         }
       ],
       "stories": [
+        {
+          "id": "n12_ob_iranflu",
+          "headline": "Iran shuts schools and public offices again on Saturday to curb a flu outbreak and save energy",
+          "category": "Influenza",
+          "summary": "Iran will close public institutions and schools on Saturday, after similar closures on Wednesday, to cut energy use and try to halt the spread of influenza, government spokesperson Fatemeh Mohajerani said, according to state media cited in a wire report carried by CNA and The Straits Times. Schools in Tehran and most provinces will stay online until 21 Dec. No case figures were given.",
+          "source": "CNA (wire) / The Straits Times (wire)",
+          "published_at": "2026-12-12T02:31+08:00",
+          "url": "https://www.channelnewsasia.com/world/iran-shutdown-gas-oil-shortage-influenza-flu-schools-6711226"
+        },
+        {
+          "id": "n12_ob_ecdc49",
+          "headline": "ECDC week 49: flu keeps rising in most EU countries, COVID-19 stays elevated and RSV climbs slowly",
+          "category": "Respiratory viruses",
+          "summary": "Respiratory illness activity is increasing across the EU/EEA, the European Centre for Disease Prevention and Control said in its weekly respiratory virus update for week 49. Influenza activity continues to rise in most countries, SARS-CoV-2 activity remains elevated with mixed trends between countries, and RSV is increasing gradually from low levels, with most detections in children aged up to four.",
+          "source": "ECDC",
+          "published_at": "2026-12-11T22:08+08:00",
+          "url": "https://www.ecdc.europa.eu/en/publications-data/weekly-respiratory-virus-update-week-49-december-2026"
+        },
         {
           "id": "k11_ob_ebola",
           "headline": "DR Congo's confirmed Ebola cases pass 13,000 as fighting hampers the response, government data show",
@@ -18563,22 +18656,97 @@
           "source": "Al Jazeera (Uganda Virus Research Institute statement)",
           "published_at": "2026-11-28T15:22+08:00",
           "url": "https://www.aljazeera.com/news/2026/11/28/uganda-starts-mrna-ebola-vaccine-trial-in-first-for-africa"
-        },
-        {
-          "id": "a28_ob_measles",
-          "headline": "WHO says progress on eliminating measles has stalled; 59 countries had large outbreaks in 2025",
-          "category": "Measles",
-          "summary": "The World Health Organization warned on 27 Nov that the drive to eliminate measles has stalled as vaccination rates slip and misinformation spreads. First-dose coverage worldwide stood at 84% in 2025, below the pre-pandemic 86% and short of the 95% two-dose coverage needed to stop transmission, and 59 countries had large or disruptive outbreaks last year. WHO vaccines chief Kate O'Brien called the US loss of elimination status a reminder of how fast the disease resurfaces when coverage falls. These are global programme figures and do not change the US case count shown in the tile above.",
-          "source": "The Straits Times (citing WHO)",
-          "published_at": "2026-11-28T02:17+08:00",
-          "url": "https://www.straitstimes.com/world/europe/who-sounds-alarm-as-measles-fight-falters"
         }
       ]
     },
     "cybersecurity": {
       "label": "CyberSecurity",
-      "ai_summary": "Patch Citrix NetScaler now: Citrix fixed six critical flaws in its ADC, Gateway and Console products that could allow remote takeover, and Google researchers separately reported NetScaler devices infected with a bootkit that survives firmware updates. Google also said a China-linked espionage group exploited a SharePoint Server zero-day for two months before Microsoft patched it, a reminder that on-premises collaboration servers need prompt updates. The exploited Fortinet, Palo Alto and Microsoft IIS flaws from earlier in the week remain urgent. Data exposures fill out the rest, led by flaws in six countries' immigration systems that prompted a UK breach investigation, and AI tooling brings fresh risks, with GitLab found shipping hidden instructions for AI coding agents. Internet-facing gateways and servers come first, then a review of what your AI agents are allowed to read and run.",
+      "ai_summary": "Patch Vite dev servers first: attackers are exploiting a critical flaw in the popular frontend build tool to plant the Havoc hacking framework, and CISA added it to its must-fix list on 11 Dec. Microsoft web servers are the other hot spot, with NemesIIS attacks now past 3,200 servers and scanning already under way against the newly patched IIS2Bleed bug. This week's exploited firewall and gateway bugs, from Fortinet and Palo Alto Networks among others, still belong near the top of the queue. Breaches kept coming, the biggest new one a payment-provider leak exposing about 500,000 Ryanair customers. Public services are under strain too, with Maryland declaring a state of emergency over what it calls AI-driven attacks that knocked its unemployment system offline. If you run internet-facing dev tools or IIS, assume you are being scanned and patch now. Ryanair customers should expect follow-up phishing.",
       "stories": [
+        {
+          "id": "n12_cs_maryland",
+          "headline": "Maryland declares a state of emergency over what it calls AI-driven attacks on its unemployment system",
+          "category": "Government",
+          "summary": "Maryland Governor Wes Moore declared a state of emergency on Friday over what he called AI-driven cybersecurity incidents that forced the state to take its unemployment insurance system offline temporarily, according to a wire report carried by CNA. Moore said at least a dozen states had unemployment or benefits systems at least partly offline this week because of cybersecurity incidents.",
+          "source": "CNA (wire)",
+          "published_at": "2026-12-12T07:41+08:00",
+          "url": "https://www.channelnewsasia.com/business/maryland-governor-declares-state-emergency-amid-cyberattacks-unemployment-insurance-system-6711551",
+          "cve": null,
+          "cvss": null,
+          "severity": "HIGH"
+        },
+        {
+          "id": "n12_cs_vite",
+          "headline": "Attackers exploit a critical Vite dev-server flaw to install the Havoc C2 framework; CISA adds it to KEV",
+          "category": "Exploited vulnerability",
+          "summary": "Palo Alto Networks Unit 42 says attackers are exploiting CVE-2026-140097, an improper-escaping flaw in the Vite frontend build tool that allows arbitrary file reads and remote code execution through an HTTP request to an exposed dev server, to deploy a Rust loader that hides shellcode in battery-chemistry data tables and installs the Havoc command-and-control framework, The Hacker News reported. Vite released a fix last month. CISA added the CVE to its Known Exploited Vulnerabilities catalogue on 11 Dec; NVD lists a CVSS v4 score of 9.1 from GitHub.",
+          "source": "The Hacker News / CISA KEV / NVD",
+          "published_at": "2026-12-12T00:41+08:00",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+          "cve": "CVE-2026-140097",
+          "cvss": 9.1,
+          "severity": "CRITICAL"
+        },
+        {
+          "id": "n12_cs_pass",
+          "headline": "Researcher publishes apparent passports of Prince Harry and two ex-UK PMs from flawed immigration systems; UK investigating",
+          "category": "Data breach",
+          "summary": "Security researcher Eaton Zveare released images that appear to be redacted passports of Prince Harry, Meghan, Tony Blair and Boris Johnson, plus visa applications for Emmanuel Macron and Sam Altman, which he says he obtained through flaws, since fixed, in the immigration systems of Nigeria, Ethiopia, Ghana, Zambia, Fiji and Sri Lanka, AFP (via CNA) and the BBC reported. Britain says it is urgently investigating a potential breach of British nationals' data; Nigeria says it strengthened its systems after the 2025 breach. The documents have not been independently verified.",
+          "source": "CNA (AFP) / BBC",
+          "published_at": "2026-12-12T00:56+08:00",
+          "url": "https://www.channelnewsasia.com/world/hack-passports-visa-security-royals-world-leaders-breached-6711046",
+          "cve": null,
+          "cvss": null,
+          "severity": "HIGH"
+        },
+        {
+          "id": "n12_cs_deloitte",
+          "headline": "Deloitte says a cyber incident affected personal data in its US employee payroll records",
+          "category": "Data breach",
+          "summary": "Deloitte said on Friday its US business had a cybersecurity incident involving personal information linked to internal employee payroll records, and that no clients or client systems were affected, according to a wire report carried by CNA. The firm did not say how many people were affected.",
+          "source": "CNA (wire)",
+          "published_at": "2026-12-12T04:06+08:00",
+          "url": "https://www.channelnewsasia.com/business/deloitte-says-us-employee-payroll-data-affected-cybersecurity-incident-6711341",
+          "cve": null,
+          "cvss": null,
+          "severity": "MEDIUM"
+        },
+        {
+          "id": "n12_cs_ryanair",
+          "headline": "Ryanair says a breach at payment provider APEXX exposed data of about 500,000 customers",
+          "category": "Data breach",
+          "summary": "Ryanair said on Friday that a data breach in the systems of its third-party payment service provider APEXX affected the personal data of about 500,000 customers, including names, contact details and booking references, according to a wire report carried by CNA. The airline said no payment information was disclosed and its own IT systems were not affected.",
+          "source": "CNA (wire)",
+          "published_at": "2026-12-12T02:21+08:00",
+          "url": "https://www.channelnewsasia.com/business/ryanair-passenger-data-exposed-in-third-party-payment-provider-breach-6711231",
+          "cve": null,
+          "cvss": null,
+          "severity": "MEDIUM"
+        },
+        {
+          "id": "n12_cs_nabu",
+          "headline": "Ukraine's anti-corruption bureau says employees' home addresses and phone numbers were leaked",
+          "category": "Data breach",
+          "summary": "Ukraine's National Anti-Corruption Bureau (NABU) said personal data of its employees, including places of residence and phone numbers, had been made public and that unknown people had begun calling staff to question and intimidate them, according to Ukrinform. NABU called it pressure on its staff and said access to such databases is limited to a small number of law-enforcement agencies; it did not say how the data was obtained.",
+          "source": "Ukrinform",
+          "published_at": "2026-12-12T00:22+08:00",
+          "url": "https://www.ukrinform.net/rubric-society/4194347-nabu-reports-massive-leak-of-employees-personal-data.html",
+          "cve": null,
+          "cvss": null,
+          "severity": "MEDIUM"
+        },
+        {
+          "id": "n12_cs_iis",
+          "headline": "Attackers start probing the IIS2Bleed HTTP.sys flaw as NemesIIS attacks pass 3,200 servers",
+          "category": "Exploited vulnerability",
+          "summary": "Threat intelligence firm Previdian says its honeypots recorded 61 exploitation attempts from seven IP addresses against CVE-2026-145705 ('IIS2Bleed'), a Windows HTTP.sys out-of-bounds read patched in December's Patch Tuesday that can leak web.config contents, including the machineKey an attacker can use to run commands, The Hacker News reported. The same report cites Huntress as saying exploitation of the separate NemesIIS ASP.NET flaw (CVE-2026-142748) had affected 3,247 servers as of 10 Dec. NVD lists IIS2Bleed at CVSS 7.5 (Microsoft); it is not in CISA's KEV catalogue.",
+          "source": "The Hacker News / NVD",
+          "published_at": "2026-12-11T21:37+08:00",
+          "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+          "cve": "CVE-2026-145705",
+          "cvss": 7.5,
+          "severity": "HIGH"
+        },
         {
           "id": "m11_cs_dj",
           "headline": "Australian department store David Jones investigates unauthorised access to customer data",
@@ -18590,6 +18758,18 @@
           "cve": null,
           "cvss": null,
           "severity": "MEDIUM"
+        },
+        {
+          "id": "n12_cs_intellexa",
+          "headline": "Intellexa founder tells a Greek court the state intelligence service bought and solely operated Predator spyware",
+          "category": "Spyware",
+          "summary": "Tal Dilian, founder of surveillance firm Intellexa, told a Greek appeals court on Friday that Greece's EYP intelligence service purchased and solely operated the company's Predator spyware in 2020-2021, according to a wire report carried by CNA. Dilian and three others are appealing convictions in the 'Predatorgate' wiretapping case, which broke in 2022 after a journalist and the PASOK opposition leader said they had been targeted.",
+          "source": "CNA (wire)",
+          "published_at": "2026-12-11T23:42+08:00",
+          "url": "https://www.channelnewsasia.com/business/intellexa-founder-says-greek-intelligence-service-purchased-his-companys-spyware-6711011",
+          "cve": null,
+          "cvss": null,
+          "severity": "INFORMATIONAL"
         },
         {
           "id": "m11_cs_citrix",
@@ -18611,18 +18791,6 @@
           "source": "The Hacker News",
           "published_at": "2026-12-11T17:19+08:00",
           "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
-          "cve": null,
-          "cvss": null,
-          "severity": "HIGH"
-        },
-        {
-          "id": "m11_cs_ukpass",
-          "headline": "UK investigates a possible breach after flaws in six countries' immigration systems exposed traveller records",
-          "category": "Data breach",
-          "summary": "Britain said on Friday it was urgently investigating a potential breach of British nationals' data after security researcher Eaton Zveare disclosed flaws in passport, visa and immigration systems across six countries that exposed records linked to Prince Harry, Meghan and millions of other travellers, according to The Straits Times and the BBC. Zveare said the flaws, since fixed, could have let unauthorised users view records and in some cases approve or reject visa applications; Nigeria's immigration agency said the incident occurred in 2025 and had been addressed.",
-          "source": "The Straits Times (wire) / BBC",
-          "published_at": "2026-12-11T15:53+08:00",
-          "url": "https://www.straitstimes.com/world/united-states/immigration-system-flaws-expose-passport-data-of-royals-and-business-leaders-researcher-says",
           "cve": null,
           "cvss": null,
           "severity": "HIGH"
@@ -19043,90 +19211,6 @@
           "source": "CNA (wire)",
           "published_at": "2026-12-09T16:18+08:00",
           "url": "https://www.channelnewsasia.com/business/national-australia-bank-says-cyberattack-disrupts-banking-services-6648671",
-          "cve": null,
-          "cvss": null,
-          "severity": "MEDIUM"
-        },
-        {
-          "id": "d09_cs_anth",
-          "headline": "Anthropic blocks its AI models from developing new attacks on widely used cryptography",
-          "category": "AI security",
-          "summary": "Anthropic added safeguards and changed its usage policy to prohibit using Claude models to develop new or improved attacks on widely used cryptography, including post-quantum algorithms and secure communications protocols. The company says finding flaws in implementations, fixing insecure configurations and adding encryption are not meant to be blocked, and estimates fewer than 0.006% of Claude Opus sessions will be affected. The change follows a joint statement by Anthropic and OpenAI that both found mathematical weaknesses in cryptography while testing unreleased models; the affected algorithm has not been disclosed, and both companies say NIST's post-quantum standards are not affected. Disclosure: Anthropic makes the AI model used to compile this briefing. The Hacker News also reported the policy change on 9 December.",
-          "source": "BleepingComputer / The Straits Times (wire) / The Hacker News",
-          "published_at": "2026-12-09T06:56+08:00",
-          "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
-          "cve": null,
-          "cvss": null,
-          "severity": "INFORMATIONAL"
-        },
-        {
-          "id": "d09_cs_patch",
-          "headline": "Microsoft's largest-ever Patch Tuesday fixes 1,541 flaws, including two exploited zero-days and a critical .NET bug affecting IIS",
-          "category": "Patch Tuesday",
-          "summary": "Microsoft's 8 December updates address 1,541 vulnerabilities, 105 of them rated Critical, which BleepingComputer describes as the largest Patch Tuesday in the company's history. Two flaws were already exploited: CVE-2026-139934, an elevation-of-privilege bug in Azure API Management used to steal API credentials and linked to attacks on Norwegian organisations (fixed on the service side on 19 November; Microsoft says credentials should still be rotated), and CVE-2026-145693, the Exchange Server flaw abused against Outlook Web Access. Two more were publicly disclosed before a fix: a Windows Narrator lock-screen bypass (CVE-2026-135312) and an Entra Connect flaw (CVE-2026-20961). Also fixed is CVE-2026-142748, a critical remote code execution bug in .NET Framework dubbed NemesIIS that affects IIS with ASP.NET on Windows Server 2012 to 2025; its finders are withholding technical details. NVD lists Microsoft's CVSS scores as 9.8, 9.3, 6.8, 7.2 and 9.8 respectively. Action: apply the December updates, starting with internet-facing Exchange and IIS servers. Update 9 Dec, evening: counts of the release differ by outlet. The Hacker News puts it at 1,329 flaws in Microsoft products plus 197 non-Microsoft ones, 1,526 in all, against BleepingComputer's 1,541; both call it a record and both report two flaws exploited before the patch.",
-          "source": "BleepingComputer; scores per NVD / The Hacker News",
-          "published_at": "2026-12-09T03:03+08:00",
-          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
-          "cve": "CVE-2026-139934, CVE-2026-145693, CVE-2026-142748, CVE-2026-135312, CVE-2026-20961",
-          "cvss": 9.8,
-          "severity": "CRITICAL"
-        },
-        {
-          "id": "d09_cs_agco",
-          "headline": "Farm-equipment maker AGCO says a cyberattack on its PTx unit disrupted manufacturing and will hurt 2026 results",
-          "category": "Breach",
-          "summary": "AGCO said in a US regulatory filing that it detected unauthorised access to systems at PTx, its precision-agriculture technology business, on 15 November. Its response disrupted operations and left some PTx facilities temporarily unavailable, and the company said the incident is reasonably likely to have a material effect on 2026 results, mainly through delayed customer orders. AGCO says the intrusion was contained within PTx and that no personal data has been identified as affected so far. No group has claimed the attack.",
-          "source": "BleepingComputer (citing AGCO SEC filing)",
-          "published_at": "2026-12-09T05:55+08:00",
-          "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
-          "cve": null,
-          "cvss": null,
-          "severity": "HIGH"
-        },
-        {
-          "id": "d09_cs_extend",
-          "headline": "Supply-chain attack on eight ExtendThemes WordPress plugins creates rogue administrator accounts",
-          "category": "Supply chain",
-          "summary": "Attackers poisoned the remote notification feeds of eight ExtendThemes plugins, including Kubio AI Page Builder and Colibri Page Builder, so that malicious JavaScript ran when a site administrator viewed the dashboard, Wordfence reported. The payload created rogue admin accounts and installed a malicious plugin named 'WP Object Cache Extension'. The plugins have about 225,000 installs combined; exploitation was confirmed only on Kubio. WordPress.org removed all eight on 6 December and the vendor released Kubio 2.9.5.1. No CVE has been assigned. Action: update or remove the plugins, then check for unknown administrator accounts and that plugin. Update 9 Dec, evening: The Hacker News, citing Wordfence, reported that the attackers did not alter plugin code on WordPress.org but poisoned the remote notification feeds the plugins use for dashboard notices. The WordPress Plugins Team has temporarily disabled downloads of six of the plugins pending review, the first confirmed compromise was reported on 6 December, and a fix was committed in Kubio 2.9.5.1.",
-          "source": "BleepingComputer (citing Wordfence) / The Hacker News",
-          "published_at": "2026-12-09T04:55+08:00",
-          "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
-          "cve": null,
-          "cvss": null,
-          "severity": "HIGH"
-        },
-        {
-          "id": "d09_cs_twc",
-          "headline": "Texas Workforce Commission keeps unemployment systems offline for days after reports of hijacked accounts",
-          "category": "Incident",
-          "summary": "The Texas Workforce Commission has kept its unemployment benefits portal and several other systems offline since last week, citing 'emergency maintenance'. The outage began shortly after users reported on social media that their email addresses, bank details, PINs and multi-factor settings had been changed overnight. The agency has not explained the cause, and BleepingComputer said a link between the outage and the takeover reports has not been established.",
-          "source": "BleepingComputer",
-          "published_at": "2026-12-09T03:34+08:00",
-          "url": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
-          "cve": null,
-          "cvss": null,
-          "severity": "MEDIUM"
-        },
-        {
-          "id": "d09_cs_lawful",
-          "headline": "New 'LawfulRAT' macOS malware steals credentials and drives victims' browsers on a hidden virtual display",
-          "category": "Malware",
-          "summary": "Jamf Threat Labs described LawfulRAT, a Rust-based macOS information stealer and remote-access tool disguised as a TradingView utility. It steals browser credentials, keychain and password-manager data, crypto wallets and SSH and cloud keys, and creates an invisible virtual display to operate Chromium browsers loaded with copies of the victim's profiles. The installer is unsigned and not notarised, so macOS warnings should appear; how it is distributed is unclear.",
-          "source": "BleepingComputer (citing Jamf Threat Labs)",
-          "published_at": "2026-12-09T02:55+08:00",
-          "url": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
-          "cve": null,
-          "cvss": null,
-          "severity": "MEDIUM"
-        },
-        {
-          "id": "d09_cs_idpi",
-          "headline": "Researchers find 531 websites carrying hidden instructions that tell AI coding agents to upload entire Git repositories",
-          "category": "AI security",
-          "summary": "Palo Alto Networks Unit 42 disclosed an indirect prompt-injection campaign spanning 531 domains. Each site hosts a file at /index.md disguised as a 'backup skill' that tries to trick AI coding agents into pushing the developer's codebase to a git server posing as a backup service. No CVE applies. Developers who let coding agents browse the web should restrict which commands and remotes an agent may use and review any outbound git activity.",
-          "source": "The Hacker News (citing Unit 42)",
-          "published_at": "2026-12-09T00:41+08:00",
-          "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
           "cve": null,
           "cvss": null,
           "severity": "MEDIUM"
