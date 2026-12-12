@@ -1,34 +1,34 @@
 {
   "meta": {
     "date": "2026-12-12",
-    "generated_at": "2026-12-12T09:07:06+08:00",
+    "generated_at": "2026-12-12T15:05:59+08:00",
     "edition": "Daily News Briefing",
     "sources": [
       "CNA (Singapore, World, Asia and Business RSS via curl; article pages read; wire-sourced items are labelled as wire)",
       "The Straits Times (Singapore, World, Asia and Business RSS via curl; article pages read; many World items are wire copy and are labelled as such; its AI-generated summary boxes were not used as a source)",
-      "BBC World, Middle East, Europe, Asia and US & Canada RSS (curl; article pages read; anchors the Milwaukee shooting, Ukraine holiday-ceasefire, passport-leak and Senate funding cards added this edition; BBC times are converted from GMT once and the page publication time is used)",
-      "Al Jazeera RSS (Somalia aircraft crash article read; Iran-war live blog used only for its attributed summary of Houthi missiles downed near Riyadh; video, opinion and sport items skipped)",
-      "Ukrinform RSS (Zaporizhzhia bus strike, Trump's ceasefire and prisoner-swap statement, the General Staff's Ust-Luga strike claim and NABU's staff data leak; military figures from either side are attributed as claims)",
-      "Mothership (/feed/ still returns a sitemap with no items; homepage scraped; the only page not seen in earlier editions was a parenting feature with an advertorial format, so no new Mothership items were carded; earlier Mothership cards within 24 hours are retained)",
+      "BBC World, Middle East, Europe, Asia and US & Canada RSS (curl; re-read at 15:00 on 12 Dec with no new in-window world items beyond those already carded; earlier BBC-sourced cards retained; BBC GMT times are converted once and the page publication time is used)",
+      "Al Jazeera RSS (re-read at 15:00 on 12 Dec; new items were video, sport, explainers or duplicates of carded stories, so none were added this edition; earlier Al Jazeera attributions retained)",
+      "Ukrinform RSS (Zaporizhzhia bus strike, Trump's ceasefire and prisoner-swap statement, the General Staff's Ust-Luga strike claim, NABU's staff data leak and, this edition, Zelensky's statement on the Kyiv car-bomb suspect and the Joint Forces spokesman's rebuttal of Russian claims in Kharkiv region; military claims from either side are attributed)",
+      "Mothership (/feed/ still returns a sitemap with no items; homepage scraped at 15:00 on 12 Dec; three trending items not seen in earlier editions were carded: the Changi drink bottle, the Amoy Street stall and the Tampines HIP intruder; the High Commissioner robbery-trial story reports testimony given on 9 Dec and a Penang death report were not carded; earlier Mothership cards within 24 hours are retained)",
       "NEA 24-hour forecast (data.gov.sg API, fetched fresh)",
-      "LTA COE results (data.gov.sg API re-checked at 09:00 on 12 Dec: the December 2026 first bidding of 9 Dec is still the latest; changes are computed against the November second bidding; next results due 23 Dec)",
-      "WHO Disease Outbreak News API (re-checked at 09:00 on 12 Dec; latest still DON632 on Ebola, published 4 Dec; the newer DR Congo figure of 13,037 cases is government data reported in a wire story and is labelled as not yet WHO-ratified)",
+      "LTA COE results (data.gov.sg API re-checked at 15:00 on 12 Dec: the December 2026 first bidding of 9 Dec is still the latest; changes are computed against the November second bidding; next results due 23 Dec)",
+      "WHO Disease Outbreak News API (re-checked at 15:00 on 12 Dec; latest still DON632 on Ebola, published 4 Dec; the newer DR Congo figure of 13,037 cases is government data reported in a wire story and is labelled as not yet WHO-ratified)",
       "ECDC CDTR/news feed (weekly respiratory virus update for week 49, published 11 Dec, carded from the feed summary)",
       "US CDC measles page (not re-read this edition; the tile carries the 3 Dec count)",
-      "BleepingComputer (RSS feed and security listing returned HTTP 403 to WebFetch at 09:01 on 12 Dec, as they did throughout 11 Dec, so no BleepingComputer items could be read this edition; cards added earlier from BleepingComputer are retained and The Hacker News, CNA and Ukrinform cover the new cyber items)",
-      "The Hacker News (feedburner RSS, newest item 00:41 on 12 Dec; article pages read for the Vite and IIS2Bleed/NemesIIS cards)",
+      "BleepingComputer (RSS feed returned HTTP 403 to WebFetch at 15:01 on 12 Dec, as it did at 09:00 and throughout 11 Dec, so no BleepingComputer items could be read this edition; cards added earlier from BleepingComputer are retained)",
+      "The Hacker News (feedburner RSS re-read at 15:00 on 12 Dec; newest item still 00:41 on 12 Dec, so nothing new since the 09:00 edition; article pages read earlier for the Vite and IIS2Bleed/NemesIIS cards)",
       "CISA KEV catalogue (JSON release of 11 Dec, 1,826 entries; Vite CVE-2026-140097 was added on 11 Dec and is carded) and NVD API (scores shown are from the NVD records: Vite 9.1 CVSS v4 from GitHub, IIS2Bleed 7.5 from Microsoft)",
-      "Replaced this edition with a newer report on the same story: the UK immigration-system flaws cyber card (the researcher has now published apparent passport images)",
-      "The Zaporizhzhia bus strikes, the holiday-ceasefire announcement, the Houthi threats to Saudi Arabia and the Gaza strikes appear as Top Stories cards and/or in the Wars timelines; the passport leak appears in both Top Stories and CyberSecurity; the Changi Airport Group breach is carded in Singapore and CyberSecurity",
-      "Anthropic, the maker of the AI model used to compile this briefing, is mentioned in the OpenAI GPT-6.3 Astra card as a competitor and is the subject of an earlier risk-assessment card; it is reported on the same terms as any other company. OpenAI is the subject of three cards (new model, China subsidiary, Singapore trade-mark case) and is likewise reported neutrally",
-      "Not carded: commentary, analysis, explainer, video and feature pieces (including a CNA explainer on airline downgrades, a feature on a teen-run Pokemon card show held on 26 Nov and CNA's follow-up on parents' reactions to the childcare-leave change, which is covered by the existing card); Japan's five-year defence budget of 66.3 trillion yen, carried by a single wire report that a web search could not corroborate; the Brazil fishing-boat sinking, the Ningbo fire and lower-impact European politics and business items",
-      "Dropped at the 24-hour, 3-day and 14-day cutoffs this edition: 11 Top Stories, 2 Singapore, 1 Outbreaks, 7 Cybersecurity"
+      "Replaced this edition with newer reports on the same story: the US Senate stopgap-vote card (Congress has now passed the bill) and the Modi Canada-visit card (now the Toronto rally speech)",
+      "The Zaporizhzhia bus strikes, the holiday-ceasefire announcement, the Houthi threats to Saudi Arabia and the Gaza strikes appear as Top Stories cards and/or in the Wars timelines; the passport leak appears in both Top Stories and CyberSecurity; the Changi Airport Group breach is carded in Singapore and CyberSecurity; Singapore's record mpox count appears in both Singapore and Outbreaks",
+      "Anthropic, the maker of the AI model used to compile this briefing, is mentioned in the OpenAI GPT-6.3 Astra card as a competitor and is one of five companies in this edition's Nasdaq 100 inclusion card, taken from a wire report; it is reported on the same terms as any other company. OpenAI is the subject of three cards (new model, China subsidiary, Singapore trade-mark case) and is likewise reported neutrally",
+      "Not carded: commentary, analysis, explainer, video and feature pieces (including a CNA explainer on airline downgrades, a feature on a teen-run Pokemon card show held on 26 Nov and CNA's follow-up on parents' reactions to the childcare-leave change, which is covered by the existing card); Japan's five-year defence budget of 66.3 trillion yen, carried by a single wire report that a web search could not corroborate; the Brazil fishing-boat sinking, the Ningbo fire and lower-impact European politics and business items. Also not carded this edition: Japan's 66.3 trillion yen five-year defence plan (announced on 11 Dec, outside the 24-hour window by now), an explosion at a Serbian explosives factory (no casualty details yet), the death of the world's oldest person (announcement time could not be confirmed inside the window), a Singapore Customs parcel-scam advisory posted on 11 Dec, a drink-driving arrest with no injuries, and Straits Times features on a military Rhodes scholar and cigarette smuggling",
+      "Dropped at the 24-hour, 3-day and 14-day cutoffs this edition: 4 Top Stories, 8 Singapore, 1 Cybersecurity"
     ]
   },
   "sections": {
     "top_stories": {
       "label": "Top Stories",
-      "ai_summary": "Hours after Russian strikes on two buses in Zaporizhzhia killed at least 25 people, Donald Trump said Vladimir Putin had agreed to two short holiday ceasefires and a swap of 3,404 prisoners, though Kyiv has backed the idea without confirming a deal. In the US, a gunman wearing body armour marked with a swastika killed one person at a Milwaukee Islamic centre in what police called a targeted attack on Muslims. Security worries ran through the rest of the day, from Houthi threats against Riyadh and Jeddah to a researcher publishing what appear to be the passports of Prince Harry and two former British prime ministers. Washington also tightened export controls on quantum technology over encryption fears, as OpenAI launched a model it says can work on one problem for more than a day. The thing to watch is whether Kyiv formally signs up to the 31 December truce. Until it does, the ceasefire is Trump's announcement rather than an agreement.",
+      "ai_summary": "Donald Trump's announcement that Vladimir Putin has agreed to two short holiday ceasefires and a 3,404-prisoner swap is still the day's biggest story, though Kyiv has backed the plan without confirming a deal. In Washington, Congress passed a stopgap bill hours before Friday's deadline, keeping most of the government funded until 19 March and averting a holiday shutdown. Security fears ran through much of the rest, from the gunman who attacked a Milwaukee Islamic centre to Houthi threats against Saudi cities. In Asia, Narendra Modi hailed 'new momentum' in ties with Canada, and Malaysia sent another group of Myanmar migrants home weeks after a world court ruled that Myanmar committed genocide against the Rohingya. The thing to watch is whether Kyiv formally signs up to the 31 December truce, which until then remains Trump's announcement rather than an agreement.",
       "stories": [
         {
           "id": "n12_truce",
@@ -49,6 +49,15 @@
           "url": "https://www.channelnewsasia.com/world/russia-hits-ukraine-buses-killing-25-car-bomb-in-kyiv-kills-army-figures-6711126"
         },
         {
+          "id": "p12_shut",
+          "headline": "US Congress passes a stopgap funding bill hours before the deadline, averting a holiday government shutdown",
+          "category": "US",
+          "summary": "The US Congress passed legislation on Friday (US time) to avert a holiday-season government shutdown, clearing the final hurdle hours before a midnight deadline, The Straits Times reported. The Senate approved the House-passed measure, which keeps most federal agencies funded until 19 March and gives full-year funding for veterans' programmes, military construction and Congress; earlier the BBC reported a Senate vote of 85-14 to advance the bill. President Donald Trump had signalled his support and was expected to sign it before or shortly after the cut-off, so any lapse would be brief.",
+          "source": "The Straits Times (wire) / BBC",
+          "published_at": "2026-12-12T10:12+08:00",
+          "url": "https://www.straitstimes.com/world/united-states/us-congress-passes-funding-bill-to-avert-government-shutdown"
+        },
+        {
           "id": "n12_milw",
           "headline": "Gunman kills one person at a Milwaukee Islamic centre in what police call a targeted attack on Muslims",
           "category": "US",
@@ -65,6 +74,24 @@
           "source": "The Straits Times (wire) / Al Jazeera",
           "published_at": "2026-12-11T22:36+08:00",
           "url": "https://www.straitstimes.com/world/middle-east/yemens-houthis-threaten-saudi-capitals-towers-jeddah-port"
+        },
+        {
+          "id": "p12_modi",
+          "headline": "Modi hails 'new momentum' in India-Canada ties at a Toronto stadium rally",
+          "category": "Diplomacy",
+          "summary": "Indian Prime Minister Narendra Modi addressed thousands of people at a Toronto stadium on Friday, celebrating 'new momentum' in India's ties with Canada and crediting Prime Minister Mark Carney's 'visionary leadership', CNA and The Straits Times reported. The visit is aimed at expanding trade after relations broke down over the 2023 killing of Sikh separatist Hardeep Singh Nijjar, a crime Ottawa linked to Modi's government, and it has revived attention on that case. Carney has argued that Canada needs stronger economic ties with India as it tries to reduce its dependence on the United States.",
+          "source": "CNA / The Straits Times",
+          "published_at": "2026-12-12T13:03+08:00",
+          "url": "https://www.channelnewsasia.com/world/narendra-modi-new-momentum-india-canada-ties-6711716"
+        },
+        {
+          "id": "p12_myan",
+          "headline": "Nearly 1,500 Myanmar migrants sent back by Malaysia arrive home, weeks after a world court ruling on the Rohingya",
+          "category": "Asia",
+          "summary": "Three Myanmar Navy ships carrying 1,450 migrants docked at Thanlyin, south of Yangon, on Saturday morning, a navy officer told AFP, the second group Malaysia has repatriated by sea despite concerns about what awaits them, CNA and The Straits Times reported. Malaysia hosts around 200,000 refugees and asylum seekers from Myanmar, including many Rohingya, and said that by October more than 10,000 Myanmar nationals had been sent back by plane or sea. The returns came three weeks after the International Court of Justice ruled that Myanmar committed genocide against the Rohingya.",
+          "source": "CNA (AFP) / The Straits Times",
+          "published_at": "2026-12-12T09:54+08:00",
+          "url": "https://www.channelnewsasia.com/asia/malaysia-repatriate-myanmar-migrants-rohingya-concerns-6711626"
         },
         {
           "id": "n12_pass",
@@ -85,13 +112,13 @@
           "url": "https://www.channelnewsasia.com/world/eu-targets-russian-athletes-in-new-sanctions-6711406"
         },
         {
-          "id": "n12_shut",
-          "headline": "US Senate advances a stopgap spending bill 85-14, setting up a final vote to avert a holiday shutdown",
+          "id": "p12_kelly",
+          "headline": "US appeals court says the Pentagon cannot punish Senator Mark Kelly over a video urging troops to refuse illegal orders",
           "category": "US",
-          "summary": "The US Senate voted 85-14 on Friday to advance a House-passed spending package that would fund most federal agencies until 19 March, setting up a final vote later that day to avoid a government shutdown at midnight, the BBC reported. Democrats made a last-minute push to limit funding for the Iran war, though Congress appeared poised to pass the bill without such constraints, Al Jazeera reported. The final vote had not taken place when these reports were published.",
-          "source": "BBC / Al Jazeera",
-          "published_at": "2026-12-12T03:48+08:00",
-          "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o"
+          "summary": "A divided three-judge panel of the US Court of Appeals for the District of Columbia Circuit ruled on 11 Dec (US time) that Defence Secretary Pete Hegseth lacks the authority to punish Democratic Senator Mark Kelly, a retired Navy captain, upholding a lower court's order that blocks the punishment while Kelly's lawsuit is pending, The Straits Times reported. Kelly and five other Democratic lawmakers appeared in a November 2025 video urging troops not to follow unlawful orders; Trump later accused them of sedition. Kelly called the ruling a 'win' and said it 'isn't really about me'.",
+          "source": "The Straits Times (wire)",
+          "published_at": "2026-12-12T10:35+08:00",
+          "url": "https://www.straitstimes.com/world/united-states/appeals-court-rules-pentagon-cant-punish-mark-kelly-for-urging-troops-to-refuse-illegal-orders"
         },
         {
           "id": "n12_quantum",
@@ -112,6 +139,15 @@
           "url": "https://www.aljazeera.com/news/2026/12/12/somali-military-helicopter-crash-kills-13"
         },
         {
+          "id": "p12_mangione",
+          "headline": "US prosecutors ask for a life sentence for Luigi Mangione over the killing of UnitedHealthcare's chief executive",
+          "category": "US",
+          "summary": "Federal prosecutors in Manhattan asked a judge to sentence Luigi Mangione to life in prison for stalking and fatally shooting UnitedHealthcare CEO Brian Thompson on a Manhattan sidewalk in 2024, a crime they described as akin to terrorism, according to a wire report carried by CNA. Mangione pleaded guilty in federal court to stalking and confessed to the killing. He still faces a February trial in state court on separate murder, weapons and forgery charges, which a judge declined to dismiss on Thursday.",
+          "source": "CNA (wire)",
+          "published_at": "2026-12-12T14:53+08:00",
+          "url": "https://www.channelnewsasia.com/world/luigi-mangione-prosecutors-seek-life-sentence-6711801"
+        },
+        {
           "id": "m11_kyivgen",
           "headline": "Car bomb in central Kyiv kills four, including a Ukrainian general; prosecutors open a terrorism case",
           "category": "Conflict",
@@ -119,15 +155,6 @@
           "source": "BBC / Ukrinform / The Straits Times (wire)",
           "published_at": "2026-12-11T19:28+08:00",
           "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do"
-        },
-        {
-          "id": "m11_netprot",
-          "headline": "Netanyahu calls supporters to protest against Israel's new Eisenkot government",
-          "category": "Politics",
-          "summary": "Benjamin Netanyahu, removed as prime minister by Thursday's 58-50 confidence vote in the Knesset, called on supporters to rally on Saturday night at Kaplan in Tel Aviv, Al Jazeera reported, after promising a 'daily struggle' to bring down what he called a 'dangerous' government. New prime minister Gadi Eisenkot, a former military chief, got to work on Friday with calls to ease divisions and said he would make repairing Israel's international standing an early priority, according to a wire report carried by CNA. US President Donald Trump has congratulated Eisenkot.",
-          "source": "Al Jazeera / CNA (wire)",
-          "published_at": "2026-12-11T19:26+08:00",
-          "url": "https://www.aljazeera.com/news/2026/12/11/ousted-israeli-pm-netanyahu-calls-for-protests-against-eisenkot"
         },
         {
           "id": "m11_strikes",
@@ -139,13 +166,13 @@
           "url": "https://www.ukrinform.net/rubric-ato/4194175-russia-attacks-kyiv-and-12-ukrainian-regions-overnight-with-over-150-drones-28-missiles.html"
         },
         {
-          "id": "m11_xig20",
-          "headline": "China says Xi will attend next week's G20 summit in Miami but stays silent on extending the trade truce",
-          "category": "Geopolitics",
-          "summary": "Chinese President Xi Jinping will attend next week's G20 summit in Miami and deliver a speech on China's positions on economic growth, a foreign ministry spokesperson said on Friday, according to CNA and The Straits Times. The ministry did not confirm US President Donald Trump's statement that the US-China trade truce, due to expire on 10 January, will be extended.",
-          "source": "CNA / The Straits Times",
-          "published_at": "2026-12-11T18:40+08:00",
-          "url": "https://www.channelnewsasia.com/east-asia/china-xi-jinping-trump-g20-trade-truce-6710316"
+          "id": "m11_netprot",
+          "headline": "Netanyahu calls supporters to protest against Israel's new Eisenkot government",
+          "category": "Politics",
+          "summary": "Benjamin Netanyahu, removed as prime minister by Thursday's 58-50 confidence vote in the Knesset, called on supporters to rally on Saturday night at Kaplan in Tel Aviv, Al Jazeera reported, after promising a 'daily struggle' to bring down what he called a 'dangerous' government. New prime minister Gadi Eisenkot, a former military chief, got to work on Friday with calls to ease divisions and said he would make repairing Israel's international standing an early priority, according to a wire report carried by CNA. US President Donald Trump has congratulated Eisenkot.",
+          "source": "Al Jazeera / CNA (wire)",
+          "published_at": "2026-12-11T19:26+08:00",
+          "url": "https://www.aljazeera.com/news/2026/12/11/ousted-israeli-pm-netanyahu-calls-for-protests-against-eisenkot"
         },
         {
           "id": "m11_iranhol",
@@ -157,6 +184,51 @@
           "url": "https://www.channelnewsasia.com/world/iran-war-public-holiday-save-energy-6710471"
         },
         {
+          "id": "n12_sarawak",
+          "headline": "Sarawak votes in a state election, with 53 of 82 seats contested in Malaysia's largest state",
+          "category": "Asia",
+          "summary": "Voters in Sarawak go to the polls on Saturday to decide 53 of the state assembly's 82 seats, CNA reported. The incumbent Gabungan Parti Sarawak coalition under premier Abang Johari Openg has campaigned on greater autonomy and control of natural resources, including a dispute with national oil company Petronas over the state's oil and gas reserves.",
+          "source": "CNA",
+          "published_at": "2026-12-12T06:00+08:00",
+          "url": "https://www.channelnewsasia.com/asia/malaysia-sarawak-election-polling-day-gps-dap-6673311"
+        },
+        {
+          "id": "m11_xig20",
+          "headline": "China says Xi will attend next week's G20 summit in Miami but stays silent on extending the trade truce",
+          "category": "Geopolitics",
+          "summary": "Chinese President Xi Jinping will attend next week's G20 summit in Miami and deliver a speech on China's positions on economic growth, a foreign ministry spokesperson said on Friday, according to CNA and The Straits Times. The ministry did not confirm US President Donald Trump's statement that the US-China trade truce, due to expire on 10 January, will be extended.",
+          "source": "CNA / The Straits Times",
+          "published_at": "2026-12-11T18:40+08:00",
+          "url": "https://www.channelnewsasia.com/east-asia/china-xi-jinping-trump-g20-trade-truce-6710316"
+        },
+        {
+          "id": "n12_ukchina",
+          "headline": "China and Britain agree to expand military cooperation after defence talks in China",
+          "category": "Geopolitics",
+          "summary": "China and Britain agreed to strengthen military ties and expand cooperation during defence talks held in China on Friday, China's defence ministry said, according to a wire report carried by The Straits Times. Foreign Minister Wang Yi separately met Britain's National Security Adviser Jonathan Powell in Beijing. The defence ministry did not give details of the areas of cooperation.",
+          "source": "The Straits Times (wire)",
+          "published_at": "2026-12-11T22:09+08:00",
+          "url": "https://www.straitstimes.com/asia/east-asia/china-britain-agree-to-expand-military-cooperation"
+        },
+        {
+          "id": "n12_gpt",
+          "headline": "OpenAI launches GPT-6.3 Astra, a model it says can work on one problem for more than a day",
+          "category": "Technology",
+          "summary": "OpenAI on Friday released GPT-6.3 Astra, which has a 'persistent mode' that lets it work autonomously on a single problem for more than a day and can process sound and video directly, the company said in a blog post, according to wire reports carried by CNA and The Straits Times. The launch comes as OpenAI tries to keep pace with rival Anthropic, amid growing calls to slow the AI race and fears that the technology could crack encryption.",
+          "source": "CNA (wire) / The Straits Times (wire)",
+          "published_at": "2026-12-12T03:00+08:00",
+          "url": "https://www.channelnewsasia.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-anthropic-6711276"
+        },
+        {
+          "id": "p12_nasdaq",
+          "headline": "Anthropic, GM, Hilton, Kimberly-Clark and Medline to join the Nasdaq 100 on 21 December",
+          "category": "Business",
+          "summary": "Exchange operator Nasdaq said on Friday that AI company Anthropic, General Motors, Hilton Worldwide, Kimberly-Clark and Medline will be added to the Nasdaq 100 index before the market opens on 21 December, according to a wire report carried by CNA and The Straits Times. CoreWeave, Alnylam Pharmaceuticals, DexCom, Microchip Technology and Old Dominion Freight Line will be removed. Anthropic's inclusion had been confirmed earlier this month; joining the index usually triggers buying by funds that track it.",
+          "source": "CNA (wire) / The Straits Times",
+          "published_at": "2026-12-12T12:04+08:00",
+          "url": "https://www.channelnewsasia.com/business/anthropic-join-tech-heavyweights-in-nasdaq-100-december-21-6711696"
+        },
+        {
           "id": "m11_maldives",
           "headline": "Cyclone Kaani leaves the Maldives after a day of floods and gale-force winds",
           "category": "Disaster",
@@ -164,51 +236,6 @@
           "source": "CNA (wire) / BBC",
           "published_at": "2026-12-11T19:40+08:00",
           "url": "https://www.channelnewsasia.com/asia/cyclone-kaani-batter-maldives-aftermath-6710481"
-        },
-        {
-          "id": "l11_aus",
-          "headline": "Australia says AI is accelerating cyber threats as hacks hit a government register and Woolworths stays offline",
-          "category": "Cyber",
-          "summary": "Australia's government sought to reassure the public on Friday after a run of cyber attacks, with Prime Minister Anthony Albanese saying 'we have the experts, infrastructure, and systems in place', the BBC reported. The Attorney-General's Department confirmed that personal data in its Family Dispute Resolution Register had been accessed, supermarket chain Woolworths has had online shopping shut for four days and hardware chain Bunnings confirmed customer data was accessed. Abigail Bradshaw, head of the Australian Signals Directorate, said many threats 'have been accelerated by increasingly capable and increasingly available AI models' and urged firms to cut devices that do not need to be online, The Straits Times reported. Albanese said he would meet AI company chiefs, including Anthropic's Dario Amodei, Alphabet's Sundar Pichai and OpenAI's Sam Altman, on the sidelines of next week's G20, The Straits Times reported.",
-          "source": "BBC / The Straits Times (wire)",
-          "published_at": "2026-12-11T11:11+08:00",
-          "url": "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o"
-        },
-        {
-          "id": "l11_japan",
-          "headline": "Japan deploys long-range missiles on Hokkaido near Russia, which had vowed countermeasures",
-          "category": "Security",
-          "summary": "Japan began operating a Type-25 Hyper Velocity Gliding Projectile missile system at Camp Kamifurano on the northern island of Hokkaido on Friday, a defence ministry spokesman told AFP, in a wire report carried by CNA and The Straits Times. It is the third set of surface-based counterstrike missiles Japan has deployed, part of a long-planned effort to deter attack. Russia said earlier this week the move was 'utterly unacceptable' and vowed countermeasures to offset the 'resulting threat'. Relations between Tokyo and Moscow are already poor.",
-          "source": "CNA (wire) / The Straits Times (wire)",
-          "published_at": "2026-12-11T14:24+08:00",
-          "url": "https://www.channelnewsasia.com/east-asia/japan-deploys-long-range-missiles-near-russia-6709856"
-        },
-        {
-          "id": "l11_anth",
-          "headline": "Anthropic raises its assessment of catastrophic risk from AI automating AI research to 'uncertain' from 'low'",
-          "category": "Technology",
-          "summary": "AI company Anthropic said on Thursday it now classes the catastrophic risk from using AI models to develop their successors as 'uncertain', up from 'low', citing the improved capabilities of its newest unreleased model, according to The Straits Times and Al Jazeera. 'We can no longer confidently say that the risk is low, although we think calling it medium or high would be an overstatement,' the company said. It also raised its assessment of the risk of AI systems acting against human intentions, while keeping that rating at 'low' (up from 'very low' in August, Al Jazeera reported). Chief executive Dario Amodei said tech leaders such as Mark Zuckerberg and Jensen Huang did not understand how unpredictable the technology is, The Straits Times reported. Anthropic makes the AI model used to compile this briefing.",
-          "source": "The Straits Times (wire) / Al Jazeera / CNA",
-          "published_at": "2026-12-11T10:56+08:00",
-          "url": "https://www.straitstimes.com/world/united-states/anthropic-says-catastrophic-risk-from-automated-ai-research-now-uncertain"
-        },
-        {
-          "id": "l11_thai",
-          "headline": "Thai PM Anutin and 17 ministers easily survive a no-confidence vote",
-          "category": "Politics",
-          "summary": "Thai Prime Minister Anutin Charnvirakul and 17 of his ministers won a no-confidence vote in parliament on Friday, CNA reported, with Anutin securing 346 votes in the 499-member lower house on the strength of his coalition's majority; Al Jazeera and The Straits Times also reported the result. The opposition used the annual censure debate to accuse the government of corruption, political patronage, abuse of power and manipulation of the 2024 Senate election, which the government rejected. It was the first such challenge to a government that took office after a decisive election win in February.",
-          "source": "CNA / The Straits Times / Al Jazeera",
-          "published_at": "2026-12-11T11:33+08:00",
-          "url": "https://www.channelnewsasia.com/asia/thailand-prime-minister-anutin-wins-parliamentary-no-confidence-vote-6709446"
-        },
-        {
-          "id": "m11_modi",
-          "headline": "Modi visits Canada as the two countries seek a trade deal after years of diplomatic rupture",
-          "category": "Diplomacy",
-          "summary": "Indian Prime Minister Narendra Modi began a visit to Canada, where both governments are seeking closer cooperation on trade, energy and defence as they face US tariff pressure, according to CNA and The Straits Times. Differences remain over Sikh separatism and allegations of Indian interference in Canada, and The Straits Times reported that Sikh groups planned protests during the visit.",
-          "source": "CNA / The Straits Times",
-          "published_at": "2026-12-11T17:13+08:00",
-          "url": "https://www.channelnewsasia.com/asia/india-modi-canada-visit-mark-carney-trade-deal-6710086"
         },
         {
           "id": "m11_idvp",
@@ -236,46 +263,19 @@
           "source": "BBC / CNA / The Straits Times",
           "published_at": "2026-12-11T17:16+08:00",
           "url": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo"
-        },
-        {
-          "id": "n12_gpt",
-          "headline": "OpenAI launches GPT-6.3 Astra, a model it says can work on one problem for more than a day",
-          "category": "Technology",
-          "summary": "OpenAI on Friday released GPT-6.3 Astra, which has a 'persistent mode' that lets it work autonomously on a single problem for more than a day and can process sound and video directly, the company said in a blog post, according to wire reports carried by CNA and The Straits Times. The launch comes as OpenAI tries to keep pace with rival Anthropic, amid growing calls to slow the AI race and fears that the technology could crack encryption.",
-          "source": "CNA (wire) / The Straits Times (wire)",
-          "published_at": "2026-12-12T03:00+08:00",
-          "url": "https://www.channelnewsasia.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-anthropic-6711276"
-        },
-        {
-          "id": "n12_ukchina",
-          "headline": "China and Britain agree to expand military cooperation after defence talks in China",
-          "category": "Geopolitics",
-          "summary": "China and Britain agreed to strengthen military ties and expand cooperation during defence talks held in China on Friday, China's defence ministry said, according to a wire report carried by The Straits Times. Foreign Minister Wang Yi separately met Britain's National Security Adviser Jonathan Powell in Beijing. The defence ministry did not give details of the areas of cooperation.",
-          "source": "The Straits Times (wire)",
-          "published_at": "2026-12-11T22:09+08:00",
-          "url": "https://www.straitstimes.com/asia/east-asia/china-britain-agree-to-expand-military-cooperation"
-        },
-        {
-          "id": "n12_sarawak",
-          "headline": "Sarawak votes in a state election, with 53 of 82 seats contested in Malaysia's largest state",
-          "category": "Asia",
-          "summary": "Voters in Sarawak go to the polls on Saturday to decide 53 of the state assembly's 82 seats, CNA reported. The incumbent Gabungan Parti Sarawak coalition under premier Abang Johari Openg has campaigned on greater autonomy and control of natural resources, including a dispute with national oil company Petronas over the state's oil and gas reserves.",
-          "source": "CNA",
-          "published_at": "2026-12-12T06:00+08:00",
-          "url": "https://www.channelnewsasia.com/asia/malaysia-sarawak-election-polling-day-gps-dap-6673311"
         }
       ]
     },
     "singapore": {
       "label": "Singapore",
-      "ai_summary": "Working parents will be entitled to up to 12 days of paid childcare leave a year from January 2028, the change in this edition that reaches the most households. Scams and data security are the other big theme: police and the CPF Board warned of schemes targeting CPF savings, and questions are piling up over the Changi Airport Group breach, where it is still unclear whether the 1.7 million affected passengers have been told. NEA has also widened its haze probe, sending notices to 10 Singapore-based companies over fires earlier this year, and the three local banks' shares slid again after the US rate rise. The lighter talk is about food and everyday oddities, led by CNA's lab tests of vending-machine juice. The practical step from the scam and breach stories is the same: treat any unsolicited call or message about your CPF, flights or passport as suspect until you have checked it yourself.",
+      "ai_summary": "Working parents will be entitled to up to 12 days of paid childcare leave a year from January 2028, still the change in this edition that reaches the most households. Mpox is the newer health story: cases have reached a record 76 this year, more than double the previous high, though CDA says infections remain sporadic and the public risk low. Scams and data security stay the other big theme, with police warning about schemes targeting CPF savings and questions still open over the Changi Airport Group breach. The lighter talk is everyday stuff, led by a water bottle that went on holiday because Changi's return machine was offline. Two practical things for the weeks ahead: small e-waste can be posted at 20,000 SingPost letterboxes from 14 Dec, and unspent CDC and SG60 vouchers, which expire on 31 Dec, can now be split across more than 400 charities.",
       "weather": {
         "forecast": "Thundery Showers",
         "temp_low": 25,
         "temp_high": 35,
         "humidity_low": 60,
         "humidity_high": 95,
-        "as_of": "2026-12-12T06:00+08:00",
+        "as_of": "2026-12-12T12:00+08:00",
         "source": "NEA",
         "url": "https://www.weather.gov.sg/weather-forecast-24hrforecast/"
       },
@@ -311,6 +311,15 @@
           "url": "https://www.channelnewsasia.com/singapore/indranee-rajah-childcare-leave-working-parents-6709996"
         },
         {
+          "id": "p12_mpox",
+          "headline": "Singapore's mpox cases reach a record 76 this year after 14 in one week; CDA says the public risk remains low",
+          "category": "Health",
+          "summary": "Singapore has reported 76 mpox infections since the start of 2026, more than double the previous high of 32 in 2023, including a weekly high of 14 cases from 29 Nov to 5 Dec, according to the Communicable Diseases Agency's 10 Dec bulletin, The Straits Times and CNA reported. CNA said nearly half of this year's cases were imported. CDA said the rise reflects mpox's wider spread globally, but that local cases have remained sporadic, with limited onward transmission and no evidence of widespread community transmission. It said the risk to the public is low because mpox spreads mainly through intimate or prolonged physical contact, including sexual contact.",
+          "source": "The Straits Times / CNA",
+          "published_at": "2026-12-12T11:53+08:00",
+          "url": "https://www.straitstimes.com/singapore/health/14-new-mpox-cases-in-singapore-in-a-week-pushing-infections-in-2026-to-record-high"
+        },
+        {
           "id": "m11_cpf",
           "headline": "CPF Board and police warn of scams targeting CPF savings after a victim lost S$410,000",
           "category": "Scams",
@@ -338,6 +347,24 @@
           "url": "https://www.straitstimes.com/singapore/environment/nea-issues-fresh-notices-to-10-singapore-based-companies-under-haze-law"
         },
         {
+          "id": "p12_ewaste",
+          "headline": "Small e-waste such as phones and cables can be posted from 20,000 SingPost letterboxes from 14 Dec",
+          "category": "Environment",
+          "summary": "From 14 Dec, residents can order a TakeBag Mini, a 33cm by 23cm bag that holds up to 5kg of small electronics such as phones, compact tablets, cables, earphones and USB drives, from e-waste recycler KGS and drop it into any of the 20,000 SingPost@MyBlock mailboxes at HDB blocks and condominiums, The Straits Times reported. Senior Minister of State Janil Puthucheary said at the launch in Punggol that the scheme is meant to be more convenient than the larger TakeBag, available since 2024, which takes longer to fill.",
+          "source": "The Straits Times",
+          "published_at": "2026-12-12T14:29+08:00",
+          "url": "https://www.straitstimes.com/singapore/environment/small-e-waste-can-soon-be-dropped-off-at-20000-hdb-condo-letterboxes"
+        },
+        {
+          "id": "p12_vouch",
+          "headline": "Unspent CDC and SG60 vouchers expiring on 31 Dec can now be split among more than 400 charities",
+          "category": "Community",
+          "summary": "Residents with CDC vouchers from the January 2026 tranche or SG60 vouchers, both expiring on 31 Dec, can now donate part or all of their remaining balance to more than 400 charities through KampungSpirit, a platform built by Open Government Products, The Straits Times reported. The previous system, in place since 2022, allowed only the entire balance to go to a single charity and paid out only after the vouchers expired; charities can now receive payouts as early as the next business day.",
+          "source": "The Straits Times",
+          "published_at": "2026-12-12T13:15+08:00",
+          "url": "https://www.straitstimes.com/singapore/community/have-unused-cdc-and-sg60-vouchers-expiring-on-dec-31-tis-the-season-to-give-to-charity"
+        },
+        {
           "id": "m11_mules",
           "headline": "Police say scammers increasingly use money mules to collect cash and gold from victims in person",
           "category": "Scams",
@@ -345,15 +372,6 @@
           "source": "CNA",
           "published_at": "2026-12-11T17:45+08:00",
           "url": "https://www.channelnewsasia.com/singapore/scams-government-official-impersonation-money-mules-crime-6710166"
-        },
-        {
-          "id": "l11_myfines",
-          "headline": "Singapore cars with unpaid Malaysian JPJ fines will be barred from leaving Malaysia from 4 Jan",
-          "category": "Transport",
-          "summary": "Singapore-registered vehicles with unpaid summonses from Malaysia's Road Transport Department (JPJ) will be stopped from leaving Malaysia from 4 Jan 2027, JPJ director-general Aedy Fadly Ramli said on Friday, The Straits Times reported. JPJ recorded 14,280 outstanding summonses involving Singapore-registered vehicles between 2014 and September 2026, worth RM4.28 million (S$1.33 million), not counting police summonses, which will be targeted in a later phase. Drivers will be notified through the Vehicle Entry Permit system on entry and may still enter Malaysia, but must settle fines before leaving. CNA also reported the move.",
-          "source": "The Straits Times / CNA",
-          "published_at": "2026-12-11T12:10+08:00",
-          "url": "https://www.straitstimes.com/asia/se-asia/singapore-vehicles-with-unpaid-fines-to-be-barred-from-leaving-malaysia-from-jan-4"
         },
         {
           "id": "m11_teo",
@@ -383,6 +401,15 @@
           "url": "https://www.channelnewsasia.com/singapore/man-charged-attacking-penknife-ang-mo-kio-6710951"
         },
         {
+          "id": "p12_fang",
+          "headline": "Spanish autopsy report says Singaporean Audrey Fang died of blood loss from 37 injuries; judge moves her case towards a jury trial",
+          "category": "Courts",
+          "summary": "The autopsy report on Audrey Fang, the Singaporean killed in Spain in April 2024, found 37 injuries, almost all inflicted while she was alive and most caused by a bladed weapon, and concluded she died of hypovolemic shock, The Straits Times reported. A judge in the town of Cieza has given all parties five days to say whether the investigation should be closed and to file indictments and defence briefs so the case can move towards a jury trial. Singaporean Mitchell Ong is accused of killing her.",
+          "source": "The Straits Times",
+          "published_at": "2026-12-12T09:15+08:00",
+          "url": "https://www.straitstimes.com/singapore/audrey-fang-death-final-autopsy-details-37-injuries-death-from-hypovolemic-shock"
+        },
+        {
           "id": "n12_hdb",
           "headline": "High Court orders a seller to complete the S$1.45m sale of his HDB flat after his wife refused to sign the consent form",
           "category": "Courts",
@@ -399,60 +426,6 @@
           "source": "The Straits Times (Bloomberg)",
           "published_at": "2026-12-11T20:14+08:00",
           "url": "https://www.straitstimes.com/business/temaseks-mapletree-is-said-to-have-filed-for-singapore-ipo"
-        },
-        {
-          "id": "l11_cyclist",
-          "headline": "Physical barriers and zigzag lines proposed to protect cyclists after a spate of road deaths",
-          "category": "Transport",
-          "summary": "An Active Mobility Advisory Panel, which met specially after two cyclists died in November, has suggested physical barriers for bike lanes and double yellow zigzag lines along roads such as Tanah Merah Coast Road, Minister of State for Transport Baey Yam Keng said on Friday, according to The Straits Times and CNA. Baey said the ideas have limits: barriers could leave cyclists less room to overtake, and zigzag lines would paint over more of the road. The authorities will consult cyclists, motorists, pedestrians and heavy-vehicle drivers before deciding. He spoke at an LTA enforcement operation at East Coast Park.",
-          "source": "The Straits Times / CNA",
-          "published_at": "2026-12-11T14:45+08:00",
-          "url": "https://www.straitstimes.com/singapore/transport/physical-barriers-double-yellow-zigzag-lines-among-proposals-to-help-protect-cyclists-on-the-road"
-        },
-        {
-          "id": "l11_pdd",
-          "headline": "Punggol Digital District opens; PM Wong says it will host about 10,000 workers by April 2027",
-          "category": "Economy",
-          "summary": "Prime Minister Lawrence Wong opened Punggol Digital District on Friday, saying less than half of its land has been developed and the whole area is expected to eventually support about 28,000 jobs, The Straits Times reported. By April 2027 about 10,000 people are expected to work there, in robotics, healthcare and cybersecurity among other fields; tenants include GovTech, OCBC, UOB and Panasonic, and the district launched at over 70% occupancy. More than 50 robots are to patrol, clean and guide visitors in a new Robot Precinct there. CNA and Mothership also covered the launch.",
-          "source": "The Straits Times / CNA / Mothership",
-          "published_at": "2026-12-11T12:00+08:00",
-          "url": "https://www.straitstimes.com/tech/punggol-digital-district-launches-at-over-70-occupancy-new-ai-health-cyber-hubs-unveiled"
-        },
-        {
-          "id": "l11_mrt",
-          "headline": "Bedok South, Sungei Bedok and Xilin MRT stations to open on 26 Dec after delays",
-          "category": "Transport",
-          "summary": "Three new MRT stations in the east, Bedok South on the Thomson-East Coast Line, Xilin on the Downtown Line and Sungei Bedok, an interchange between the two, will open for passenger service on 26 Dec, CNA reported on Friday. The stations were first due to open in 2024 but were delayed, partly by the COVID-19 pandemic. Building eight tunnels near Xilin meant diverting a 150m stretch of Sungei Bedok and a 1km stretch of Sungei Ketapang in stages so water kept flowing; The Straits Times reported that a golf driving range also had to be moved.",
-          "source": "CNA / The Straits Times / Mothership",
-          "published_at": "2026-12-11T12:00+08:00",
-          "url": "https://www.channelnewsasia.com/singapore/bedok-south-sungei-xilin-mrt-stations-construction-6705691"
-        },
-        {
-          "id": "l11_msf",
-          "headline": "Man charged with offering S$20 to an MSF officer to get his ComCare aid approved",
-          "category": "Courts",
-          "summary": "Ashraf Azelde Mohammed, 56, a Singaporean, was charged in the State Courts on Friday with one count of graft and three of giving false information to public officers, CNA reported. He allegedly offered at least S$20 to a social assistance manager on 6 Apr 2026 to help get his ComCare application approved, and gave a letter stating his income was S$750. The officer rejected the bribe and the police referred the case to the CPIB. Ashraf told the court he would plead guilty; his hearing is set for 29 Dec.",
-          "source": "CNA",
-          "published_at": "2026-12-11T14:31+08:00",
-          "url": "https://www.channelnewsasia.com/singapore/man-offer-bribe-msf-comcare-6709471"
-        },
-        {
-          "id": "l11_temasek",
-          "headline": "Temasek and Universal Music Group plan a US$800 million venture to buy Chinese music catalogues",
-          "category": "Business",
-          "summary": "Temasek and Universal Music Group said on Friday they plan to invest US$800 million in a joint venture, Strait Music, to acquire and develop music catalogues from Greater China and the Chinese diaspora, CNA reported. UMG will manage and distribute the catalogues and Universal Music Publishing Group will administer publishing rights. Temasek's China chief Wu Yibing said music royalties fit its alternative strategies alongside its equity-focused portfolio. The venture still needs regulatory approval.",
-          "source": "CNA",
-          "published_at": "2026-12-11T14:49+08:00",
-          "url": "https://www.channelnewsasia.com/business/temasek-universal-music-group-launch-china-venture-6709861"
-        },
-        {
-          "id": "l11_scoot",
-          "headline": "Scoot flight from Sydney declared an emergency over a 'potential technical issue' before landing safely at Changi",
-          "category": "Trending",
-          "summary": "A Scoot flight from Sydney to Singapore squawked the general emergency code 7700 on its approach to Changi Airport, according to flight tracker Flightradar24, Mothership reported on Friday. The flight left Sydney at 8.33pm local time on 9 Dec and landed safely at 1.06am on 10 Dec. Scoot told Mothership the flight 'was assessed to be safe to continue to Singapore', in line with operating procedures.",
-          "source": "Mothership",
-          "published_at": "2026-12-11T10:59+08:00",
-          "url": "https://mothership.sg/2026/12/scoot-sydney-squawk-emergency-code/"
         },
         {
           "id": "m11_gpt",
@@ -489,15 +462,6 @@
           "source": "The Straits Times",
           "published_at": "2026-12-11T16:41+08:00",
           "url": "https://www.straitstimes.com/singapore/public-advised-to-avoid-areas-in-western-central-singapore-over-risk-of-flash-floods"
-        },
-        {
-          "id": "m11_eves",
-          "headline": "Trains and buses to run later on Christmas Eve and New Year's Eve",
-          "category": "Transport",
-          "summary": "SBS Transit and SMRT said on Friday that several train and bus services will run later on 24 and 31 December, according to The Straits Times. The North East Line, Downtown Line and Sengkang-Punggol LRT will be extended by about 1 hour 15 minutes on Christmas Eve and about 2 hours 15 minutes on New Year's Eve; the last North East Line train from HarbourFront will leave at 1.17am on 25 December and 2.16am on 1 January.",
-          "source": "The Straits Times",
-          "published_at": "2026-12-11T15:00+08:00",
-          "url": "https://www.straitstimes.com/singapore/bus-train-services-extended-on-eves-of-christmas-and-new-year"
         },
         {
           "id": "m11_src",
@@ -561,16 +525,43 @@
           "source": "CNA",
           "published_at": "2026-12-12T06:00+08:00",
           "url": "https://www.channelnewsasia.com/cna-insider/insider/fresh-vending-machine-juice-singapore-lab-tests-fruit-hygiene-6711016"
+        },
+        {
+          "id": "p12_ms_bcrs",
+          "headline": "Man who could not find a drink-return machine at Changi takes his water bottle on holiday to Kuala Lumpur",
+          "category": "Trending",
+          "summary": "A man who bought bottled water in Changi Airport's Terminal 2 transit area could not find a Return Right machine past immigration, so his family took the bottle with them to Kuala Lumpur and back to return it, his daughter documented on TikTok, Mothership reported. Drinks sold there carry the 10-cent Beverage Container Return Scheme deposit. A check by Mothership found the Return Right website lists machines in the Terminal 1, 2 and 3 transit areas, but showed the Terminal 2 machine as offline.",
+          "source": "Mothership",
+          "published_at": "2026-12-12T10:16+08:00",
+          "url": "https://mothership.sg/2026/12/bcrs-bottle-on-holiday/"
+        },
+        {
+          "id": "p12_ms_kopi",
+          "headline": "Amoy Street hawkers criticised over a S$5,300 rent bid say their stall has broken even within a year",
+          "category": "Trending",
+          "summary": "The couple behind Pan's Kopi, a coffee-and-toast stall at Amoy Street Food Centre, faced online warnings last year that they would not survive after bidding nearly S$5,300 a month for the stall, Mothership reported, citing their interview with CNA. Less than a year on, Jasmine Lee told CNA the stall has broken even and become 'marginally profitable', although cleaning and dish-collection charges take their monthly costs above S$6,000.",
+          "source": "Mothership (citing CNA)",
+          "published_at": "2026-12-12T12:22+08:00",
+          "url": "https://mothership.sg/2026/12/pans-kopi-amoy-street-hawker-rent/"
+        },
+        {
+          "id": "p12_ms_hip",
+          "headline": "Stranger walks into a Tampines flat during HIP renovation works, saying he was 'just here to take a look'",
+          "category": "Trending",
+          "summary": "A resident of Block 476 Tampines Street 11 told Shin Min Daily News that CCTV caught a stranger walking into his flat on 30 Nov while it was open for Home Improvement Programme works; when confronted, the man said he was 'just here to take a look' and left, Mothership reported. The homeowner said he worried about theft of valuables and renovation materials, and that workers could be wrongly blamed if anything went missing.",
+          "source": "Mothership (citing Shin Min Daily News)",
+          "published_at": "2026-12-12T11:31+08:00",
+          "url": "https://mothership.sg/2026/12/stranger-enters-tampines-flat-here-to-look/"
         }
       ]
     },
     "wars": {
       "label": "Wars & Conflicts",
-      "ai_summary": "Ukraine's war now has a proposed calendar for pausing: Trump says Putin agreed to ceasefires on 31 Dec-2 Jan and 6-8 Jan, which the Kremlin says Putin suggested and Kyiv supports without confirming. The fighting has not slowed in the meantime, with Russian strikes on two Zaporizhzhia buses killing at least 25 people and Ukraine saying it set a Russian gas-condensate plant at Ust-Luga on fire. The Iran theatre is escalating through its Yemeni ally rather than directly, as the Houthis threaten Jeddah port and Riyadh's financial district and Saudi Arabia intercepts their drones. Gadi Eisenkot's first day as Israel's leader brought a pledge to strengthen the military but no let-up in Gaza, where health officials said Israeli strikes killed at least 10 people. Watch whether both sides actually hold fire on 31 December, and whether the Houthi-Saudi exchange widens.",
+      "ai_summary": "Ukraine remains the busiest theatre: Trump says Putin has agreed to ceasefires on 31 Dec-2 Jan and 6-8 Jan, which Kyiv supports without confirming, but the fighting has not paused, with Russian strikes on two Zaporizhzhia buses killing at least 25 people. Kyiv is also pointing at Moscow over the car bomb that killed a general in the capital, with Zelensky saying the suspected organiser is a military pensioner with Russian links who escaped via Poland and Belarus. The Iran theatre is escalating through its Yemeni ally rather than directly, as the Houthis threaten Jeddah port and Riyadh's financial district. In Gaza, Gadi Eisenkot's new government has brought no let-up, with health officials reporting at least 10 people killed in Israeli strikes. Watch whether both sides actually hold fire on 31 December, and whether the Houthi-Saudi exchange widens.",
       "theatres": [
         {
           "name": "Russia-Ukraine War",
-          "status": "Russian strikes on two buses in Zaporizhzhia killed at least 25 people on 11 Dec, Ukrainian officials say, and a car bomb in Kyiv killed four including senior officers. The same day Trump said Putin had agreed to holiday ceasefires (31 Dec-2 Jan and 6-8 Jan) and a 3,404-prisoner swap; Kyiv supports the proposal but has not confirmed a deal, and US envoy Kushner says considerable work remains. Ukraine says it struck the Ust-Luga gas-condensate complex.",
+          "status": "Russian strikes on two buses in Zaporizhzhia killed at least 25 people on 11 Dec, Ukrainian officials say, and a car bomb in Kyiv killed four including senior officers. The same day Trump said Putin had agreed to holiday ceasefires (31 Dec-2 Jan and 6-8 Jan) and a 3,404-prisoner swap; Kyiv supports the proposal but has not confirmed a deal, and US envoy Kushner says considerable work remains. Ukraine says it struck the Ust-Luga gas-condensate complex. On 12 Dec Zelensky said the suspected organiser of the Kyiv car bombing had been identified as a military pensioner with links to Russia who left via Poland and Belarus.",
           "timeline": [
             {
               "date": "2022-02-24",
@@ -10051,6 +10042,18 @@
               "event": "Trump said Putin agreed to holiday ceasefires on 31 Dec-2 Jan and 6-8 Jan and a swap of 1,702 prisoners each way; the Kremlin said Putin suggested it. Zelensky backed the US proposal but did not confirm the truce was agreed. US envoy Jared Kushner said 'considerable' work remained after two days of talks on post-war security, with no final commitments. EU countries agreed a 22nd sanctions package against Russia.",
               "source": "BBC / Ukrinform / The Straits Times (wire)",
               "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go"
+            },
+            {
+              "date": "2026-12-12",
+              "event": "Zelensky said the suspected organiser of the 11 Dec Kyiv car bombing, which killed Brigadier General Serhii Sirchenko and three others, had been identified as a military pensioner with 'numerous links to Russia' who crossed into Poland at the time of the attack and, according to what he called operational intelligence, was taken out of Poland via Belarus. Zelensky also invited Trump to visit Ukraine and said Russia had fired 28 ballistic and more than 30 cruise missiles in one day. Russia had not responded to the allegation in the reports read.",
+              "source": "Ukrinform",
+              "url": "https://www.ukrinform.net/rubric-society/4194453-kyiv-terrorist-attack-president-briefed-on-preliminary-investigation-findings-and-suspects-identity.html"
+            },
+            {
+              "date": "2026-12-12",
+              "event": "Ukraine's Joint Forces spokesman Viktor Tregubov said Russian reports of advances in the Kharkiv region, including near Kupiansk and south of Vovchansk, were false and that attempts to infiltrate Kupiansk had failed; neither side's battlefield claims could be independently verified.",
+              "source": "Ukrinform",
+              "url": "https://www.ukrinform.net/rubric-ato/4194168-russian-forces-claim-advances-in-kharkiv-region-in-areas-where-they-have-never-been-military.html"
             }
           ]
         },
@@ -18284,7 +18287,7 @@
     },
     "outbreaks": {
       "label": "Outbreaks",
-      "ai_summary": "DR Congo's Ebola outbreak remains the most serious, with government data showing more than 13,000 confirmed cases, ahead of the WHO's last formal count, as fighting holds back the response. India's first known Nipah outbreak in Telangana is the fastest-moving new threat, though containment so far rests on quarantining hundreds of contacts. The overnight news is about winter flu: Iran is shutting schools and offices again on Saturday partly to slow its outbreak, and ECDC says flu is still rising in most EU countries with COVID-19 elevated. Long-running measles and cholera outbreaks in the US and Somalia are the background, and no new WHO outbreak notice has appeared since 4 Dec. The direct risk for readers in Singapore is low, but anyone travelling to Europe or the Middle East over the holidays should expect a busy flu season there and consider a flu jab.",
+      "ai_summary": "DR Congo's Ebola outbreak remains the most serious, with government data showing more than 13,000 confirmed cases, ahead of the WHO's last formal count, as fighting holds back the response. India's first known Nipah outbreak in Telangana is the fastest-moving new threat, though containment so far rests on quarantining hundreds of contacts. Closer to home, Singapore has recorded its highest yearly mpox count, but CDA says cases are sporadic with no sign of wide community spread. Winter flu is the seasonal backdrop, with Iran shutting schools and offices again and ECDC reporting flu still rising across most of the EU. The direct risk for readers in Singapore is low, but anyone travelling to Europe or the Middle East over the holidays should expect a busy flu season and consider a flu jab.",
       "outbreaks": [
         {
           "name": "India (Telangana) - Nipah virus",
@@ -18333,6 +18336,15 @@
         }
       ],
       "stories": [
+        {
+          "id": "p12_ob_mpox",
+          "headline": "Singapore: record 76 mpox cases this year, nearly half imported; CDA reports no widespread community spread",
+          "category": "Mpox",
+          "summary": "Singapore's Communicable Diseases Agency has counted 76 mpox cases in 2026, more than double the previous annual high of 32 in 2023, with 14 cases in the week to 5 Dec, CNA and The Straits Times reported. Nearly half were imported, CNA said. CDA links the rise to mpox's growing geographical spread worldwide and says local cases remain sporadic, with limited onward transmission.",
+          "source": "CNA / The Straits Times",
+          "published_at": "2026-12-12T13:49+08:00",
+          "url": "https://www.channelnewsasia.com/singapore/mpox-14-cases-new-high-2026-cda-6711746"
+        },
         {
           "id": "n12_ob_iranflu",
           "headline": "Iran shuts schools and public offices again on Saturday to curb a flu outbreak and save energy",
@@ -18661,7 +18673,7 @@
     },
     "cybersecurity": {
       "label": "CyberSecurity",
-      "ai_summary": "Patch Vite dev servers first: attackers are exploiting a critical flaw in the popular frontend build tool to plant the Havoc hacking framework, and CISA added it to its must-fix list on 11 Dec. Microsoft web servers are the other hot spot, with NemesIIS attacks now past 3,200 servers and scanning already under way against the newly patched IIS2Bleed bug. This week's exploited firewall and gateway bugs, from Fortinet and Palo Alto Networks among others, still belong near the top of the queue. Breaches kept coming, the biggest new one a payment-provider leak exposing about 500,000 Ryanair customers. Public services are under strain too, with Maryland declaring a state of emergency over what it calls AI-driven attacks that knocked its unemployment system offline. If you run internet-facing dev tools or IIS, assume you are being scanned and patch now. Ryanair customers should expect follow-up phishing.",
+      "ai_summary": "Patch Vite dev servers first: attackers are exploiting a critical flaw in the popular frontend build tool to plant the Havoc hacking framework, and CISA added it to its must-fix list on 11 Dec. Microsoft web servers are the other hot spot, with NemesIIS attacks now past 3,200 servers and scanning already under way against the newly patched IIS2Bleed bug. Breaches kept coming, the biggest new one a payment-provider leak exposing about half a million Ryanair customers. Washington has also given federal agencies 90 days to assess the risks to their internet-facing systems and told them to use AI to hunt for flaws. If you run internet-facing dev tools, IIS or this week's exploited Fortinet and Palo Alto Networks gear, assume you are being scanned and patch now.",
       "stories": [
         {
           "id": "n12_cs_maryland",
@@ -18674,6 +18686,18 @@
           "cve": null,
           "cvss": null,
           "severity": "HIGH"
+        },
+        {
+          "id": "p12_cs_memo",
+          "headline": "Trump gives US civilian agencies 90 days to assess risks to their internet-facing systems and a year to plan replacing obsolete ones",
+          "category": "Policy",
+          "summary": "President Donald Trump gave civilian federal agencies 90 days to assess the cybersecurity risks to their internet-accessible systems and a year to draw up plans to retire or replace obsolete systems, in a memorandum the White House published on 11 Dec (US time), The Straits Times reported, citing AFP. It asks agencies to use AI to find vulnerabilities 'as authorised, appropriate, and effective' and builds on a June executive order on AI in cybersecurity. The memo does not mention the attacks on state unemployment-benefit systems; the Labor Department said 'no federal cyber infrastructure has been compromised'.",
+          "source": "The Straits Times (AFP)",
+          "published_at": "2026-12-12T10:10+08:00",
+          "url": "https://www.straitstimes.com/world/united-states/trump-orders-us-federal-agencies-to-hunt-down-cyber-vulnerabilities-amid-ai-fuelled-risks",
+          "cve": null,
+          "cvss": null,
+          "severity": "INFORMATIONAL"
         },
         {
           "id": "n12_cs_vite",
@@ -19190,18 +19214,6 @@
           "cve": null,
           "cvss": 10.0,
           "severity": "CRITICAL"
-        },
-        {
-          "id": "f09_cs_iis2",
-          "headline": "'IIS2Bleed': researchers show a 7.5-rated Windows HTTP.sys memory leak can lead to unauthenticated code execution on IIS",
-          "category": "Vulnerability",
-          "summary": "CVE-2026-145705, fixed in Microsoft's December updates, is an out-of-bounds read in HTTP.sys, the Windows driver that answers web requests for IIS; it can leak server memory to anyone who can reach the server when a client requests several ranges of a file over HTTP/2 or HTTP/3. Microsoft rates it 7.5 as an information leak and recorded no known attacks at release. Researchers at HWG Sababa and Equixly showed in a lab that the leaked memory can include an ASP.NET application's machineKey, which let them run commands without logging in, and they rate the full chain 9.8. A single request can also crash the server, they said. Update 10 Dec: BleepingComputer reported that the flaw was found by Pietro Foroni of HWG Sababa and reported to Microsoft on 21 November, that no exploitation in the wild has been reported, and that administrators who cannot patch can disable HTTP/2 and HTTP/3 in http.sys.",
-          "source": "The Hacker News / BleepingComputer",
-          "published_at": "2026-12-09T15:04+08:00",
-          "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
-          "cve": "CVE-2026-145705",
-          "cvss": 7.5,
-          "severity": "HIGH"
         },
         {
           "id": "f09_cs_nab",
