@@ -1,43 +1,61 @@
 {
   "meta": {
     "date": "2026-12-26",
-    "generated_at": "2026-12-26T15:04:30+08:00",
+    "generated_at": "2026-12-26T21:03:38+08:00",
     "edition": "Daily News Briefing",
     "sources": [
       "CNA (Singapore, World, Asia and Business RSS via curl; article pages read; wire-sourced items are labelled as wire)",
       "The Straits Times (Singapore, World, Asia and Business RSS via curl; article pages read; many World items are wire copy and are labelled as such; its AI-generated summary boxes were not used as a source)",
-      "BBC World, Middle East, Europe, Asia and US & Canada RSS (curl; read at 15:00 on 26 Dec; anchors the Kyiv, Brazil retirement home fire, Japan defence minister and US-China chip bill cards; BBC GMT times are converted once)",
-      "Al Jazeera RSS (read at 15:00 on 26 Dec; anchors the Ecuador, Israeli opposition briefings and Clarence Munyai cards and corroborates the Cuba and New Zealand cards; video, analysis and opinion items were not carded)",
-      "Ukrinform RSS (read at 15:00 on 26 Dec; Ukraine's state news agency, used with attribution for the truce violation count and the Vinnytsia attack); The Kyiv Independent (article page read for the Kyiv attack). The Ukrainska Pravda feed returned HTTP 403",
-      "Mothership (/feed/ still returns no news items; homepage and /category/news/ links read at 15:00 on 26 Dec and new article pages read: Mount Alvernia, the Malaysian immigration outage, Loh Kean Yew and Jacky Liang)",
+      "BBC World, Middle East, Europe, Asia and US & Canada RSS (curl; read at 21:00 on 26 Dec; anchors the Kyiv, Chad, Brazil retirement home fire, Al Jazeera in Pakistan and Japan defence minister cards; BBC GMT times are converted once)",
+      "Al Jazeera RSS (read at 21:00 on 26 Dec; anchors the Ebola toll, Baghdad and Sudan-Ethiopia cards and corroborates the Bangladesh card; video, analysis and opinion items were not carded)",
+      "Ukrinform RSS (read at 21:00 on 26 Dec; Ukraine's state news agency, used with attribution for the Zaporizhzhia, Sloviansk, railway, power and Air Force figures). The Kyiv Independent feed could not be read this edition",
+      "Mothership (/feed/ still returns no news items; homepage and /category/news/ links read at 21:00 on 26 Dec and six new article pages read, three of them used)",
       "NEA 24-hour forecast (data.gov.sg API, fetched fresh)",
-      "LTA COE results (data.gov.sg API re-checked at 15:00 on 26 Dec: the December 2026 second bidding of 23 Dec is still the latest; next results are due 13 Jan 2027 after LTA moved the first-quarter exercises back a week)",
-      "WHO Disease Outbreak News API (re-checked at 15:00 on 26 Dec; DON638 on MERS in China is still the newest)",
-      "ECDC (news feed re-checked at 15:00 on 26 Dec; its Ebola event page of 23 Dec, with data to 21 Dec, is newer than WHO's latest notice and now supplies the DR Congo tile. The 09:00 edition on 26 Dec used WHO's 15 Dec figures and wrongly said ECDC had no newer count)",
+      "LTA COE results (data.gov.sg API re-checked at 21:00 on 26 Dec: the December 2026 second bidding of 23 Dec is still the latest; next results are due 13 Jan 2027 after LTA moved the first-quarter exercises back a week)",
+      "WHO Disease Outbreak News API (re-checked at 21:00 on 26 Dec; DON638 on MERS in China is still the newest)",
+      "ECDC (news feed re-checked at 21:00 on 26 Dec; its Ebola event page of 23 Dec has data to 21 Dec). The DR Congo tile now uses the health ministry's figures released on 26 Dec, as reported by Al Jazeera and a wire agency, because they are newer than both ECDC and WHO",
       "US CDC measles page (last read at 09:00 on 25 Dec: 9,210 confirmed cases as of 17 Dec and 22 deaths; national counts resume on 29 Dec, so it was not re-read this edition)",
-      "BleepingComputer (RSS feed and /news/security/ listing both returned HTTP 403 to WebFetch at 15:00 on 26 Dec, so no BleepingComputer items could be read this edition)",
-      "The Hacker News (feedburner RSS read at 15:00 on 26 Dec; one new item carded, on Supré and Electrolux, checked against two ABC News Australia reports). The Docker Hub date for Adminer was re-checked at 15:00",
-      "CISA KEV catalogue (re-fetched at 15:00 on 26 Dec: still the 23 Dec release). NVD was last queried at 09:00; the 9.8 for Adminer is the maintainer's own rating",
-      "Replaced this edition on newer reports: the Kyiv, Cuba, UMNO, Japan defence minister and Israeli prime minister cards in Top Stories",
-      "The Kyiv, Finland, Yemen, Kuwait, Iranian threat, Australian navy and Israeli items also appear in the wars timelines; the truce violation count and the Vinnytsia attack appear only in the timelines. Mount Alvernia is carded in both Singapore and Cybersecurity",
-      "Contested or single-source claims are attributed: truce violation counts by Ukraine and Russia; Chad's army on its own and Boko Haram's losses; the Ras Isa toll (Houthi television, denied in part by the Saudi-led coalition); Kataib Hezbollah's claim to have hit a US base in Kuwait; the Yomiuri report on Sakana AI; and the Brazil fire toll (local government, via BBC). New Zealand home losses differ by report (16 in Al Jazeera, 19 in the later AFP report). CNA dates the RSAF evacuation to 26 Dec, while The Straits Times and the RSAF photo caption give 25 Dec",
-      "Not carded: commentary, analysis, explainer and video pieces; INTERPOL's Operation HAECHI VII, announced on 21 Dec; North Korean state media on a ski resort; a Mothership report on the death of a Huawei employee, which rests on unproven bullying allegations against private individuals; and one on online comments about a Malaysian politician's slippers",
-      "Dropped at the 24-hour, 3-day and 14-day cutoffs this edition: 13 Top Stories, 5 Singapore, 1 Outbreaks, 3 Cybersecurity."
+      "BleepingComputer (RSS feed and /news/security/ listing both returned HTTP 403 to WebFetch at 21:00 on 26 Dec, so no BleepingComputer items could be read this edition)",
+      "The Hacker News (feedburner RSS read at 21:00 on 26 Dec; its one new item, on Nexi, was merged into the existing card). The Docker Hub date for Adminer was re-checked at 21:00",
+      "CISA KEV catalogue (re-fetched at 21:00 on 26 Dec: still the 23 Dec release). NVD was last queried at 09:00; the 9.8 for Adminer is the maintainer's own rating",
+      "Replaced this edition on newer reports: the Kyiv, Chad, Sudan, Sheikh Hasina, Al Jazeera in Pakistan, Indian coal mine, Brazil fire and Israeli opposition cards in Top Stories",
+      "The Kyiv, Finland, Yemen, Kuwait, Baghdad, Beirut, Tel Aviv, Iranian threat and Australian navy items also appear in the wars timelines; the Sloviansk, railway, power and truce violation items appear only there. Ebola is in both Top Stories and Outbreaks, and Mount Alvernia in both Singapore and Cybersecurity",
+      "Contested or single-source claims are attributed: casualty and drone figures from Ukrainian and Russian officials; Chad's army on its own and Boko Haram's losses; Sudan's accusation against Ethiopia, which Ethiopia denies; the Ras Isa toll (Houthi television, denied in part by the Saudi-led coalition); Kataib Hezbollah's claim to have hit a US base in Kuwait; the Yomiuri report on Sakana AI; and the Indian mine toll (police, via The Hindu). Reports differ on how long the bus driver had worked in Singapore (15 years in CNA, 16 in The Straits Times)",
+      "Not carded: commentary, analysis, explainer and video pieces; a Mothership report of a S$1.83 million Gengar trading card sale, because the price could not be corroborated; Mothership reports on a Thai senator's remarks of 22 Dec and a Thai doctor's medical bills; and Ukrinform's battlefield casualty claims",
+      "Dropped at the 24-hour, 3-day and 14-day cutoffs this edition: 9 Top Stories, 7 Singapore, 8 Cybersecurity."
     ]
   },
   "sections": {
     "top_stories": {
       "label": "Top Stories",
-      "ai_summary": "Russian missiles injured at least 11 people in Kyiv and cut water to much of the city, officials there say, little more than an hour after a Christmas truce ran out. Two more pauses are planned, but Moscow has refused to make them continuous. In the Caribbean, a US warship has been seen off Cuba as President Trump weighs military action against the island. Extreme weather has struck several continents over the holiday, and the deadliest case is flooding in Kinshasa, where at least 115 people are confirmed dead. Chad's army says it lost 56 soldiers in a single Boko Haram attack. Over the next few days, watch whether Washington acts on Cuba, and whether Bangladesh's ousted leader Sheikh Hasina goes home on Monday despite a death sentence there.",
+      "ai_summary": "Russia resumed strikes across Ukraine soon after a Christmas truce ran out, killing at least one person in Kyiv and another in Zaporizhzhia, local officials say. The confirmed death toll from Ebola in DR Congo passed 7,000 the same day. Tension is also rising around several governments in the Middle East and Africa. Iraq has sent security forces across Baghdad after a militia warned people away from the US embassy, and Sudan accuses Ethiopia of a 'declaration of war', which Ethiopia rejects. Severe weather runs through much of the rest, from deadly floods in Kinshasa to heavy snow that has grounded flights in Japan. Watch Bangladesh on Monday, when ousted leader Sheikh Hasina says she will return despite a death sentence. If you are flying to Hokkaido this weekend, check with your airline first.",
       "stories": [
         {
-          "id": "i15_kyiv",
-          "headline": "Russian missiles injure at least 11 in Kyiv and cut water to much of the city after the truce ends",
+          "id": "j21_kyiv",
+          "headline": "Russian strikes kill at least one person in Kyiv and one in Zaporizhzhia after the Christmas truce ends",
           "category": "Russia-Ukraine War",
-          "summary": "Missiles hit the capital in at least two waves from just after midnight local time, little more than an hour after the 48-hour Christmas ceasefire expired. Mayor Vitali Klitschko said a strike on an infrastructure facility cut water to everyone on the east bank of the Dnipro and to parts of the west bank. City officials said a five-storey residential building was damaged. Each side accuses the other of breaking the truce, and Moscow refused to extend it. Two more 48-hour pauses are planned, for New Year and Orthodox Christmas.",
-          "source": "BBC / Ukrinform / The Kyiv Independent",
-          "published_at": "2026-12-26T12:59+08:00",
+          "summary": "A missile attack on Kyiv began soon after the 48-hour truce ran out. Mayor Vitali Klitschko said one person died, 14 were injured and the east bank of the city lost its water supply. A later strike on an apartment building in Zaporizhzhia killed one person and injured six, the regional head said. Ukraine's railway operator said three of its substations and some bridges were hit. Russia's defence ministry said it had intercepted 87 Ukrainian drones. Two more truces are planned, for New Year and Orthodox Christmas.",
+          "source": "BBC / Ukrinform",
+          "published_at": "2026-12-26T17:35+08:00",
           "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"
+        },
+        {
+          "id": "j21_ebola",
+          "headline": "Ebola death toll in DR Congo passes 7,000 as the disease outpaces containment efforts",
+          "category": "Health",
+          "summary": "Government figures released on 26 Dec show 7,021 deaths among 13,946 confirmed cases since the outbreak was declared on 15 May. It is the second-largest Ebola outbreak on record, after West Africa's in 2014-2016. North Kivu now has most of the new infections, and more than 60% of patients have died in some areas there. The Bundibugyo strain has no approved vaccine or specific treatment, and fighting in the east is holding back the response.",
+          "source": "Al Jazeera / The Straits Times (wire)",
+          "published_at": "2026-12-26T19:35+08:00",
+          "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo"
+        },
+        {
+          "id": "j21_baghdad",
+          "headline": "Iraq deploys security forces across Baghdad after militia tells residents to keep away from US embassy",
+          "category": "Middle East",
+          "summary": "Kataib Hezbollah, an Iran-backed armed group, said people must stay at least 250m from the embassy from 6pm local time on Saturday (11pm in Singapore). It also threatened business partners of Prime Minister Ali al-Zaidi, who is trying to bring armed factions under state control. The interior ministry told its forces to 'firmly confront' any attempt to disrupt security. A day earlier the group said it had targeted a US base in Kuwait.",
+          "source": "Al Jazeera / The Straits Times (wire)",
+          "published_at": "2026-12-26T20:38+08:00",
+          "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy"
         },
         {
           "id": "i15_cuba",
@@ -49,13 +67,49 @@
           "url": "https://www.channelnewsasia.com/world/us-warship-spotted-cuba-tension-6737286"
         },
         {
-          "id": "i15_chad",
-          "headline": "Chad's army says a Boko Haram attack killed 56 soldiers",
+          "id": "j21_sudan",
+          "headline": "Sudan calls attacks from Ethiopia a 'declaration of war'; Ethiopia denies any role",
           "category": "Africa",
-          "summary": "The army said another 145 soldiers were wounded in Thursday's attack in the Lake Chad region, near the border with Niger. The fighting lasted five hours and injured the area's commander, General Baradine Souleymane Ahmat, it said. The army also said 200 insurgents were killed. These figures come from the army alone and have not been independently confirmed.",
+          "summary": "Sudan's foreign minister, Mohieddin Salem, said Rapid Support Forces (RSF) fighters had attacked from Ethiopian territory and been 'completely repelled'. Ethiopia's foreign ministry said it 'categorically rejects' attempts to blame it for the RSF's actions, and called for an immediate ceasefire. Al Jazeera reports that Sudan has closed the Gallabat border crossing, a main trade route between the two countries, indefinitely.",
+          "source": "Al Jazeera / The Straits Times (wire)",
+          "published_at": "2026-12-26T15:55+08:00",
+          "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of"
+        },
+        {
+          "id": "j21_hasina",
+          "headline": "Thousands rally in Bangladesh as Sheikh Hasina vows to return on Monday despite a death sentence",
+          "category": "South Asia",
+          "summary": "Police said about 15,000 supporters of the ousted prime minister gathered in Faridpur, where some threw Molotov cocktails and set fires. Hasina, 79, said a death warrant 'does not frighten me' and plans to cross from India at Benapole on 28 Dec. A Bangladeshi official in New Delhi dismissed the plan and predicted that the day would pass without her crossing. Her banned party has called a 48-hour shutdown for this weekend, and security at the border has been stepped up.",
+          "source": "The Straits Times (wire) / CNA (AFP) / Al Jazeera",
+          "published_at": "2026-12-26T20:01+08:00",
+          "url": "https://www.straitstimes.com/asia/ousted-bangladeshi-pm-hasina-reaffirms-return-plan-government-dismisses-it"
+        },
+        {
+          "id": "j21_beirut",
+          "headline": "Hezbollah supporters block roads to Beirut's airport as anti-government protests resume",
+          "category": "Middle East",
+          "summary": "Tyres were burned and earth and rubble were piled on the airport road from about noon on Saturday, as protests restarted after a two-day Christmas pause. They oppose the government's efforts to disarm Hezbollah. The protests began more than three weeks ago, when a case over 500kg of seized Hezbollah explosives was sent to a special security court. President Joseph Aoun said he was open to dialogue but that the government's decisions were 'irreversible'.",
           "source": "The Straits Times (wire)",
-          "published_at": "2026-12-26T14:26+08:00",
-          "url": "https://www.straitstimes.com/world/boko-haram-attack-kills-56-chadian-soldiers-army-statement-says"
+          "published_at": "2026-12-26T20:30+08:00",
+          "url": "https://www.straitstimes.com/world/middle-east/hezbollah-supporters-block-beirut-airport-as-anti-govt-protests-resume"
+        },
+        {
+          "id": "j21_neta",
+          "headline": "Netanyahu calls a new Tel Aviv protest a week after a rally turned violent",
+          "category": "Middle East",
+          "summary": "The former Israeli prime minister asked supporters to gather at 8.30pm on Saturday (2.30am on Sunday in Singapore) and to remain peaceful. He calls his successor Gadi Eisenkot's government illegitimate because it relies on parties representing Israel's Arab minority. Eisenkot said calls to end violence have 'no value' if followed by 'hateful, false and vile statements'. At the 19 Dec protest, 45 people were arrested and 43 officers were injured, police said.",
+          "source": "The Straits Times",
+          "published_at": "2026-12-26T19:28+08:00",
+          "url": "https://www.straitstimes.com/world/middle-east/netanyahu-calls-fresh-tel-aviv-protest-a-week-after-violent-clashes"
+        },
+        {
+          "id": "j21_chad",
+          "headline": "Chad mourns 56 soldiers killed in a Boko Haram attack near the Niger border",
+          "category": "Africa",
+          "summary": "The army said 145 other soldiers were wounded in Thursday's five-hour battle in the Lake Chad region. It also said more than 200 Boko Haram members were killed, including four senior leaders. These figures come from the army alone. The head of the African Union Commission condemned the attack and called for a stronger regional response.",
+          "source": "BBC / The Straits Times (wire) / Al Jazeera",
+          "published_at": "2026-12-26T16:34+08:00",
+          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo"
         },
         {
           "id": "i26_fin",
@@ -83,6 +137,51 @@
           "source": "Al Jazeera / The Straits Times (wire)",
           "published_at": "2026-12-26T11:31+08:00",
           "url": "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides"
+        },
+        {
+          "id": "j21_brfire",
+          "headline": "Retirement home fire in southern Brazil kills at least 14 people and injures eight",
+          "category": "Americas",
+          "summary": "The blaze broke out on Friday evening at the Lirio do Campo home in Porto Belo, Santa Catarina state, and is now under control. Crews were still searching for people who might be missing. All the victims were elderly, Brazilian broadcaster Globo reported. The cause is not yet known. The town has declared seven days of mourning.",
+          "source": "BBC / The Straits Times (wire)",
+          "published_at": "2026-12-26T20:10+08:00",
+          "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo"
+        },
+        {
+          "id": "j21_kash",
+          "headline": "Avalanche and rockfall kill seven people in Indian-administered Kashmir",
+          "category": "Climate & weather",
+          "summary": "Three people, including a four-year-old child, died in an avalanche in the Tulail area, and a girl is still missing. Four others were killed when a boulder hit their car near Banihal. Heavy snow and rain have halted trains and grounded flights at Srinagar, the region's main airport.",
+          "source": "CNA (AFP) / The Straits Times (AFP)",
+          "published_at": "2026-12-26T16:35+08:00",
+          "url": "https://www.channelnewsasia.com/asia/kashmir-snowfall-avalanche-kill-seven-6737471"
+        },
+        {
+          "id": "i26_nigeria",
+          "headline": "Crowd crush at a Christmas food handout in Nigeria kills at least 19 people",
+          "category": "Africa",
+          "summary": "Police in Calabar, in the south, said 15 of the dead were women and that 12 other people were injured. The crowd had gathered for an event organised by a senator after word spread that rice would be given out, but police said no rice was being distributed. Amnesty International put the toll at 20 and called for an immediate investigation.",
+          "source": "Al Jazeera (AP) / The Straits Times (AFP)",
+          "published_at": "2026-12-26T01:57+08:00",
+          "url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19"
+        },
+        {
+          "id": "i26_peru",
+          "headline": "Peru mudslide: death toll rises to 73, with dozens still missing",
+          "category": "Americas",
+          "summary": "The mayor of San Gaban, in the Puno region, gave the new figure on Friday; civil defence authorities had reported 61 deaths a day earlier. About 60 people are missing, according to official reports, and renewed rain has made the area impassable. The mudslide on 21 Dec hit 2km of highway and swept away two long-distance buses. The heavy rain has been linked to El Nino.",
+          "source": "The Straits Times (AFP)",
+          "published_at": "2026-12-26T04:17+08:00",
+          "url": "https://www.straitstimes.com/world/death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains-dozens-missing"
+        },
+        {
+          "id": "i15_nz",
+          "headline": "New Zealand wildfire destroys at least 19 homes near Christchurch",
+          "category": "Climate & weather",
+          "summary": "More than 600 people were evacuated on Christmas Day as strong winds and dry land drove the fire at West Melton, which has burned more than 2,900 hectares. States of emergency were declared in Christchurch and Selwyn. Fire officials said containment lines were 70% secure, but that a change in wind direction could put more homes at risk. No casualties were immediately reported and the cause is not known.",
+          "source": "The Straits Times (AFP) / Al Jazeera",
+          "published_at": "2026-12-26T13:05+08:00",
+          "url": "https://www.straitstimes.com/asia/australianz/new-zealand-wildfire-destroys-19-homes-hundreds-evacuated-on-christmas"
         },
         {
           "id": "i26_chip",
@@ -121,78 +220,6 @@
           "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake"
         },
         {
-          "id": "i26_hasina",
-          "headline": "Sheikh Hasina plans to return to Bangladesh on Monday despite a death sentence, her party says",
-          "category": "Asia",
-          "summary": "The Awami League said the ousted prime minister, 79, would cross from India at the Benapole land port on the morning of 28 Dec, and asked supporters to gather in Jashore district. A Bangladeshi official in New Delhi said 'all measures will be taken to carry out her sentence' if she enters illegally. India says her plan is separate from Dhaka's extradition request, which it is still examining. She was convicted over the 2024 crackdown on protesters, which the UN estimates killed as many as 1,400 people.",
-          "source": "CNA (wire) / The Straits Times (wire)",
-          "published_at": "2026-12-26T05:04+08:00",
-          "url": "https://www.channelnewsasia.com/asia/ousted-pm-sheikh-hasina-bangladesh-return-6737071"
-        },
-        {
-          "id": "h25_sudan",
-          "headline": "Sudan's army says it is fighting RSF paramilitaries who crossed the border from Ethiopia",
-          "category": "Africa",
-          "summary": "The army said Rapid Support Forces fighters attacked its positions in Gedaref state from dawn on Friday. Military sources told Al Jazeera the assault near the border town of Gallabat was repelled, while its correspondent said fighting was continuing along the border. Sudan holds Ethiopia responsible and has called for emergency African Union and Arab League meetings. A day earlier Ethiopian Prime Minister Abiy Ahmed said no attacks on Sudan would be launched from Ethiopian soil. The RSF and the Ethiopian government had not immediately commented.",
-          "source": "Al Jazeera / The Straits Times (wire)",
-          "published_at": "2026-12-25T18:04+08:00",
-          "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia"
-        },
-        {
-          "id": "i26_nigeria",
-          "headline": "Crowd crush at a Christmas food handout in Nigeria kills at least 19 people",
-          "category": "Africa",
-          "summary": "Police in Calabar, in the south, said 15 of the dead were women and that 12 other people were injured. The crowd had gathered for an event organised by a senator after word spread that rice would be given out, but police said no rice was being distributed. Amnesty International put the toll at 20 and called for an immediate investigation.",
-          "source": "Al Jazeera (AP) / The Straits Times (AFP)",
-          "published_at": "2026-12-26T01:57+08:00",
-          "url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19"
-        },
-        {
-          "id": "i26_peru",
-          "headline": "Peru mudslide: death toll rises to 73, with dozens still missing",
-          "category": "Americas",
-          "summary": "The mayor of San Gaban, in the Puno region, gave the new figure on Friday; civil defence authorities had reported 61 deaths a day earlier. About 60 people are missing, according to official reports, and renewed rain has made the area impassable. The mudslide on 21 Dec hit 2km of highway and swept away two long-distance buses. The heavy rain has been linked to El Nino.",
-          "source": "The Straits Times (AFP)",
-          "published_at": "2026-12-26T04:17+08:00",
-          "url": "https://www.straitstimes.com/world/death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains-dozens-missing"
-        },
-        {
-          "id": "i15_nz",
-          "headline": "New Zealand wildfire destroys at least 19 homes near Christchurch",
-          "category": "Climate & weather",
-          "summary": "More than 600 people were evacuated on Christmas Day as strong winds and dry land drove the fire at West Melton, which has burned more than 2,900 hectares. States of emergency were declared in Christchurch and Selwyn. Fire officials said containment lines were 70% secure, but that a change in wind direction could put more homes at risk. No casualties were immediately reported and the cause is not known.",
-          "source": "The Straits Times (AFP) / Al Jazeera",
-          "published_at": "2026-12-26T13:05+08:00",
-          "url": "https://www.straitstimes.com/asia/australianz/new-zealand-wildfire-destroys-19-homes-hundreds-evacuated-on-christmas"
-        },
-        {
-          "id": "i15_brfire",
-          "headline": "Fire at a retirement home in southern Brazil kills at least 14 people",
-          "category": "Americas",
-          "summary": "The blaze began on Friday evening at the Lirio do Campo home in Porto Belo, Santa Catarina state. Others were rescued, and crews were still searching for people who might be missing. The cause was not immediately clear, and the state government promised a forensic investigation. The town has declared seven days of mourning.",
-          "source": "BBC",
-          "published_at": "2026-12-26T13:23+08:00",
-          "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo"
-        },
-        {
-          "id": "h25_cncuba",
-          "headline": "China tells the US to 'cease its threats of force' against Cuba",
-          "category": "US-Cuba",
-          "summary": "Foreign ministry spokesman Guo Jiakun also called for an end to US blockades and sanctions and said China would 'firmly support' Cuba in safeguarding its sovereignty. He was responding after President Donald Trump said he would decide in the next couple of weeks whether military action was necessary.",
-          "source": "The Straits Times (AFP)",
-          "published_at": "2026-12-25T16:24+08:00",
-          "url": "https://www.straitstimes.com/world/united-states/china-says-us-should-cease-threats-of-force-against-cuba"
-        },
-        {
-          "id": "h25_anwar",
-          "headline": "Anwar says he advised Malaysia's king to accept Ahmad Zahid's resignation as deputy prime minister",
-          "category": "Southeast Asia",
-          "summary": "Prime Minister Anwar Ibrahim said Zahid's letter stated that he had lost confidence in him. Sarawak's Fadillah Yusof is now the only deputy prime minister and the other post is vacant. Anwar urged all parties to respect the king's decree that ministers and deputy ministers stay on. His government still holds 126 seats, 14 more than it needs for a simple majority, after Barisan Nasional withdrew its 30.",
-          "source": "The Straits Times (Bernama)",
-          "published_at": "2026-12-25T19:15+08:00",
-          "url": "https://www.straitstimes.com/asia/se-asia/malaysian-pm-anwar-says-he-advised-king-to-accept-ahmad-zahids-resignation"
-        },
-        {
           "id": "i15_umno",
           "headline": "UMNO's grassroots are split over leaving Anwar's Cabinet, with a special congress set for 9 January",
           "category": "Southeast Asia",
@@ -200,6 +227,33 @@
           "source": "The Straits Times",
           "published_at": "2026-12-26T13:50+08:00",
           "url": "https://www.straitstimes.com/asia/se-asia/malaysias-umno-grassroots-divided-over-zahids-call-to-quit-anwar-cabinet"
+        },
+        {
+          "id": "j21_gps",
+          "headline": "Sarawak's ruling coalition says it will back Anwar's government until parliament is dissolved",
+          "category": "Southeast Asia",
+          "summary": "Premier Abang Johari Openg said Malaysia needed political and economic stability, and that Gabungan Parti Sarawak would follow the king's call for calm. He said he had not met UMNO president Ahmad Zahid Hamidi, who has resigned as deputy prime minister, but that his door was open.",
+          "source": "The Straits Times",
+          "published_at": "2026-12-26T15:40+08:00",
+          "url": "https://www.straitstimes.com/asia/se-asia/gps-reaffirms-support-for-government-of-malaysia-pm-anwar-until-parliament-dissolved"
+        },
+        {
+          "id": "j21_sabah",
+          "headline": "Malaysia steps up maritime security off Sabah after the Philippines renews its claim",
+          "category": "Southeast Asia",
+          "summary": "Malaysia's defence force chief said the military was watching for provocations and border incursions, and that Malaysia's sovereignty was 'non-negotiable'. Manila restated its claim over parts of the state on 23 Dec, after a court in Lahad Datu sentenced seven Filipinos for firearms and immigration offences. The Philippines says it has never dropped the claim, while Malaysia's foreign ministry calls it 'baseless'.",
+          "source": "CNA",
+          "published_at": "2026-12-26T15:27+08:00",
+          "url": "https://www.channelnewsasia.com/asia/malaysia-sabah-security-philippines-territorial-claim-6737421"
+        },
+        {
+          "id": "j21_s400",
+          "headline": "Indonesia denies it plans to buy Russian-made S-400 air defence systems from Turkey",
+          "category": "Southeast Asia",
+          "summary": "The defence ministry said there was no agreement and that no transfer was taking place. A wire agency had reported on Thursday, citing two sources, that Turkey was about to start shipping the systems to Indonesia. Giving them up could help Turkey buy US-made F-35 jets, which it has been barred from since 2019.",
+          "source": "CNA (wire) / The Straits Times (wire)",
+          "published_at": "2026-12-26T16:06+08:00",
+          "url": "https://www.channelnewsasia.com/asia/indonesia-denies-buying-s400-turkiye-6737431"
         },
         {
           "id": "i15_duterte",
@@ -211,6 +265,33 @@
           "url": "https://www.straitstimes.com/asia/se-asia/philippine-govt-accuses-ousted-v-p-sara-duterte-of-using-fake-news-to-revive-reputation"
         },
         {
+          "id": "j21_thai",
+          "headline": "Thailand reviews its planned 450 baht tourist fee for land and sea arrivals",
+          "category": "Travel",
+          "summary": "Businesses fear the fee, worth about S$17, would hurt border economies. The government is also looking at adding it to air fares to avoid queues at immigration. Under the current plan, air travellers would start paying 180 days after the rule is published in the Royal Gazette, and land and sea arrivals a year later. The fee would cover insurance and allow several entries within 30 days.",
+          "source": "The Straits Times",
+          "published_at": "2026-12-26T16:14+08:00",
+          "url": "https://www.straitstimes.com/asia/se-asia/thailand-reviews-17-tourist-fee-amid-concerns-over-border-tourism"
+        },
+        {
+          "id": "j21_jpsnow",
+          "headline": "Heavy snow grounds more than 100 flights in Japan and stops arrivals at Hokkaido's main airport",
+          "category": "Travel",
+          "summary": "New Chitose Airport said it would accept no arrivals until 9pm Singapore time on Saturday, because trains to and from Sapporo were cancelled and passengers risked being stranded. Japan Airlines cancelled more than 80 flights and All Nippon Airways about 30. Forecasters warned of more heavy snow through 27 Dec, so travellers should check with their airline.",
+          "source": "The Straits Times (AFP)",
+          "published_at": "2026-12-26T16:04+08:00",
+          "url": "https://www.straitstimes.com/asia/east-asia/heavy-snow-grounds-more-than-100-flights-in-japan"
+        },
+        {
+          "id": "j21_cold",
+          "headline": "Seoul has its coldest morning of the winter, and Hong Kong opens cold shelters",
+          "category": "Climate & weather",
+          "summary": "Seoul fell to minus 13 deg C, and wind made it feel like minus 20. Cold wave alerts covered 94% of South Korea's land warning zones. Hong Kong dropped to about 12 deg C and is forecast to reach 9 deg C on Sunday, with icy conditions possible on high ground.",
+          "source": "The Straits Times",
+          "published_at": "2026-12-26T15:51+08:00",
+          "url": "https://www.straitstimes.com/asia/east-asia/wind-chill-hits-minus-20-deg-c-in-seoul"
+        },
+        {
           "id": "i15_sub",
           "headline": "South Korea says work on a nuclear-powered submarine has begun as it seeks US fuel",
           "category": "Asia",
@@ -220,15 +301,6 @@
           "url": "https://www.straitstimes.com/asia/east-asia/south-korea-to-begin-work-on-nuclear-powered-submarine-seeks-us-fuel"
         },
         {
-          "id": "i15_eis",
-          "headline": "Israel's prime minister to restore regular briefings for opposition leader Netanyahu",
-          "category": "Middle East",
-          "summary": "Gadi Eisenkot said he had briefed Benjamin Netanyahu on his US visit and would bring back regular updates, which Israeli law requires at least monthly. Netanyahu calls the new government illegitimate because it relies on Arab lawmakers outside the coalition, and has called for another protest on Saturday. Police said 43 officers were injured at a Tel Aviv rally on 19 Dec. A special discussion on incitement and violence is due on Sunday.",
-          "source": "Al Jazeera",
-          "published_at": "2026-12-26T12:53+08:00",
-          "url": "https://www.aljazeera.com/news/2026/12/26/eisenkot-to-restore-regular-briefings-for-opposition-head-netanyahu"
-        },
-        {
           "id": "i15_myan",
           "headline": "Myanmar's Min Aung Hlaing to visit China from 27 to 29 December",
           "category": "Asia",
@@ -236,6 +308,24 @@
           "source": "The Straits Times (wire)",
           "published_at": "2026-12-26T10:09+08:00",
           "url": "https://www.straitstimes.com/asia/se-asia/myanmars-military-backed-leader-to-visit-china-ahead-of-peace-conference"
+        },
+        {
+          "id": "j21_mine",
+          "headline": "Death toll in India's illegal coal mine blast rises to eight, reports say",
+          "category": "South Asia",
+          "summary": "The Hindu newspaper, quoting police, said all eight were from the neighbouring state of Assam. The explosion on 24 Dec hit a banned 'rat-hole' mine in Meghalaya, where miners crawl through narrow tunnels. Officials said a full search was needed to establish whether anyone was still trapped. A blast at a state-owned mine in West Bengal killed 42 workers on 13 Dec.",
+          "source": "The Straits Times",
+          "published_at": "2026-12-26T15:20+08:00",
+          "url": "https://www.straitstimes.com/asia/south-asia/illegal-coal-mine-blast-kills-eight-in-india-reports"
+        },
+        {
+          "id": "j21_pakaj",
+          "headline": "Al Jazeera condemns Pakistan's ban on its operations over coverage of a mine attack",
+          "category": "Media",
+          "summary": "Pakistan's information ministry said the Qatari network had not met regulatory requirements. It also objected to coverage that described the attackers at a mining project in Balochistan as 'fighters' or 'separatists'. Al Jazeera called the ban a 'serious escalation that undermines press freedom' and asked for it to be reversed. Three foreigners and five Pakistanis died in the attack earlier this month.",
+          "source": "BBC / The Straits Times (wire)",
+          "published_at": "2026-12-26T15:05+08:00",
+          "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo"
         },
         {
           "id": "i26_iranaus",
@@ -274,42 +364,6 @@
           "url": "https://www.straitstimes.com/world/europe/serbias-presidential-frontrunner-says-blast-cause-unknown-too-soon-to-blame-russia"
         },
         {
-          "id": "i26_pakaj",
-          "headline": "Pakistan closes Al Jazeera's Islamabad bureau over its coverage of a militant attack",
-          "category": "Asia",
-          "summary": "The information ministry said the Qatari broadcaster had repeatedly failed to meet the requirements for operating in Pakistan, and called its coverage of a deadly assault on a mining project 'condemnable'. Al Jazeera called the closure 'a serious escalation that undermines press freedom' and asked for it to be reversed. Pakistan tightened its rules for international media in August.",
-          "source": "The Straits Times (AFP) / Al Jazeera",
-          "published_at": "2026-12-26T01:37+08:00",
-          "url": "https://www.straitstimes.com/asia/south-asia/pakistan-shuts-al-jazeera-office-after-networks-coverage-of-militant-attack"
-        },
-        {
-          "id": "h25_jpdef",
-          "headline": "Japan approves a record defence budget of more than 13.4 trillion yen",
-          "category": "Asia",
-          "summary": "The draft for the year from April, worth about S$107 billion, is up nearly 50% from 9 trillion yen. It puts 400 billion yen into drones and also funds hypersonic weapons and a submarine able to launch missiles vertically. Japan cites China's growing naval activity in the Pacific. By 2031 annual spending would reach about 3% of GDP, below the 3.5% or more that Washington has asked for.",
-          "source": "The Straits Times (AP)",
-          "published_at": "2026-12-25T17:11+08:00",
-          "url": "https://www.straitstimes.com/asia/east-asia/japan-approves-a-record-107-48-billion-defence-budget-ramping-up-drones-and-stealth-strike"
-        },
-        {
-          "id": "h25_captive",
-          "headline": "Israel's military finds its own air strike most likely killed a soldier held captive in Gaza",
-          "category": "Middle East",
-          "summary": "The army said there was a 'high probability' that Sergeant First Class Tamir Nimrodi, 18, died in an Israeli strike in northern Gaza on 9 Oct 2023, two days after Hamas seized him. His body was returned in October 2025. Military chief Eyal Zamir accepted the findings and called it a 'difficult and tragic incident'.",
-          "source": "Al Jazeera",
-          "published_at": "2026-12-25T17:54+08:00",
-          "url": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza"
-        },
-        {
-          "id": "i26_mine",
-          "headline": "At least five killed in an explosion at an illegal coal mine in India's Meghalaya",
-          "category": "Asia",
-          "summary": "Several other workers were feared trapped after Thursday's blast in East Jaintia Hills district, local media reported, citing police and district officials. The victims were reported to be migrant workers from neighbouring Assam. India banned the narrow 'rat-hole' type of mine in the region in 2014.",
-          "source": "The Straits Times (wire)",
-          "published_at": "2026-12-26T00:24+08:00",
-          "url": "https://www.straitstimes.com/asia/at-least-five-workers-killed-in-coal-mine-explosion-in-indias-meghalaya-local-media-reported"
-        },
-        {
           "id": "i26_cyprus",
           "headline": "Parties that favour reunifying Cyprus agree to form a government in the Turkish-held north",
           "category": "Europe",
@@ -319,13 +373,13 @@
           "url": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government"
         },
         {
-          "id": "h25_crimea",
-          "headline": "Russia reopens the damaged Crimean Bridge to cars",
-          "category": "Russia-Ukraine War",
-          "summary": "Russian authorities said cars, motorcycles and passenger minibuses could cross again from Friday morning, while trucks, electric vehicles and hybrids remain barred. Ukrainian attacks in November brought down the bridge's main road span, and rail traffic was disrupted by another strike last week. A Russian Telegram channel said cars are bypassing the damage by using the railway section.",
-          "source": "The Straits Times (AFP / wire)",
-          "published_at": "2026-12-25T16:05+08:00",
-          "url": "https://www.straitstimes.com/world/europe/crimea-bridge-reopens-after-ukraine-strikes-damage-russian-authorities"
+          "id": "j21_iss",
+          "headline": "Astronauts to make a second spacewalk on Sunday to replace a failed cooling pump",
+          "category": "Space",
+          "summary": "Joshua Kutryk and Anil Menon are due to begin work outside the International Space Station at 8.30pm Singapore time on 27 Dec. A stuck clamp stopped them from finishing the job on Christmas Eve. NASA says the seven crew members are safe and that the station's other external cooling loop is working normally.",
+          "source": "The Straits Times",
+          "published_at": "2026-12-26T16:56+08:00",
+          "url": "https://www.straitstimes.com/world/astronauts-to-take-second-spacewalk-to-replace-iss-cooling-pump"
         },
         {
           "id": "i26_rinjani",
@@ -346,24 +400,6 @@
           "url": "https://www.straitstimes.com/business/honda-weighs-acquiring-small-stake-in-nissan"
         },
         {
-          "id": "h25_glp",
-          "headline": "Tokyo residents sue developer GLP to stop a huge data centre project",
-          "category": "Business",
-          "summary": "Eight residents of Akishima asked a court to block eight data centres and three logistics centres on a former golf course, citing fire risk, noise, heat and truck traffic. Their lawyers say it is Japan's first lawsuit filed directly against a data centre developer. GLP Japan is now owned by US-based Ares Management.",
-          "source": "The Straits Times (wire)",
-          "published_at": "2026-12-25T18:37+08:00",
-          "url": "https://www.straitstimes.com/asia/east-asia/japan-residents-sue-glp-to-halt-data-centre-project-first-suit-against-developer"
-        },
-        {
-          "id": "h25_pope",
-          "headline": "Pope Leo urges the world to 'wake up' to AI risks and to suffering in war",
-          "category": "World",
-          "summary": "In his Christmas Day message to about 25,000 people in St Peter's Square, the pope lamented the suffering of civilians in Sudan, Ukraine and Gaza and said aid reaching Gaza was not sufficient. In an earlier sermon he criticised economic interests that he said seek to control humanity.",
-          "source": "The Straits Times (wire)",
-          "published_at": "2026-12-25T17:42+08:00",
-          "url": "https://www.straitstimes.com/world/europe/pope-leo-sounds-alarm-about-ai-in-christmas-sermon"
-        },
-        {
           "id": "i26_king",
           "headline": "King Charles warns that AI must not eclipse humanity in his Christmas message",
           "category": "Europe",
@@ -371,24 +407,6 @@
           "source": "CNA (wire)",
           "published_at": "2026-12-26T03:17+08:00",
           "url": "https://www.channelnewsasia.com/world/king-charles-ai-warning-christmas-message-6737186"
-        },
-        {
-          "id": "h25_pelita",
-          "headline": "Indonesian flight turns back after a battery device smokes in the overhead compartment",
-          "category": "Southeast Asia",
-          "summary": "Pelita Air flight IP213 to Jakarta returned to Surabaya 18 minutes after take-off on Christmas Eve. All 162 passengers and cabin crew were safe, officials said. The transport ministry reminded travellers that power banks must stay out of checked baggage and be switched off in flight.",
-          "source": "Mothership (citing Antara)",
-          "published_at": "2026-12-25T18:21+08:00",
-          "url": "https://mothership.sg/2026/12/indonesia-flight-u-turn-smoke-fills-cabin-power-bank-fire/"
-        },
-        {
-          "id": "h25_taxfree",
-          "headline": "Tax-free sales at Japan's department stores fall 17.8% after refund rules change",
-          "category": "Business",
-          "summary": "Sales to foreign visitors dropped to 41.8 billion yen in November, the first fall in nine months. Since 1 Nov tourists have had to pay consumption tax upfront and claim it back when they leave Japan. The industry association also pointed to a buying rush in October before the change.",
-          "source": "The Straits Times (Kyodo)",
-          "published_at": "2026-12-25T18:45+08:00",
-          "url": "https://www.straitstimes.com/asia/east-asia/japan-department-stores-tax-free-sales-in-november-fall-17"
         },
         {
           "id": "i15_koizumi",
@@ -425,12 +443,30 @@
           "source": "Mothership (citing The New York Daily News)",
           "published_at": "2026-12-26T11:39+08:00",
           "url": "https://mothership.sg/2026/12/jacky-liang-family-travelling-china-break-news-mother/"
+        },
+        {
+          "id": "j21_donki",
+          "headline": "Nine people arrested in Japan over fraudulent Don Quijote loyalty points",
+          "category": "Asia",
+          "summary": "Police say someone broke into the discount chain operator's system in October and credited about 45 million yen (S$361,000) in points to more than 20 accounts. The suspects, all Chinese nationals living in the Tokyo area, are accused of using such points to buy whisky and game consoles. About 18 million yen in points was spent.",
+          "source": "The Straits Times (Kyodo)",
+          "published_at": "2026-12-26T17:44+08:00",
+          "url": "https://www.straitstimes.com/asia/east-asia/9-chinese-nationals-arrested-in-japan-over-don-quijote-points-fraud"
+        },
+        {
+          "id": "j21_aceh",
+          "headline": "Aceh marks 22 years since the Indian Ocean tsunami",
+          "category": "Southeast Asia",
+          "summary": "Survivors prayed at mosques and visited mass graves in the Indonesian province. The 9.1-magnitude earthquake and tsunami on 26 Dec 2004 left more than 230,000 people dead or missing. The anniversary comes about a year after floods and landslides killed more than 500 people in the province.",
+          "source": "The Straits Times",
+          "published_at": "2026-12-26T19:45+08:00",
+          "url": "https://www.straitstimes.com/asia/se-asia/indonesias-aceh-marks-22-years-since-massive-tsunami"
         }
       ]
     },
     "singapore": {
       "label": "Singapore",
-      "ai_summary": "Three MRT stations opened in the east at noon, completing the Thomson-East Coast Line and linking it to the Downtown Line at Sungei Bedok. Getting to Malaysia was much harder, after its immigration system failed for two hours and left tens of thousands of travellers in long queues. Mount Alvernia Hospital, meanwhile, is investigating an IT security incident and has not said whether patient data is affected. The rest is mostly follow-up on Wednesday's bus chase and the Christmas Day fires, with some lighter family news led by badminton player Loh Kean Yew expecting a second child. If you are heading to Johor today, check the traffic first, as long waits at Woodlands were still being shown just after 1pm.",
+      "ai_summary": "Three new MRT stations opened in the east at noon, completing the Thomson-East Coast Line and linking it to the Downtown Line at Sungei Bedok. Travel to Malaysia went less smoothly, because a two-hour failure of its immigration system caused long queues at both land checkpoints. Mount Alvernia Hospital is still investigating an IT security incident and has not said whether patient data is affected. Wednesday's bus chase remains in the news, with the driver's family in India asking for help to bring his body home. Lighter stories are about people and their work, led by five people keeping up traditional trades. If you are a Mount Alvernia patient, watch for the hospital's updates and be wary of unexpected messages that claim to come from it.",
       "weather": {
         "forecast": "Thundery Showers",
         "temp_low": 24,
@@ -476,7 +512,7 @@
           "id": "i15_sg_imm",
           "headline": "Malaysia's immigration system fails for two hours, causing long queues at both land checkpoints with Singapore",
           "category": "Transport",
-          "summary": "Officers cleared travellers by hand after autogates and QR code systems went down at about 9.30am, affecting almost all of Malaysia's 114 checkpoints. Services at the two Johor land checkpoints were back by 11.30am, a Malaysian immigration official told The Straits Times. ICA warned of heavy traffic at Woodlands because of the tailback. Just after 1pm, Checkpoint.sg still showed waits of 80 to 120 minutes to Johor Bahru through Woodlands. A Malaysian official said the main immigration data centre may have failed.",
+          "summary": "Officers cleared travellers by hand after autogates and QR code systems failed, affecting almost all of Malaysia's 114 checkpoints. Malaysia's immigration chief said in the evening that the disruption began at 9.41am and full access was restored by 11.38am. ICA warned of heavy traffic at Woodlands in the morning because of the tailback, and waits of 80 to 120 minutes to Johor Bahru were still being shown just after 1pm. A Malaysian official said the main immigration data centre may have failed.",
           "source": "CNA / The Straits Times / Mothership",
           "published_at": "2026-12-26T13:41+08:00",
           "url": "https://www.channelnewsasia.com/asia/malaysia-immigration-down-johor-checkpoint-singapore-6737391"
@@ -491,6 +527,15 @@
           "url": "https://www.channelnewsasia.com/singapore/mount-alvernia-hospital-it-security-incident-6737371"
         },
         {
+          "id": "j21_sg_family",
+          "headline": "Family of the driver shot by police after the bus chase asks for help to bring his body home to India",
+          "category": "Community",
+          "summary": "The driver, a 40-year-old Indian national, had worked in Singapore for about 16 years and was the father of two young children. His father has asked the Indian authorities for help. Relatives told The Straits Times they had not known of any history of mental illness and described him as devoted to his family. The bus hit 45 vehicles on 23 Dec and 21 people were taken to hospital. Investigations into the incident and his death are continuing.",
+          "source": "The Straits Times / CNA / Mothership",
+          "published_at": "2026-12-26T18:05+08:00",
+          "url": "https://www.straitstimes.com/singapore/bus-driver-who-died-after-cte-rampage-was-father-of-two-young-children-supported-son-with-autism"
+        },
+        {
           "id": "i15_sg_fu",
           "headline": "Grace Fu plays news anchor in a video urging people to prepare for floods",
           "category": "Weather",
@@ -500,22 +545,13 @@
           "url": "https://www.straitstimes.com/singapore/grace-fu-turns-news-anchor-for-flood-prevention-tips"
         },
         {
-          "id": "h25_sg_risk",
-          "headline": "Police say officers judged there was no risk to others before firing at the driver in the bus chase",
-          "category": "Police",
-          "summary": "A police spokesperson said multiple shots were fired and that the circumstances of the shooting and the driver's death will be fully examined. About 20 Traffic Police and 30 Special Operations Command officers were deployed on 23 Dec. Police said forcing a heavy vehicle to stop earlier could have caused a loss of control or collisions. The bus hit at least 45 vehicles and 21 people were injured.",
+          "id": "j21_sg_semb",
+          "headline": "Three taken to hospital after a motorcycle and pedestrian accident in Sembawang",
+          "category": "Transport",
+          "summary": "Police were alerted to the accident in Canberra Link at about 7.55pm on Christmas Day. The motorcyclist, 32, his pillion rider, 34, and a pedestrian, 18, were all conscious when taken to Khoo Teck Puat Hospital. Investigations are continuing.",
           "source": "The Straits Times",
-          "published_at": "2026-12-25T17:15+08:00",
-          "url": "https://www.straitstimes.com/singapore/courts-crime/no-risk-to-public-officers-when-shots-were-fired-at-driver-in-bus-rampage-incident-police"
-        },
-        {
-          "id": "h25_sg_claims",
-          "headline": "How motorists hit in the CTE bus chase can claim for damage and injuries",
-          "category": "Cost of living",
-          "summary": "Drivers with comprehensive insurance can claim from their own insurers, though this could affect their no-claim discount unless the costs are recovered from the bus company's insurer. Those without it may have to claim against that insurer or go to court, insurance experts and lawyers told CNA. Injured people may have stronger protection under the law on third-party risks, even if the bus company disputes liability.",
-          "source": "CNA",
-          "published_at": "2026-12-25T15:30+08:00",
-          "url": "https://www.channelnewsasia.com/singapore/cte-bus-incident-police-chase-insurance-claims-compensation-victims-injuries-6736226"
+          "published_at": "2026-12-26T16:13+08:00",
+          "url": "https://www.straitstimes.com/singapore/3-taken-to-hospital-after-sembawang-accident-between-motorcycle-and-pedestrian"
         },
         {
           "id": "i26_sg_lentor",
@@ -525,15 +561,6 @@
           "source": "The Straits Times",
           "published_at": "2026-12-26T07:54+08:00",
           "url": "https://www.straitstimes.com/singapore/one-person-taken-to-hospital-after-house-fire-at-lentor"
-        },
-        {
-          "id": "h25_sg_fire",
-          "headline": "Passers-by helped raise the alarm in the Teban Gardens fire that forced about 120 people out",
-          "category": "Safety",
-          "summary": "The Christmas morning blaze in a sixth-floor bedroom at Block 44 Teban Gardens Road sent three people to hospital, and SCDF said it was likely electrical in origin. A woman who helped with the evacuation told CNA that none of the three fire extinguishers she and residents tried appeared to work. Residents returned between 3am and 4am. Power is back except in the affected unit and those next to it, MP Cassandra Lee said.",
-          "source": "CNA / The Straits Times",
-          "published_at": "2026-12-25T18:18+08:00",
-          "url": "https://www.channelnewsasia.com/singapore/teban-gardens-fire-christmas-morning-scdf-6736896"
         },
         {
           "id": "i26_sg_disab",
@@ -554,24 +581,6 @@
           "url": "https://www.straitstimes.com/singapore/rsaf-activated-for-medical-emergency-at-sea-on-christmas-day"
         },
         {
-          "id": "h25_sg_sia",
-          "headline": "SIA flight to Delhi turns back over a landing gear door problem, then faces a second delay",
-          "category": "Transport",
-          "summary": "Flight SQ406, an Airbus A380 with 456 passengers and 27 crew, returned to Changi at 6.05pm on Christmas Eve, about an hour after take-off. A minor dent was then found on a door of the replacement aircraft, which engineers certified as safe. It left at 10.50pm. SIA apologised and said it had provided food vouchers and rebooked some passengers on other flights.",
-          "source": "CNA / The Straits Times / Mothership",
-          "published_at": "2026-12-25T20:04+08:00",
-          "url": "https://www.channelnewsasia.com/singapore/sia-flight-delhi-returns-singapore-due-landing-gear-door-issue-6736996"
-        },
-        {
-          "id": "h25_sg_mental",
-          "headline": "Too early to link the bus chase to the driver's mental illness, experts say",
-          "category": "Health",
-          "summary": "Mental health experts and driving instructors told The Straits Times that current checks on vocational drivers are adequate, and warned that online discussion could deepen stigma. Drivers with a history of mental illness already need a doctor's memo to get or renew a vocational licence. Other experts, in a CNA report on Thursday, called for assessments based on individual risk and clearer ways to report concerns.",
-          "source": "The Straits Times / CNA",
-          "published_at": "2026-12-25T18:55+08:00",
-          "url": "https://www.straitstimes.com/singapore/too-early-to-pin-runaway-bus-incident-on-mental-health-current-driver-checks-adequate-experts"
-        },
-        {
           "id": "i26_sg_missing",
           "headline": "Police appeal for information on a 74-year-old man last seen in MacPherson on 22 December",
           "category": "Police",
@@ -581,13 +590,31 @@
           "url": "https://www.straitstimes.com/singapore/missing-74-year-old-man-last-seen-in-macpherson"
         },
         {
-          "id": "h25_sg_jewel",
-          "headline": "Tourist who took a phone left in a Jewel Changi Airport toilet jailed for five days after he could not pay a fine",
+          "id": "j21_sg_donki",
+          "headline": "Woman who had a helper carry stolen food out of Don Don Donki given a mandatory treatment order",
           "category": "Courts",
-          "summary": "The 41-year-old Indonesian pleaded guilty on Christmas Eve to dishonest misappropriation of an iPhone 15 Pro belonging to another tourist and was fined $1,800. Court documents said he hid the phone twice, the second time in a bush, and was seen on CCTV. The phone was returned to its owner.",
+          "summary": "The 32-year-old took S$452.80 worth of food and drinks from the Tampines 1 store in March 2024 by passing a bag to a helper employed by her grandmother. A second attempt less than an hour later was stopped by staff. She made full repayment in July 2025, and was given the one-year order on 23 Dec for abetting theft.",
+          "source": "Mothership (citing Shin Min Daily News)",
+          "published_at": "2026-12-26T16:55+08:00",
+          "url": "https://mothership.sg/2026/12/woman-helper-stealing-food-don-don-donki/"
+        },
+        {
+          "id": "j21_sg_spacex",
+          "headline": "SpaceX is hiring in Singapore and refers to an office here, but has not announced one",
+          "category": "Jobs",
+          "summary": "Elon Musk's company had 20 Singapore-based openings listed on 26 Dec, in areas such as sales, AI engineering and customer support. One listing says the person hired must work from 'the SpaceX office in Singapore'. Local media have reported on the listings since mid-December. Mothership has asked SpaceX for comment.",
           "source": "Mothership",
-          "published_at": "2026-12-25T16:30+08:00",
-          "url": "https://mothership.sg/2026/12/man-take-phone-in-jewel-toilet/"
+          "published_at": "2026-12-26T15:13+08:00",
+          "url": "https://mothership.sg/2026/12/spacex-singapore-office/"
+        },
+        {
+          "id": "j21_sg_tools",
+          "headline": "A cobbler, a thread sculptor and a parrot astrologer share the stories behind their tools",
+          "category": "Community",
+          "summary": "The Straits Times spoke to five people in fading trades, from a 95-year-old who sculpts with thread at a Buddha shop to a 33-year-old Indian chef who cooks zi char with a Chinese cleaver. The others are a street cobbler near Simei MRT, a second-generation picture framer and one of Singapore's last parrot astrologers.",
+          "source": "The Straits Times",
+          "published_at": "2026-12-26T19:00+08:00",
+          "url": "https://www.straitstimes.com/singapore/a-cleaver-a-cobblers-stand-27-cards-and-other-tools-of-a-disappearing-singapore-breed"
         },
         {
           "id": "i15_sg_loh",
@@ -626,15 +653,6 @@
           "url": "https://www.straitstimes.com/singapore/christmas-reunion-jasmin-lau-celebrates-return-of-sons-purple-penguin-plushie"
         },
         {
-          "id": "h25_sg_myna",
-          "headline": "Myna found hanging by its legs outside a Queenstown flat is rescued by Acres",
-          "category": "Trending",
-          "summary": "The animal welfare group said it freed the Javan myna on 21 Dec and that the act was an attempt to keep other birds out of the flat. The National Parks Board is investigating. Acres said it has received 36 reports since 2024 of urban birds being restrained or treated inhumanely.",
-          "source": "Mothership",
-          "published_at": "2026-12-25T18:12+08:00",
-          "url": "https://mothership.sg/2026/12/myna-found-hanging-by-its-legs-outside-queenstown-hdb-flat-window-rescued-by-acres/"
-        },
-        {
           "id": "i26_sg_jujitsu",
           "headline": "A lawyer and three of her children all compete in ju-jitsu for Singapore",
           "category": "Trending",
@@ -647,11 +665,11 @@
     },
     "wars": {
       "label": "Wars & Conflicts",
-      "ai_summary": "Russia went back to striking Kyiv with missiles little more than an hour after the truce in Ukraine ended, so the holiday pauses look more like short breaks than a step towards peace. Each side says the other broke the ceasefire thousands of times, and neither count has been independently confirmed. Around Iran, the latest violence involves its allies: a militia in Iraq says it attacked a US base in Kuwait, and fighting with the Houthis is driving families from their homes near Taiz in Yemen. President Trump said this week there was no immediate plan to strike Iran again. In Israel and Lebanon the pressure is political, with protest movements challenging both governments. Netanyahu's supporters are due to rally again today, and the next pause in Ukraine is planned for 31 December.",
+      "ai_summary": "The Christmas truce in Ukraine has given way to a full day of strikes, and Ukrainian officials report deaths in at least three cities. Moscow refused to extend the pause, so the next one, due on 31 December, looks like a short break and not a step towards peace. In Iraq, the government's effort to rein in Iran-backed militias is meeting open resistance, and Kataib Hezbollah is now warning people away from the US embassy in Baghdad. Lebanon faces a similar contest over who controls weapons, and Hezbollah's supporters have blocked the roads to Beirut's airport. Israel's main strain is political, with Netanyahu calling another rally against the new government tonight. The nearest risk to watch is Baghdad, where the militia's warning takes effect at 11pm Singapore time.",
       "theatres": [
         {
           "name": "Russia-Ukraine War",
-          "status": "Russia resumed missile strikes on Kyiv about an hour after the first holiday truce expired at 5.01am on 26 Dec, Singapore time, injuring at least 11 people, city officials said. Much of the capital lost its water supply. Russia refused to extend the pause; the next is due to start on 31 Dec.",
+          "status": "Russia has resumed strikes across Ukraine since the first holiday truce expired at 5.01am on 26 Dec, Singapore time. Local officials report at least one death each in Kyiv, Zaporizhzhia and Sloviansk. Russia refused to extend the pause; the next is due to start on 31 Dec.",
           "timeline": [
             {
               "date": "2022-02-24",
@@ -11209,8 +11227,8 @@
             },
             {
               "date": "2026-12-26",
-              "event": "Russian missiles hit Kyiv in at least two waves from just after midnight local time, about an hour after the 48-hour truce expired. City officials reported at least 11 people injured and a five-storey residential building damaged. Mayor Vitali Klitschko said a strike on an infrastructure facility cut water to the left bank and part of the right bank.",
-              "source": "BBC / Ukrinform / The Kyiv Independent",
+              "event": "Russian missiles hit Kyiv from soon after midnight local time, about an hour after the 48-hour truce ran out. Mayor Vitali Klitschko said one person died and 14 were injured, and that a strike on an infrastructure facility cut water to the whole east bank and part of the west bank. Russia's defence ministry said it had intercepted 87 Ukrainian drones.",
+              "source": "BBC / Ukrinform",
               "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"
             },
             {
@@ -11224,12 +11242,36 @@
               "event": "A Russian attack damaged residential buildings in Vinnytsia, in west-central Ukraine, Mayor Serhii Morhunov said. No casualties had been reported.",
               "source": "Ukrinform",
               "url": "https://www.ukrinform.net/rubric-ato/4199024-russian-air-attack-damages-residential-area-in-vinnytsia.html"
+            },
+            {
+              "date": "2026-12-26",
+              "event": "Ukraine's Air Force said Russia launched ballistic missiles and 73 drones overnight, and that 56 of the drones were shot down or suppressed. Ukraine's energy ministry said some customers in Kyiv and three other regions were left without power.",
+              "source": "Ukrinform",
+              "url": "https://www.ukrinform.net/rubric-ato/4199040-air-defenses-down-56-russian-drones-launched-at-ukraine-overnight.html"
+            },
+            {
+              "date": "2026-12-26",
+              "event": "A Russian strike on an apartment building in Zaporizhzhia killed one person and injured six, including a child, acting regional head Mykhailo Semikin said.",
+              "source": "Ukrinform / BBC",
+              "url": "https://www.ukrinform.net/rubric-ato/4199116-russian-strike-on-zaporizhzhia-apartment-building-kills-one-injures-six.html"
+            },
+            {
+              "date": "2026-12-26",
+              "event": "Russian bombs hit an apartment building and homes in Sloviansk, killing at least one person, the head of the city's military administration said. Rescuers were still searching the rubble.",
+              "source": "Ukrinform",
+              "url": "https://www.ukrinform.net/rubric-ato/4199109-russian-forces-strike-sloviansk-with-aerial-bombs-killing-one-and-injuring-another.html"
+            },
+            {
+              "date": "2026-12-26",
+              "event": "Ukraine's state railway said three substations, bridges and other sites had been hit since the truce ended, with no staff or passengers hurt. Trains were still running.",
+              "source": "Ukrinform",
+              "url": "https://www.ukrinform.net/rubric-ato/4199115-russia-resumes-attacks-on-ukrzaliznytsia-infrastructure-after-christmas-truce-ceo.html"
             }
           ]
         },
         {
           "name": "US/Israel-Iran (Strait of Hormuz)",
-          "status": "Kataib Hezbollah says it attacked a US base in Kuwait on 24 Dec, and Kuwait wants Iraq to stop launches from its territory. In Yemen, Houthi TV says two people died in a strike on Ras Isa port. Iran is threatening US-linked AI sites if the US resumes attacks; Trump says there is no immediate plan to do so.",
+          "status": "Iraq has deployed security forces across Baghdad after Iran-backed Kataib Hezbollah told residents to keep away from the US embassy. The group also says it attacked a US base in Kuwait on 24 Dec. Iran is threatening US-linked AI sites if the US resumes attacks; Trump says there is no immediate plan to do so.",
           "timeline": [
             {
               "date": "2026-08-16",
@@ -17002,12 +17044,18 @@
               "event": "Iran's foreign ministry said it had designated the Australian navy a 'terrorist organisation' in response to Australia's 2025 listing of the Revolutionary Guards.",
               "source": "The Straits Times (wire)",
               "url": "https://www.straitstimes.com/world/middle-east/iran-designates-australian-navy-as-terrorist-organisation-in-reciprocal-move"
+            },
+            {
+              "date": "2026-12-26",
+              "event": "Kataib Hezbollah told residents to stay at least 250m from the US embassy in Baghdad from 6pm local time, and threatened business partners of Prime Minister Ali al-Zaidi. Iraq's interior minister ordered security forces to deploy across the capital.",
+              "source": "Al Jazeera / The Straits Times (wire)",
+              "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy"
             }
           ]
         },
         {
           "name": "Israel-Gaza & Lebanon",
-          "status": "Hezbollah's Christmas pause in its anti-government protests in Lebanon covered 24 and 25 Dec, and it has said they will resume. In Israel, Netanyahu's supporters plan another rally on 26 Dec against Prime Minister Eisenkot's government. Israel's army says its own air strike probably killed a soldier held captive in Gaza in 2023.",
+          "status": "Hezbollah's supporters resumed anti-government protests in Lebanon on 26 Dec and blocked the roads to Beirut's airport. In Israel, Netanyahu has called another rally for the evening of 26 Dec against Prime Minister Eisenkot's government. Israel's army says its own air strike probably killed a soldier held captive in Gaza in 2023.",
           "timeline": [
             {
               "date": "2026-08-16",
@@ -20476,6 +20524,18 @@
               "event": "Israeli Prime Minister Gadi Eisenkot will hold a special discussion on incitement and violence on 27 Dec, after weeks of protests by supporters of his predecessor Benjamin Netanyahu, who has called for another rally on 26 Dec. Eisenkot has urged protesters to stay within the law and avoid racism.",
               "source": "Al Jazeera",
               "url": "https://www.aljazeera.com/news/2026/12/26/eisenkot-to-restore-regular-briefings-for-opposition-head-netanyahu"
+            },
+            {
+              "date": "2026-12-26",
+              "event": "Hezbollah supporters blocked all roads to Beirut's airport from about noon, resuming protests against moves to disarm the group after a Christmas pause. President Joseph Aoun said he was open to dialogue but that the government's decisions were 'irreversible'.",
+              "source": "The Straits Times (wire)",
+              "url": "https://www.straitstimes.com/world/middle-east/hezbollah-supporters-block-beirut-airport-as-anti-govt-protests-resume"
+            },
+            {
+              "date": "2026-12-26",
+              "event": "Former Israeli prime minister Benjamin Netanyahu called supporters to a new protest in Tel Aviv at 8.30pm local time and asked them to stay peaceful. Police deployed reinforced units, a week after 43 officers were injured at a similar rally.",
+              "source": "The Straits Times",
+              "url": "https://www.straitstimes.com/world/middle-east/netanyahu-calls-fresh-tel-aviv-protest-a-week-after-violent-clashes"
             }
           ]
         }
@@ -20483,16 +20543,16 @@
     },
     "outbreaks": {
       "label": "Outbreaks",
-      "ai_summary": "Ebola in DR Congo is still spreading at about 60 confirmed cases a day, and most of the latest ones are in Nord-Kivu province. The true picture may be worse, because documents seen by a wire agency suggest national figures miss many cases in rebel-held areas. There is better news from Kenya, which has been declared free of the virus after 42 days without a new case. In China, the source of the MERS cases is still unproven, and Singapore's health agency rates the risk of an outbreak here as low. Flu, Covid-19 and RSV remain the likelier risk for holiday travellers, so check your vaccinations and stay home if you are unwell. Updated US measles figures are due on 29 December.",
+      "ai_summary": "Ebola in DR Congo is still outrunning efforts to contain it, and more than half of the people confirmed to have it have now died. Most new infections are in North Kivu, where gaps in detection and access to care are blamed for the high death rate. The real toll may be higher, because a wire agency's analysis of satellite images suggests the official count is too low in two of the worst-hit areas. There is better news from Kenya, which has been declared free of the virus. In China, the source of the MERS cases is still unproven, and Singapore's health agency rates the risk of an outbreak here as low. Flu, Covid-19 and RSV remain the likelier risk for holiday travellers, so check your vaccinations and stay home if you are unwell.",
       "outbreaks": [
         {
           "name": "DR Congo - Ebola (Bundibugyo virus)",
-          "status": "Still growing: 367 more confirmed cases and 207 more deaths in the six days to 21 Dec, most of the cases in Nord-Kivu",
-          "cases": 13759,
-          "deaths": 6917,
+          "status": "Still growing: more than half of confirmed patients have died, and most new infections are in North Kivu",
+          "cases": 13946,
+          "deaths": 7021,
           "countries": 1,
-          "as_of": "2026-12-21",
-          "scope_note": "ECDC update of 23 Dec (data to 21 Dec): confirmed cases and deaths in DR Congo only, including 3,885 recoveries; 890 patients in isolation in hospital. Cases confirmed in 69 of 178 health zones across eight provinces; Ituri 8,761 cases and 4,193 deaths, Nord-Kivu 4,233 cases and 2,423 deaths. WHO's latest formal notice (DON636, data to 15 Dec) has 13,392 cases and 6,710 deaths."
+          "as_of": "2026-12-26",
+          "scope_note": "DR Congo health ministry figures released on 26 Dec, as reported by Al Jazeera and a wire agency: confirmed cases and deaths in DR Congo only, across eight provinces, including 3,921 recoveries. These are newer than ECDC's update (data to 21 Dec: 13,759 cases, 6,917 deaths) and WHO's latest formal notice (DON636, data to 15 Dec: 13,392 cases, 6,710 deaths), and WHO has not yet published them in a formal notice."
         },
         {
           "name": "United States - measles",
@@ -20532,6 +20592,15 @@
         }
       ],
       "stories": [
+        {
+          "id": "j21_ob_ebola",
+          "headline": "DR Congo's Ebola death toll passes 7,000, with 13,946 confirmed cases",
+          "category": "Ebola",
+          "summary": "The health ministry's figures, released on 26 Dec, show 7,021 deaths and 3,921 recoveries, with more than 870 patients in isolation or treatment. The share of patients who die has risen steadily and passed 50% this month. Health experts in the region blame gaps in surveillance, case detection and access to care. More than 60% of deaths happen outside treatment centres, according to Africa CDC. A wire agency's analysis of satellite images suggests the toll may be substantially underestimated in two of the hardest-hit areas.",
+          "source": "Al Jazeera / The Straits Times (wire)",
+          "published_at": "2026-12-26T19:35+08:00",
+          "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo"
+        },
         {
           "id": "g25_ob_mers",
           "headline": "WHO: virus from one of China's MERS cases is 99.87% identical to a camel sample from Kazakhstan",
@@ -20797,7 +20866,7 @@
     },
     "cybersecurity": {
       "label": "CyberSecurity",
-      "ai_summary": "Adminer, a web tool for managing databases, has a critical flaw that lets strangers run code without a password, so update to version 6.3.4 today. Its official Docker image had still not been rebuilt at 3pm, and those copies should come off the internet for now. PaperCut print servers need the same treatment, since they are under attack and fixes are not due until 29 December, Singapore time. Card theft is the other clear theme. Australian fashion chain Supré says more than 32,000 online shoppers may have had card details stolen, and similar code was found on five Electrolux store sites. There is no sign that digital wallet payments were caught in the Supré theft, so a wallet is a sensible way to pay online. iPhone users should also install iOS 27.3.1.",
+      "ai_summary": "Adminer, a web tool for managing databases, has a critical flaw that lets strangers run code without a password, so update to version 6.3.4 today. Its official Docker image had still not been rebuilt at 9pm, and those copies should come off the internet for now. PaperCut print servers need the same treatment, since they are under attack and fixes are not due until 29 December, Singapore time. Card theft is the other clear theme. Australian fashion chain Supré says more than 32,000 online shoppers may have had card details stolen, and Italian payments group Nexi says card data from about 42,000 transactions was stolen. If you shopped at Supré online since 10 November, check your statements and ask your bank about a new card. iPhone users should also install iOS 27.3.1.",
       "stories": [
         {
           "id": "i15_cs_supre",
@@ -20816,7 +20885,7 @@
           "headline": "Italian payments group Nexi says card data from about 42,000 transactions was stolen",
           "category": "Data Breach",
           "summary": "Nexi detected the incident on 10 Dec and disclosed it on 21 Dec. In a limited number of cases the CVV security code was also taken. In a clarification on 25 Dec it put the scale at about 42,000 of the roughly 42 billion transactions it processes a year, and said it had told all affected customers. The stolen data alone cannot complete payments that need app or biometric approval, it said. Customers should watch for suspicious transactions and report them to their bank.",
-          "source": "The Straits Times (wire) / CNA (wire) / Nexi",
+          "source": "The Straits Times (wire) / CNA (wire) / The Hacker News / Nexi",
           "published_at": "2026-12-26T08:00+08:00",
           "url": "https://www.straitstimes.com/world/europe/hackers-stole-payment-data-in-cyber-incident-at-italys-nexi-company-blog-says",
           "cve": null,
@@ -20863,7 +20932,7 @@
           "id": "i26_cs_adminer",
           "headline": "Adminer fixes a critical flaw that lets anyone who can reach the login page run code; the Docker image is not yet updated",
           "category": "Vulnerability",
-          "summary": "The database management tool's PostgreSQL code can be tricked before any password is checked, so strong passwords do not help. All versions up to 6.3.3 are affected and 6.3.4 fixes it. The official Docker image's 'latest' tag was still the 21 Dec build when checked at 3pm on 26 Dec, so Docker users should take the login page off the internet until it is rebuilt. No attacks have been reported, but the advisory includes working exploit code. No CVE has been assigned; it is tracked as GHSA-ppcf-545x-q33p, and the maintainer rates it 9.8.",
+          "summary": "The database management tool's PostgreSQL code can be tricked before any password is checked, so strong passwords do not help. All versions up to 6.3.3 are affected and 6.3.4 fixes it. The official Docker image's 'latest' tag was still the 21 Dec build when checked at 9pm on 26 Dec, so Docker users should take the login page off the internet until it is rebuilt. No attacks have been reported, but the advisory includes working exploit code. No CVE has been assigned; it is tracked as GHSA-ppcf-545x-q33p, and the maintainer rates it 9.8.",
           "source": "The Hacker News / Adminer advisory (GitHub) / Docker Hub",
           "published_at": "2026-12-25T23:53+08:00",
           "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
@@ -21218,102 +21287,6 @@
           "cve": null,
           "cvss": null,
           "severity": "HIGH"
-        },
-        {
-          "id": "b23_cs_dnssec",
-          "headline": "DNSSEC validation flaw let BIND, Knot Resolver and PowerDNS Recursor authenticate forged answers",
-          "category": "Vulnerability",
-          "summary": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated, The Hacker News reported. An attacker needed only a DNSSEC-signed domain of their own to make a vulnerable resolver serve forged answers for nonexistent names in the parent zone above it. The feed text lists no CVE identifiers or fixed versions and the article could not be opened, so resolver operators should check their vendor's latest security release.",
-          "source": "The Hacker News",
-          "published_at": "2026-12-23T20:56+08:00",
-          "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
-          "cve": null,
-          "cvss": null,
-          "severity": "HIGH"
-        },
-        {
-          "id": "d24_cs_redis",
-          "headline": "Redis says credentials exposed in its development-systems breach were used to gain unauthorised access",
-          "category": "Data Breach",
-          "summary": "Redis said it identified and restricted access obtained with some of the credentials exposed in the breach that began on 13 Dec, and that it is still seeing attempts to use them. It has not said which systems were reached. The company said it found no evidence that its published software was modified and has identified no additional affected customers beyond the 8.4 MB of backup data taken from 26 entry-level customer databases. It also blocked automated password-guessing against Redis Cloud sign-in on Monday.",
-          "source": "The Hacker News",
-          "published_at": "2026-12-23T20:09+08:00",
-          "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
-          "cve": null,
-          "cvss": null,
-          "severity": "HIGH"
-        },
-        {
-          "id": "b23_cs_dark",
-          "headline": "Nine news sites in six countries found serving the Coruna and DarkSword iPhone exploit chains",
-          "category": "Exploit campaign",
-          "summary": "A cluster of nine news websites in the UAE, Turkey, Argentina, Venezuela, Nigeria and Georgia has been observed serving the Coruna and DarkSword exploit chains, which steal passwords, messages and crypto wallet data from iPhones, The Hacker News reported. The sites include that of Khaleej Times, one of the Gulf's largest English-language newspapers. The article could not be opened to confirm which iOS versions are affected; keeping iPhones on the latest iOS release is the standard defence.",
-          "source": "The Hacker News",
-          "published_at": "2026-12-23T19:41+08:00",
-          "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
-          "cve": null,
-          "cvss": null,
-          "severity": "HIGH"
-        },
-        {
-          "id": "b23_cs_scylla",
-          "headline": "Scylla Cloud attacker returned using credentials that had been deleted from Jenkins but were still accepted",
-          "category": "Breach follow-up",
-          "summary": "The attacker who broke into ScyllaDB's cloud database service last week got back in on Saturday using stolen credentials that the company had already deleted from its Jenkins build server, according to NebuSec, the incident response firm it hired, The Hacker News reported. The services that issued the credentials still accepted them. The lesson for defenders is to revoke credentials at the issuing service, not only remove stored copies.",
-          "source": "The Hacker News",
-          "published_at": "2026-12-23T18:00+08:00",
-          "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
-          "cve": null,
-          "cvss": null,
-          "severity": "HIGH"
-        },
-        {
-          "id": "d24_cs_linux",
-          "headline": "Linux kernel project issues 548 CVEs in one day, including a 14-year-old kernel memory read flaw",
-          "category": "Vulnerability",
-          "summary": "The batch includes CVE-2026-146388, a stale-pointer bug in the TUN network driver dating to Linux 3.6 in 2012. It lets an unprivileged local user read kernel memory on systems where that user can create the namespaces and virtual network devices the attack needs. The fix is in the stable kernels released last week, but Debian's security kernels did not yet include it, The Hacker News reported. No attacks are reported. The large count reflects the project's policy of assigning an identifier to any bugfix it identifies. NVD has not yet scored the flaw.",
-          "source": "The Hacker News",
-          "published_at": "2026-12-23T20:16+08:00",
-          "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
-          "cve": "CVE-2026-146388",
-          "cvss": null,
-          "severity": "MEDIUM"
-        },
-        {
-          "id": "b23_cs_sarawak",
-          "headline": "Sarawak suspends government e-payments from 24 Dec as Malaysia's cyber threat level rises",
-          "category": "Government advisory",
-          "summary": "Malaysia's Sarawak state government is suspending electronic payments for its services from 24 Dec to upgrade and strengthen security, after the national cybersecurity threat level was raised from Moderate to Caution, its Public Service Digitalisation Unit said on 23 Dec. The suspension covers card, online banking and S Pay Global payments made through government portals, apps, kiosks and counters, as well as DuitNow QR payments. Services that do not involve electronic payment continue as usual, The Straits Times reported.",
-          "source": "The Straits Times",
-          "published_at": "2026-12-23T21:05+08:00",
-          "url": "https://www.straitstimes.com/asia/se-asia/sarawak-government-suspends-e-payments-due-to-cybersecurity-concerns",
-          "cve": null,
-          "cvss": null,
-          "severity": "INFORMATIONAL"
-        },
-        {
-          "id": "b23_cs_ivanti",
-          "headline": "Ivanti breach attackers created their own app secrets in customers' Microsoft tenants, Microsoft says",
-          "category": "Breach follow-up",
-          "summary": "Attackers who used credentials stolen from Ivanti's cloud service desk to reach customers' Microsoft environments created new secrets for other applications there and signed in with them, Microsoft said, according to The Hacker News. Replacing the stolen credentials alone can therefore leave a way back in; affected organisations should review secrets added to app registrations since the breach.",
-          "source": "The Hacker News",
-          "published_at": "2026-12-23T16:06+08:00",
-          "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
-          "cve": null,
-          "cvss": null,
-          "severity": "HIGH"
-        },
-        {
-          "id": "b23_cs_portugal",
-          "headline": "Portugal puts its Cyber Crisis Office on alert, citing a sharp rise in AI-driven attacks",
-          "category": "Government advisory",
-          "summary": "Portugal's government said late on 22 Dec that it had placed its Cyber Crisis Office in Alert Mode, the second of three levels in its national response plan. The step follows the 20 Dec cyberattack that forced state-owned bank Caixa Geral de Depositos to suspend its website and app, a wire report carried by CNA said.",
-          "source": "CNA (wire)",
-          "published_at": "2026-12-23T17:08+08:00",
-          "url": "https://www.channelnewsasia.com/business/portugal-puts-cyber-crisis-office-alert-ai-driven-attacks-surge-6733926",
-          "cve": null,
-          "cvss": null,
-          "severity": "INFORMATIONAL"
         }
       ]
     }
